@@ -25,6 +25,6 @@
 **Achtung:** Dieses Schema ist eine Erklärung, **kein lauffähiger Workflow**. `workflow` muss alle Nodes aus deinem echten API-Export enthalten; `mapping` verweist auf die tatsächlich vorhandenen Nodes. Wenn dein Modell keine Textsteuerung unterstützt, benötigst du einen dazu passenden Workflow oder eine Anpassung des Animationsmoduls.
 
 5. Installiere FFmpeg und stelle sicher, dass `ffmpeg -version` im Terminal funktioniert, oder setze `FFMPEG_PATH` in `.env` auf den vollständigen Pfad.
-6. Optional `VEXO_COMFY_URL=http://127.0.0.1:8188` in `.env` setzen. Starte Bot und ComfyUI, lade ein Bild im KI-Chat hoch und beschreibe eine Bewegung.
+6. Optional `LUNEX_COMFY_URL=http://127.0.0.1:8188` in `.env` setzen. Starte Bot und ComfyUI, lade ein Bild im KI-Chat hoch und beschreibe eine Bewegung.
 
 Hinweis: Die Animationsdatei begrenzt Discord-Anhänge auf 8 MB, Jobs auf 20 Minuten und parallele Jobs auf einen. Bildidentität und exakte Logoschrift sind bei generativen Videomodellen nicht garantiert.

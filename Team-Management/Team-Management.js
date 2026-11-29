@@ -224,13 +224,13 @@ async function createTeamListEmbed(guild) {
 function createTeamPanelEmbed() {
     return new EmbedBuilder()
         .setColor(0x5865F2)
-        .setTitle("VEXO RP • TEAMVERWALTUNG")
+        .setTitle("LUNEX RP • TEAMVERWALTUNG")
         .setDescription("Verwalte Teammitglieder, Ränge und Warnungen")
         .addFields(
             { name: "📋 Teammitglied verwalten", value: "Uprank, Downrank, Warnen oder Kicken", inline: false },
             { name: "👥 Teamliste anzeigen", value: "Zeigt alle Teammitglieder", inline: false }
         )
-        .setFooter({ text: "Vexo RP Team System" })
+        .setFooter({ text: "Lunex RP Team System" })
         .setTimestamp();
 }
 
@@ -256,7 +256,7 @@ function createMemberSelectEmbed() {
         .setColor(0x5865F2)
         .setTitle("TEAMMITGLIED AUSWÄHLEN")
         .setDescription("Wähle das Teammitglied aus, das du verwalten möchtest.\n\nDu kannst nach dem Namen suchen.")
-        .setFooter({ text: "Vexo RP Team System" });
+        .setFooter({ text: "Lunex RP Team System" });
 }
 
 function createMemberSelectMenu() {
@@ -283,7 +283,7 @@ function createMemberManageEmbed(member) {
             { name: "👤 Mitglied", value: `<@${member.id}>`, inline: true },
             { name: "🎭 Aktuelle Rolle", value: roleName, inline: true }
         )
-        .setFooter({ text: "Vexo RP Team System" })
+        .setFooter({ text: "Lunex RP Team System" })
         .setTimestamp();
 }
 
@@ -340,7 +340,7 @@ function createRoleSelectEmbed(action, member) {
             { name: "👤 Mitglied", value: `<@${member.id}>`, inline: true },
             { name: "🎭 Neue Rolle", value: "Wähle aus der Liste oder suche", inline: true }
         )
-        .setFooter({ text: "Vexo RP Team System" })
+        .setFooter({ text: "Lunex RP Team System" })
         .setTimestamp();
 }
 

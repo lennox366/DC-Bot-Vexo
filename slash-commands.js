@@ -9,7 +9,7 @@ const {
 } = require("./Music-System/Music-System");
 
 // =====================================================
-// 💫 VEXO RP - VORLAGEN-SYSTEM
+// 💫 LUNEX RP - VORLAGEN-SYSTEM
 // =====================================================
 
 const {
@@ -100,7 +100,7 @@ const slashCommands = [
 
     new SlashCommandBuilder()
         .setName("ticketsetup")
-        .setDescription("Konfiguriert das Vexo RP Ticketsystem")
+        .setDescription("Konfiguriert das Lunex RP Ticketsystem")
         .setDefaultMemberPermissions(PermissionsBitField.Flags.ManageGuild)
         .addSubcommand(sub => sub.setName("log").setDescription("Legt den Ticket-Logkanal fest")
             .addChannelOption(opt => opt.setName("kanal").setDescription("Logkanal").setRequired(true)))
@@ -328,6 +328,10 @@ const slashCommands = [
         .setDescription("Fährt den Bot herunter (nur Bot-Owner)"),
 
     new SlashCommandBuilder()
+        .setName("juck")
+        .setDescription("Setzt den Server zurück: löscht alle Kanäle und Rollen (nur Bot-Owner)"),
+
+    new SlashCommandBuilder()
         .setName("teampanel")
         .setDescription("Öffnet das Team-Management-Panel"),
 
@@ -485,7 +489,143 @@ const slashCommands = [
                 .setName("kanal")
                 .setDescription("Der KI-Chat-Kanal")
                 .setRequired(true)
+        ),
+
+    // =====================================================
+    // 🌐 ALLGEMEINE COMMANDS
+    // =====================================================
+
+    new SlashCommandBuilder()
+        .setName("ping")
+        .setDescription("Zeigt die Latenz des Bots an"),
+
+    new SlashCommandBuilder()
+        .setName("info")
+        .setDescription("Informationen über Lunex"),
+
+    new SlashCommandBuilder()
+        .setName("botinfo")
+        .setDescription("Technische Bot-Informationen"),
+
+    new SlashCommandBuilder()
+        .setName("invite")
+        .setDescription("Lunex auf deinen Server einladen"),
+
+    new SlashCommandBuilder()
+        .setName("help")
+        .setDescription("Liste aller verfügbaren Befehle"),
+
+    // =====================================================
+    // 🛡️ MODERATION (ERWEITERT)
+    // =====================================================
+
+    new SlashCommandBuilder()
+        .setName("unban")
+        .setDescription("Hebt einen Bann auf")
+        .addStringOption(option =>
+            option
+                .setName("nutzer-id")
+                .setDescription("Discord-ID des Nutzers")
+                .setRequired(true)
         )
+        .addStringOption(option =>
+            option
+                .setName("grund")
+                .setDescription("Grund für die Aufhebung")
+                .setRequired(false)
+        ),
+
+    new SlashCommandBuilder()
+        .setName("timeout")
+        .setDescription("Stuft ein Mitglied temporär stumm")
+        .addUserOption(option =>
+            option
+                .setName("nutzer")
+                .setDescription("Das zu timeoutende Mitglied")
+                .setRequired(true)
+        )
+        .addIntegerOption(option =>
+            option
+                .setName("minuten")
+                .setDescription("Dauer in Minuten (1-40320)")
+                .setRequired(true)
+        )
+        .addStringOption(option =>
+            option
+                .setName("grund")
+                .setDescription("Grund für den Timeout")
+                .setRequired(false)
+        ),
+
+    new SlashCommandBuilder()
+        .setName("untimeout")
+        .setDescription("Entfernt den Timeout eines Mitglieds")
+        .addUserOption(option =>
+            option
+                .setName("nutzer")
+                .setDescription("Das Mitglied")
+                .setRequired(true)
+        ),
+
+    new SlashCommandBuilder()
+        .setName("warn")
+        .setDescription("Verwarnt ein Mitglied")
+        .addUserOption(option =>
+            option
+                .setName("nutzer")
+                .setDescription("Das zu verwarnende Mitglied")
+                .setRequired(true)
+        )
+        .addStringOption(option =>
+            option
+                .setName("grund")
+                .setDescription("Grund der Verwarnung")
+                .setRequired(true)
+        ),
+
+    new SlashCommandBuilder()
+        .setName("warnings")
+        .setDescription("Zeigt die Verwarnungen eines Mitglieds")
+        .addUserOption(option =>
+            option
+                .setName("nutzer")
+                .setDescription("Das Mitglied (standardmäßig du)")
+                .setRequired(false)
+        ),
+
+    new SlashCommandBuilder()
+        .setName("slowmode")
+        .setDescription("Setzt den Slowmode dieses Kanals")
+        .addIntegerOption(option =>
+            option
+                .setName("sekunden")
+                .setDescription("Verzögerung in Sekunden (0-21600)")
+                .setRequired(true)
+        ),
+
+    new SlashCommandBuilder()
+        .setName("lock")
+        .setDescription("Sperrt diesen Kanal für @everyone")
+        .addStringOption(option =>
+            option
+                .setName("grund")
+                .setDescription("Grund für die Sperrung")
+                .setRequired(false)
+        ),
+
+    new SlashCommandBuilder()
+        .setName("unlock")
+        .setDescription("Gibt diesen Kanal für @everyone wieder frei"),
+
+    new SlashCommandBuilder()
+        .setName("role-info")
+        .setDescription("Zeigt Informationen über eine Rolle")
+        .addRoleOption(option =>
+            option
+                .setName("rolle")
+                .setDescription("Die Rolle")
+                .setRequired(true)
+        ),
 
 ].map(command => command.toJSON());
 

@@ -57,6 +57,34 @@ const ENT_COLOR_WARNING = 0xFEE75C;
 const ENT_COLOR_INFO    = 0x5865F2;
 
 // =====================================================
+// INTERAKTIONS-SICHERHEIT (Expired Tokens / 10062)
+// =====================================================
+// Discord-Interaction-Tokens sind nur ~15 Minuten gültig.
+// Buttons auf alten Panels (nach Neustart oder langer Laufzeit)
+// liefern sonst Unknown interaction (10062).
+
+function isUnknownInteractionError(error) {
+    return error?.code === 10062 || error?.rawError?.code === 10062;
+}
+
+async function safeReply(interaction, payload) {
+    try {
+        if (interaction.deferred || interaction.replied) {
+            await interaction.followUp(payload);
+        } else {
+            await interaction.reply(payload);
+        }
+    } catch (error) {
+        if (!isUnknownInteractionError(error)) console.error("❌ safeReply fehlgeschlagen:", error);
+    }
+}
+
+function isInteractionTokenExpired(interaction) {
+    // Sicherheitsmarge unter den 15 Minuten Discord-Limit
+    return Date.now() - interaction.createdTimestamp > 13 * 60 * 1000;
+}
+
+// =====================================================
 // DATEIPFADE
 // =====================================================
 
@@ -198,9 +226,10 @@ function clearPending(key) {
 // (Spielkalender, Bewertung, Events, Autonachricht) verwenden.
 
 let BOT_OWNER_ID = null;
+let BOT_OWNER_IDS = [];
 
 function isBotOwner(userId) {
-    return !!BOT_OWNER_ID && userId === BOT_OWNER_ID;
+    return !!userId && (userId === BOT_OWNER_ID || BOT_OWNER_IDS.includes(userId));
 }
 
 async function requireBotOwner(interaction) {
@@ -335,6 +364,7 @@ function initializeEntertainmentSystem(client, options = {}) {
     const imagesDir = resolveImagesDir(options, dataDir);
     
     BOT_OWNER_ID = options.botOwnerId || null;
+    BOT_OWNER_IDS = Array.isArray(options.botOwnerIds) ? options.botOwnerIds : [];
     
     console.log("🎬 Entertainment-System wird initialisiert...");
     
@@ -457,6 +487,11 @@ function initializeEntertainmentSystem(client, options = {}) {
             return;
         }
 
+        // Buttons/Selects auf alten Panels haben abgelaufene Tokens -> still ignorieren
+        if (!interaction.isModalSubmit() && isInteractionTokenExpired(interaction)) {
+            return;
+        }
+
         try {
             if (interaction.isButton()) {
                 await handleButtonInteraction(interaction, dataDir, db);
@@ -481,6 +516,9 @@ function initializeEntertainmentSystem(client, options = {}) {
         }
     });
     
+    // Auto-Nachrichten-Versand (HH:MM täglich oder Intervall)
+    startAutoMessageScheduler(client, dataDir);
+
     console.log("✅ Entertainment-System erfolgreich geladen!");
 }
 
@@ -1311,11 +1349,12 @@ async function handleButtonInteraction(interaction, dataDir, db) {
                 break;
                 
             default:
-                await interaction.reply({ content: "❌ Unbekannte Aktion", flags: MessageFlags.Ephemeral }).catch(console.error);
+                await safeReply(interaction, { content: "❌ Unbekannte Aktion", flags: MessageFlags.Ephemeral });
         }
     } catch (error) {
+        if (isUnknownInteractionError(error)) return;
         console.error("❌ Fehler bei Button-Interaction:", error);
-        await interaction.reply({ content: "❌ Ein Fehler ist aufgetreten", flags: MessageFlags.Ephemeral }).catch(console.error);
+        await safeReply(interaction, { content: "❌ Ein Fehler ist aufgetreten", flags: MessageFlags.Ephemeral });
     }
 }
 
@@ -3078,6 +3117,146 @@ function parseAutoFields(fields) {
     };
 }
 
+// =====================================================
+// AUTONACHRICHT – ZEITPLAN / VERSAND
+// Unterstützt "HH:MM" (täglich) und Intervalle wie
+// "30s", "15m", "2h", "1d". Der Bot postet die Nachricht
+// dann automatisch in den gewählten Kanal.
+// =====================================================
+
+function parseAutoTimeSpec(spec) {
+    const s = String(spec || "").trim().toLowerCase();
+    if (!s) return null;
+
+    const daily = s.match(/^(\d{1,2}):(\d{2})$/);
+    if (daily) {
+        const hh = Number(daily[1]);
+        const mm = Number(daily[2]);
+        if (hh < 24 && mm < 60) return { kind: "daily", hh, mm };
+        return null;
+    }
+
+    const interval = s.match(/(\d+)\s*(min|m|h|std|s|sek|d|tag)/);
+    if (interval) {
+        const amount = Number(interval[1]);
+        const unit = interval[2];
+        const ms =
+            unit === "s" || unit === "sek" ? amount * 1000 :
+            unit === "m" || unit === "min" ? amount * 60 * 1000 :
+            unit === "h" || unit === "std" ? amount * 60 * 60 * 1000 :
+            amount * 24 * 60 * 60 * 1000;
+        if (ms > 0) return { kind: "interval", ms };
+    }
+
+    return null;
+}
+
+function isAutoMessageDue(entry, now = new Date()) {
+    const spec = parseAutoTimeSpec(entry.time);
+    if (!spec) return false;
+
+    const lastSent = entry.lastSentAt ? new Date(entry.lastSentAt).getTime() : 0;
+
+    if (spec.kind === "interval") {
+        // Intervall startet ab Erstellung sofort beim nächsten Tick.
+        if (!entry.lastSentAt) return true;
+        return now.getTime() - lastSent >= spec.ms;
+    }
+
+    // Täglich zu HH:MM (Serverzeit des Bots)
+    const target = new Date(now);
+    target.setHours(spec.hh, spec.mm, 0, 0);
+    if (now.getTime() < target.getTime()) return false;
+    return !entry.lastSentAt || lastSent < target.getTime();
+}
+
+async function sendOrUpdateAutoMessage(client, entry) {
+    const guild = await client.guilds.fetch(entry.guildId).catch(() => null);
+    if (!guild) throw new Error(`Guild ${entry.guildId} nicht gefunden`);
+    const channel = await guild.channels.fetch(entry.channel).catch(() => null);
+    if (!channel || !channel.isTextBased()) {
+        throw new Error(`Kanal ${entry.channel} nicht gefunden/kein Textkanal`);
+    }
+
+    const content = String(entry.message || "").slice(0, 2000);
+    if (!content.trim()) return false;
+
+    // Wenn bereits eine Nachricht gepostet wurde: IN PLACE editieren
+    // (nie löschen + neu senden).
+    if (entry.sentChannelId === channel.id && entry.sentMessageId) {
+        try {
+            const existing = await channel.messages.fetch(entry.sentMessageId);
+            await existing.edit({ content });
+            return true;
+        } catch (error) {
+            // Nachricht wurde gelöscht -> neu senden
+            console.log(`ℹ️ Autonachricht ${entry.id}: alte Nachricht nicht mehr da, sende neu.`);
+        }
+    }
+
+    const sent = await channel.send({ content });
+    entry.sentChannelId = channel.id;
+    entry.sentMessageId = sent.id;
+    return true;
+}
+
+// Nach Admin-Bearbeitung: gepostete Nachricht direkt aktualisieren.
+async function syncAutoMessageContent(client, entry) {
+    if (!entry.sentChannelId || !entry.sentMessageId) return;
+    try {
+        await sendOrUpdateAutoMessage(client, entry);
+    } catch (error) {
+        console.error(`❌ Autonachricht ${entry.id} konnte nicht synchronisiert werden:`, error.message);
+    }
+}
+
+async function dispatchAutoMessages(client, dataDir) {
+    const db = loadDatabase(dataDir);
+    const list = db.autoMessages || [];
+    let changed = false;
+    const now = new Date();
+
+    for (const entry of list) {
+        if (entry.active === false) continue;
+        if (!entry.channel || !entry.message) continue;
+        if (!parseAutoTimeSpec(entry.time)) {
+            console.warn(`⚠️ Autonachricht ${entry.id}: ungültige Zeit "${entry.time}" – wird übersprungen.`);
+            continue;
+        }
+        if (!isAutoMessageDue(entry, now)) continue;
+
+        try {
+            const sent = await sendOrUpdateAutoMessage(client, entry);
+            if (sent) {
+                entry.lastSentAt = now.toISOString();
+                changed = true;
+                console.log(`✅ Autonachricht ${entry.id} wurde in Kanal ${entry.channel} gesendet.`);
+            }
+        } catch (error) {
+            console.error(`❌ Autonachricht ${entry.id} Versand fehlgeschlagen:`, error.message);
+        }
+    }
+
+    if (changed) saveDatabase(dataDir, db);
+}
+
+function startAutoMessageScheduler(client, dataDir) {
+    // Erste Prüfung kurz nach Start, danach alle 30 Sekunden.
+    setTimeout(() => {
+        dispatchAutoMessages(client, dataDir).catch(error =>
+            console.error("❌ Auto-Nachrichten-Scheduler Fehler:", error)
+        );
+    }, 15000);
+
+    setInterval(() => {
+        dispatchAutoMessages(client, dataDir).catch(error =>
+            console.error("❌ Auto-Nachrichten-Scheduler Fehler:", error)
+        );
+    }, 30000);
+
+    console.log("🤖 Auto-Nachrichten-Scheduler gestartet (HH:MM täglich oder Intervall z. B. 2h/30m).");
+}
+
 function buildAutoNachrichtEmbed(entry) {
     const active = entry.active !== false;
     
@@ -3415,6 +3594,13 @@ async function handleAdminEditModalSubmit(interaction, dataDir, db, type, entryI
     saveDatabase(dataDir, db);
     
     await updateManagedPanelMessage(interaction.client, config, entry);
+
+    // Bei Autonachrichten: die bereits gepostete Nachricht im Zielkanal
+    // direkt aktualisieren (editieren, nicht löschen + neu senden).
+    if (type === "autoMessages") {
+        await syncAutoMessageContent(interaction.client, entry);
+    }
+
     await showAdminControlPanel(interaction, dataDir, db, type, entryId);
 }
 

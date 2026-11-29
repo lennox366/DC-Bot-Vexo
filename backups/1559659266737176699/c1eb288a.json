@@ -1,0 +1,5954 @@
+{
+  "id": "c1eb288a",
+  "name": "Auto - 7.11.2026, 21:12:38",
+  "created": "2026-11-07T20:12:38.063Z",
+  "guildName": "© 🇩🇪  I 𝐍𝐨𝐯𝐞𝐱 𝐑𝐏  ᵛᶜ| 𝐕𝟏  I🎙 I",
+  "everyonePermissions": "426616990797313",
+  "settings": {
+    "name": "© 🇩🇪  I 𝐍𝐨𝐯𝐞𝐱 𝐑𝐏  ᵛᶜ| 𝐕𝟏  I🎙 I",
+    "verificationLevel": 1
+  },
+  "roles": [
+    {
+      "name": "🚀",
+      "color": 6564053,
+      "permissions": "8793893998952447",
+      "position": 163,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "anti kick",
+      "color": 0,
+      "permissions": "8864262743130111",
+      "position": 150,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "Adminstrator Rechte 🔮",
+      "color": 65499,
+      "permissions": "8",
+      "position": 149,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "{🔑}𝑨𝒍𝒍 𝑲𝒆𝒚𝒔",
+      "color": 65520,
+      "permissions": "594256007122497",
+      "position": 148,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "└───── | Founder ebene | ─────┐",
+      "color": 0,
+      "permissions": "0",
+      "position": 145,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "» | Server Founder I Novex-RP",
+      "color": 15927818,
+      "permissions": "8864262474694631",
+      "position": 144,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "🔑 I| Founders key",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 143,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "——-Owner Ebene——-",
+      "color": 0,
+      "permissions": "132224",
+      "position": 142,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "» | Owner I Novex-RP",
+      "color": 16777215,
+      "permissions": "8864262474694593",
+      "position": 141,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "» | Co.Owner I Novex-RP",
+      "color": 327695,
+      "permissions": "7738344716885953",
+      "position": 140,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "🔑 〢Owners Schlüssel",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 139,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "└───── | DEV ebene | ─────┐",
+      "color": 0,
+      "permissions": "0",
+      "position": 138,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "» | Discord  I Leitung I Novex-RP",
+      "color": 2359551,
+      "permissions": "7738351830433729",
+      "position": 134,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "🔑 |I𝐃𝐢𝐬𝐜𝐨𝐫𝐝 𝐋𝐞𝐢𝐭𝐮𝐧𝐠 𝐒𝐜𝐡𝐥𝐮̈𝐬𝐬𝐞𝐥",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 133,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "» | Developer I Novex-RP",
+      "color": 65469,
+      "permissions": "7738353977917415",
+      "position": 137,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "🔑 | I 𝐃𝐞𝐯𝐥𝐨𝐩𝐞𝐫 𝐒𝐜𝐡𝐥𝐮̈𝐬𝐬𝐞𝐥",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 136,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "└───── | Projekt ebene | ─────┐",
+      "color": 0,
+      "permissions": "8797166765184",
+      "position": 132,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "» | Leitende Projektleitung I Novex RP",
+      "color": 1905941,
+      "permissions": "3164359282343873",
+      "position": 131,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "» | Projektleitung I Novex RP",
+      "color": 1578004,
+      "permissions": "1099650040896",
+      "position": 130,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "» | Stv . Projektleitung I Novex RP",
+      "color": 1775126,
+      "permissions": "1073741952",
+      "position": 129,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "🔑 〢Projektleitung Schlüssel",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 128,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "〢 High Team Ausbilder | Novex RP",
+      "color": 8886702,
+      "permissions": "1202590895168",
+      "position": 127,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "└───── |Haupt ebene | ─────┐",
+      "color": 0,
+      "permissions": "0",
+      "position": 126,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "» | Hauptleitung I Novex-RP",
+      "color": 8486192,
+      "permissions": "7737802057842625",
+      "position": 125,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "» | Stv . Hauptleitung I Novex-RP",
+      "color": 8421447,
+      "permissions": "7737802057842625",
+      "position": 124,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "🔑 〢Hauptleitung Schlüssel",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 123,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "└───── | Gesamtleitung ebene | ─────┐",
+      "color": 0,
+      "permissions": "0",
+      "position": 122,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "» | Gesamtleitung I Novex-RP",
+      "color": 3577974,
+      "permissions": "7738362551074753",
+      "position": 121,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "» | Stv . Gesamtleitung I Novex-RP",
+      "color": 6149034,
+      "permissions": "7738362551074753",
+      "position": 120,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "🔑 〢Gesamtleitung Schlüssel",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 119,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "└───── | HightteamLeitungebene | ─────┐",
+      "color": 0,
+      "permissions": "0",
+      "position": 118,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "» | Highteamleitung I Novex-RP",
+      "color": 6476796,
+      "permissions": "7738362551074753",
+      "position": 117,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "» | Stv . Highteamleitung I Novex-RP",
+      "color": 8314367,
+      "permissions": "7738362551074753",
+      "position": 116,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "└───── | Serverleitung ebene | ─────┐",
+      "color": 0,
+      "permissions": "0",
+      "position": 114,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "» | Serverleitung I Novex-RP",
+      "color": 10382335,
+      "permissions": "7738362551074753",
+      "position": 113,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "» | Stv . Serverleitung I Novex-RP",
+      "color": 10382335,
+      "permissions": "7738362551074785",
+      "position": 112,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "🔑 〢Serverleitung-Schlüssel",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 111,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "└───── | Direktor ebene | ─────┐",
+      "color": 0,
+      "permissions": "0",
+      "position": 110,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "» | Projekt Direktor I Novex-RP",
+      "color": 8547266,
+      "permissions": "7738362551074753",
+      "position": 109,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "» | Direktor I Novex-RP",
+      "color": 8547266,
+      "permissions": "683182982381249",
+      "position": 108,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "» | Stv . Direktor I Novex-RP",
+      "color": 8547266,
+      "permissions": "7738362014202561",
+      "position": 107,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "🔑 〢Direktor-Schlüssel",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 106,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "📊〢Uprank - Downrank",
+      "color": 3577974,
+      "permissions": "0",
+      "position": 105,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "》Leitungsebene 《",
+      "color": 5025232,
+      "permissions": "8814346998976",
+      "position": 104,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "Day One Teamler",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 103,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "└───── |Manager ebene | ─────┐",
+      "color": 0,
+      "permissions": "0",
+      "position": 102,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "» | Leitender Management I Novex RP",
+      "color": 7640178,
+      "permissions": "2251937253072960",
+      "position": 101,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "» |  Management I Novex RP",
+      "color": 7640178,
+      "permissions": "2251937253072960",
+      "position": 100,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "» |  Stv . Management I Novex RP",
+      "color": 7640178,
+      "permissions": "2251937253072960",
+      "position": 99,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "🔑 〢Manager Schlüssel",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 98,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "└───── | Teamleitung ebene | ─────┐",
+      "color": 0,
+      "permissions": "0",
+      "position": 97,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "» |  Leitende Teamleitung I Novex RP",
+      "color": 7640178,
+      "permissions": "2251937253072960",
+      "position": 96,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "» | Teamleitung I Novex RP",
+      "color": 7640178,
+      "permissions": "7389972272616512",
+      "position": 95,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "» |  Stv . Teamleitung I Novex RP",
+      "color": 7640178,
+      "permissions": "7388872757687296",
+      "position": 94,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "🔑 〢Teamleitung Schlüssel",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 93,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "└───── | Regel ebene | ─────┐",
+      "color": 0,
+      "permissions": "0",
+      "position": 92,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "» | Regeverwaltung  I Novex RP",
+      "color": 16735702,
+      "permissions": "6755554060088320",
+      "position": 91,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "» |Stv . Regeverwaltung  I Novex RP",
+      "color": 16735702,
+      "permissions": "6755416621054976",
+      "position": 90,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "└───── | Low HighTeam Ebene | ─────┐",
+      "color": 0,
+      "permissions": "0",
+      "position": 89,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "〢Admin-Leitung | Novex RP",
+      "color": 11156283,
+      "permissions": "4504716318985281",
+      "position": 88,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "〢Mod-Leitung",
+      "color": 3577974,
+      "permissions": "4503926045346881",
+      "position": 87,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "» | Supportleitung  I  Novex RP",
+      "color": 13927485,
+      "permissions": "1408749325377",
+      "position": 86,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "🔑 〢SupportLeitung  Schlüssel",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 85,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "» | HIGH-TEAM",
+      "color": 5767423,
+      "permissions": "1099608228993",
+      "position": 84,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "〢 Highteam Anwärter",
+      "color": 13927485,
+      "permissions": "0",
+      "position": 83,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "└───── | Event Ebene| ─────┐",
+      "color": 0,
+      "permissions": "3073",
+      "position": 82,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "〢Event-Leitung",
+      "color": 3577974,
+      "permissions": "0",
+      "position": 81,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "〢Stv.Event-Leitung",
+      "color": 3577974,
+      "permissions": "0",
+      "position": 80,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "└───── | Frak Ebene | ─────┐",
+      "color": 0,
+      "permissions": "70656",
+      "position": 78,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "〢Fraktionsverwaltung",
+      "color": 11780175,
+      "permissions": "0",
+      "position": 77,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "〢Stv.Fraktionsverwaltung",
+      "color": 15326794,
+      "permissions": "0",
+      "position": 76,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "└───── | Ausbilder Ebene | ─────┐",
+      "color": 0,
+      "permissions": "10033043938369",
+      "position": 74,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "〢Ausbilder",
+      "color": 7634688,
+      "permissions": "0",
+      "position": 73,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "〢Low Ausbilder",
+      "color": 12,
+      "permissions": "0",
+      "position": 72,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "🔑 〢Ausbilder Schlüssel",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 71,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "⟪———Admin Ebene———⟫",
+      "color": 0,
+      "permissions": "9175123921985",
+      "position": 70,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "» | Sr.Adminstrator I  Novex RP",
+      "color": 11156283,
+      "permissions": "1025",
+      "position": 69,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "» | Adminstrator I  Novex RP",
+      "color": 11156283,
+      "permissions": "1025",
+      "position": 68,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "» | Jr.Adminstrator I  Novex RP",
+      "color": 11156283,
+      "permissions": "3072",
+      "position": 67,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "» | Test.Adminstrator I  Novex RP",
+      "color": 11156283,
+      "permissions": "3073",
+      "position": 66,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "⟪———Moderator Ebene———⟫",
+      "color": 0,
+      "permissions": "52289",
+      "position": 65,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "🚨 I| Ingame Rechte",
+      "color": 3577974,
+      "permissions": "1720707884371521",
+      "position": 64,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "🚫〢Ingame Rechte Sperre",
+      "color": 11156283,
+      "permissions": "0",
+      "position": 63,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "» | Sr.Moderator I  Novex RP",
+      "color": 3577974,
+      "permissions": "39994772623168",
+      "position": 62,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "» | Moderator  I  Novex RP",
+      "color": 3577974,
+      "permissions": "39994772623168",
+      "position": 61,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "» | Jr.Moderator I  Novex RP",
+      "color": 3577974,
+      "permissions": "39994772623168",
+      "position": 60,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "» | Test.Moderator I  Novex RP",
+      "color": 3577974,
+      "permissions": "39994772623168",
+      "position": 59,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "⟪———Supporter Ebene———⟫",
+      "color": 0,
+      "permissions": "1024",
+      "position": 58,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "» | Sr.Supporter I Novex RP",
+      "color": 13927485,
+      "permissions": "39994772623168",
+      "position": 57,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "» | Supporter I Novex RP",
+      "color": 13927485,
+      "permissions": "39994772623168",
+      "position": 56,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "» | Jr.Supporter  I Novex RP",
+      "color": 13927485,
+      "permissions": "39994772623168",
+      "position": 55,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "» | Test.Supporter  I Novex RP",
+      "color": 13927485,
+      "permissions": "39994772623168",
+      "position": 54,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "2 Tage Probe Zeit",
+      "color": 0,
+      "permissions": "0",
+      "position": 53,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "⟪———TeamEbene———⟫",
+      "color": 0,
+      "permissions": "1024",
+      "position": 52,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "〢Server Team [🎉]",
+      "color": 65497,
+      "permissions": "4331668608",
+      "position": 51,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "🆘〢Support-ping",
+      "color": 11156283,
+      "permissions": "4348445696",
+      "position": 50,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "=====Neben Rollen=====",
+      "color": 0,
+      "permissions": "0",
+      "position": 49,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "{🏗️} Bau Team",
+      "color": 2067276,
+      "permissions": "1720707884371521",
+      "position": 48,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "📋〢On Duty",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 47,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "〢Bewerbungssperre  permanent",
+      "color": 11156283,
+      "permissions": "0",
+      "position": 46,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "〢Bewerbungssperre 7 Tag",
+      "color": 11156283,
+      "permissions": "0",
+      "position": 45,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "I|Bewerbung Angenommen✅",
+      "color": 3577974,
+      "permissions": "0",
+      "position": 43,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "I| Bewerbung Abgelehnt❌",
+      "color": 16711680,
+      "permissions": "0",
+      "position": 42,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "⟪———BürgerEbene———⟫",
+      "color": 10070709,
+      "permissions": "1024",
+      "position": 29,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "〢Team-Freund",
+      "color": 526344,
+      "permissions": "0",
+      "position": 35,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "〢Partner",
+      "color": 13927485,
+      "permissions": "39994772492096",
+      "position": 32,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "〢VIP",
+      "color": 10382335,
+      "permissions": "39994772492096",
+      "position": 31,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "〢ContentCreator",
+      "color": 4718847,
+      "permissions": "39994772492096",
+      "position": 30,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "⭐️〢Bürger | Novex RP",
+      "color": 65467,
+      "permissions": "39994772492096",
+      "position": 28,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "⟪———WaffenscheinEbene———⟫",
+      "color": 0,
+      "permissions": "0",
+      "position": 25,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "🔫〢Waffenschein A",
+      "color": 3577974,
+      "permissions": "0",
+      "position": 24,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "🔫〢Waffenschein B",
+      "color": 3577974,
+      "permissions": "0",
+      "position": 23,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "🔫〢Waffenschein C",
+      "color": 3577974,
+      "permissions": "0",
+      "position": 22,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "〢Unverifiziert",
+      "color": 327680,
+      "permissions": "1024",
+      "position": 27,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "⟪———AlterEbene———⟫",
+      "color": 0,
+      "permissions": "1024",
+      "position": 21,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "🥳16 - 18 Jahre Alt",
+      "color": 3447003,
+      "permissions": "0",
+      "position": 20,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "😎12-16 Jahre Alt",
+      "color": 3447003,
+      "permissions": "0",
+      "position": 19,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "😊12 Jahre Alt",
+      "color": 3447003,
+      "permissions": "0",
+      "position": 18,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "⟪———GeschlechtsEbene———⟫",
+      "color": 0,
+      "permissions": "1024",
+      "position": 17,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "They/Them",
+      "color": 7419530,
+      "permissions": "0",
+      "position": 16,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "She/Her",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 15,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "He/Him",
+      "color": 3447003,
+      "permissions": "0",
+      "position": 14,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "⟪———PingsEbene———⟫",
+      "color": 0,
+      "permissions": "1024",
+      "position": 13,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "🎁〢 Giveway",
+      "color": 15105570,
+      "permissions": "0",
+      "position": 12,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "👤〢Event Ping",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 11,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "🪪〢Bewerbungsping",
+      "color": 3447003,
+      "permissions": "0",
+      "position": 10,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "🏁〢RP Start Ping",
+      "color": 10038562,
+      "permissions": "0",
+      "position": 9,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "🍭𝑳𝒐𝒍𝒍𝒊",
+      "color": 7419530,
+      "permissions": "8796093022208",
+      "position": 8,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "❤️ I |EX Teamler",
+      "color": 16711680,
+      "permissions": "0",
+      "position": 7,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "𝐋𝐨𝐮𝐧𝐠𝐞 𝐊𝐞𝐲 𝐀𝐫𝐬𝐚𝐦 🔑",
+      "color": 13927485,
+      "permissions": "0",
+      "position": 40,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "Lounge Key Hadi 🔑",
+      "color": 13927485,
+      "permissions": "0",
+      "position": 38,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "└───── | Discord Leitung ebene | ─────┐",
+      "color": 0,
+      "permissions": "0",
+      "position": 135,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "💫Lennox",
+      "color": 10382335,
+      "permissions": "8864262743130111",
+      "position": 165,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[BOT] 🤖 System Novex RP",
+      "color": 10382335,
+      "permissions": "8",
+      "position": 159,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "🇮🇷🤝🇱🇧",
+      "color": 16735702,
+      "permissions": "0",
+      "position": 164,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "⭐️",
+      "color": 11156283,
+      "permissions": "8864262743130111",
+      "position": 166,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "Lounge Key Ryan 🔑",
+      "color": 13927485,
+      "permissions": "0",
+      "position": 37,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "Lounge Key Lennox 🔑",
+      "color": 13927485,
+      "permissions": "0",
+      "position": 39,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "└───── | Lounge Key Ebene | ─────┐",
+      "color": 0,
+      "permissions": "0",
+      "position": 41,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "└───── | Bewerbung  Ebene | ─────┐",
+      "color": 0,
+      "permissions": "0",
+      "position": 44,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "Highteamleitung Schlüssel 🔑",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 115,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "🔑 | I Fraktion Büro Key",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 75,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "🔑 | I Eventleitung Büro Key🔑",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 79,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "Lounge Key Ludi 🔑",
+      "color": 13927485,
+      "permissions": "0",
+      "position": 36,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "Ehemaliges Teammitglied 🖤",
+      "color": 16777215,
+      "permissions": "0",
+      "position": 34,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "—————————————————————————————-",
+      "color": 0,
+      "permissions": "0",
+      "position": 33,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "Bots---",
+      "color": 0,
+      "permissions": "0",
+      "position": 158,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[⚠️] 1 Warn",
+      "color": 10038562,
+      "permissions": "0",
+      "position": 6,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[⚠️] 2 Warn",
+      "color": 10038562,
+      "permissions": "0",
+      "position": 5,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[⚠️] 3 Warn",
+      "color": 10038562,
+      "permissions": "0",
+      "position": 4,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "=====TEAM WARN EBENE=====",
+      "color": 0,
+      "permissions": "0",
+      "position": 3,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "» | Server Besitzer | Novex-RP",
+      "color": 16777215,
+      "permissions": "8864262743130111",
+      "position": 146,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "——— | Besitzer ebene |———",
+      "color": 0,
+      "permissions": "1024",
+      "position": 147,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "© | Novex-RP I Bot System",
+      "color": 0,
+      "permissions": "0",
+      "position": 1,
+      "hoist": false,
+      "mentionable": false
+    }
+  ],
+  "categories": [
+    {
+      "name": "════𝙋𝘼𝙍𝙏𝙉𝙀𝙍𝙎𝘾𝙃𝘼𝙁𝙏════",
+      "position": 9,
+      "overwrites": []
+    },
+    {
+      "name": "✉️〢Support Ticket",
+      "position": 21,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "0"
+        }
+      ]
+    },
+    {
+      "name": "🏭〢fraktionen Ticket",
+      "position": 23,
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "name": "════𝘾𝙊𝙈𝙈𝙐𝙉𝙄𝙏𝙔════",
+      "position": 6,
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "377957125120",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "name": "════𝙎𝙀𝙍𝙑𝙀𝙍/𝙎𝙏𝘼𝙏𝙎════",
+      "position": 0,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "377957173312"
+        }
+      ]
+    },
+    {
+      "name": "═══════ 𝘽𝙀𝙒𝙀𝙍𝘽𝙐𝙉𝙂 𝐓𝐚𝐥𝐤 ═══════",
+      "position": 14,
+      "overwrites": []
+    },
+    {
+      "name": "🚨 Beschwerde",
+      "position": 22,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "0"
+        }
+      ]
+    },
+    {
+      "name": "════𝐒𝐞𝐫𝐯𝐞𝐫 𝐒𝐭𝐚𝐭𝐮𝐬════",
+      "position": 32,
+      "overwrites": []
+    },
+    {
+      "name": "════𝙍𝙋 𝙍𝙀𝙂𝙀𝙇𝙒𝙀𝙍𝙆════",
+      "position": 3,
+      "overwrites": []
+    },
+    {
+      "name": "🏡〢 Immobilien ticket",
+      "position": 28,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "0"
+        }
+      ]
+    },
+    {
+      "name": "════𝙄𝙉𝙂𝘼𝙈𝙀 𝙄𝙉𝙁𝙊𝙍𝙈𝘼𝙏𝙄𝙊𝙉𝙀𝙉════",
+      "position": 5,
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "377957124096"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "name": "👥〢High Team Ticket",
+      "position": 26,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "0"
+        }
+      ]
+    },
+    {
+      "name": "Dev",
+      "position": 31,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ]
+    },
+    {
+      "name": "|👤ᴛᴇᴀᴍ-ʙᴇʀᴇɪᴄʜ👤|",
+      "position": 16,
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "377957125120",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "name": "════𝙑𝙀𝙍𝙄𝙁𝙄𝙕𝙄𝙀𝙍𝙐𝙉𝙂════",
+      "position": 1,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "1024",
+          "deny": "2048"
+        }
+      ]
+    },
+    {
+      "name": "════𝙏𝙄𝘾𝙆𝙀𝙏𝙎════",
+      "position": 10,
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1049600",
+          "deny": "377957124096"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "name": "════𝙏𝘼𝙇𝙆𝙎════",
+      "position": 7,
+      "overwrites": []
+    },
+    {
+      "name": "└───── |📉Logs.2.📉| ─────┐",
+      "position": 19,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "name": "════𝙁𝙍𝘼𝙆𝙏𝙄𝙊𝙉════",
+      "position": 8,
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "377957124096"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "name": "🔫〢Waffenschein",
+      "position": 24,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "0"
+        }
+      ]
+    },
+    {
+      "name": "════𝙍𝙋 𝙄𝙉𝙁𝙊𝙍𝙈𝘼𝙏𝙄𝙊𝙉════",
+      "position": 4,
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1049600",
+          "deny": "377957140480"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "name": "📋〢Leitung Ticket",
+      "position": 25,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "0"
+        }
+      ]
+    },
+    {
+      "name": "════𝙀𝙄𝙉𝙂𝘼𝙉𝙂𝙎𝙃𝘼𝙇𝙇𝙀════",
+      "position": 2,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "377957124096"
+        }
+      ]
+    },
+    {
+      "name": "|🗄️ɪɴɢᴀᴍᴇ ʙᴇʀᴇɪᴄʜ🗄️|",
+      "position": 17,
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "1049600",
+          "deny": "309237647360"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "name": "🤝〢Partnerschaft Ticket",
+      "position": 27,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "0"
+        }
+      ]
+    },
+    {
+      "name": "════𝐋𝐨𝐮𝐧𝐠𝐞𝐬════",
+      "position": 12,
+      "overwrites": []
+    },
+    {
+      "name": "👥〢Owner/Co.OwnerTicket",
+      "position": 30,
+      "overwrites": []
+    },
+    {
+      "name": "└───── |📞Support📞| ─────┐",
+      "position": 11,
+      "overwrites": [
+        {
+          "role": "🚀",
+          "allow": "0",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "name": "👥〢Termin Ticket",
+      "position": 29,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "0"
+        }
+      ]
+    },
+    {
+      "name": "└───── |💼 Büros 💼| ─────┐",
+      "position": 13,
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "2098176",
+          "deny": "1048576"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "275686362640"
+        }
+      ]
+    },
+    {
+      "name": "|🦺HighTeam Bereich🦺|",
+      "position": 18,
+      "overwrites": [
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "377958173696",
+          "deny": "1"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "name": "Offene Tickets: 0",
+      "position": 20,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "0"
+        }
+      ]
+    },
+    {
+      "name": "|📌ᴛᴇᴀᴍ ɪɴꜰᴏꜱ 📌|",
+      "position": 15,
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "1049600",
+          "deny": "377957124096"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "name": "├⟦📞⟧・𝗦𝘂𝗽𝗽𝗼𝗿𝘁 9",
+      "type": 2,
+      "position": 9,
+      "category": "└───── |📞Support📞| ─────┐",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "3147264",
+          "deny": "4398046511104"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000,
+      "userLimit": 6
+    },
+    {
+      "name": "🛡️∙ Server Code: 71mr4fcr",
+      "type": 2,
+      "position": 4,
+      "category": "════𝙎𝙀𝙍𝙑𝙀𝙍/𝙎𝙏𝘼𝙏𝙎════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "1048576"
+        },
+        {
+          "role": "@everyone",
+          "allow": "2098176",
+          "deny": "377958221888"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "🤖・Bots: 11 Bots",
+      "type": 2,
+      "position": 1,
+      "category": "════𝙎𝙀𝙍𝙑𝙀𝙍/𝙎𝙏𝘼𝙏𝙎════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "1048576"
+        },
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "1048576"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "dev",
+      "type": 0,
+      "position": 0,
+      "category": "Dev",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╭⟦📄⟧・𝐈𝐂-𝐑𝐞𝐠𝐞𝐥𝐰𝐞𝐫𝐤",
+      "type": 0,
+      "position": 0,
+      "category": "════𝙍𝙋 𝙍𝙀𝙂𝙀𝙇𝙒𝙀𝙍𝙆════",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1049600",
+          "deny": "377957140480"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦🔐⟧・𝐒𝐞𝐫𝐯𝐞𝐫-𝐂𝐨𝐝𝐞",
+      "type": 0,
+      "position": 1,
+      "category": "════𝙄𝙉𝙂𝘼𝙈𝙀 𝙄𝙉𝙁𝙊𝙍𝙈𝘼𝙏𝙄𝙊𝙉𝙀𝙉════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "377957124096"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦👮‍♂️⟧・𝐅𝐫𝐚𝐤𝐭𝐢𝐨𝐧𝐞𝐧",
+      "type": 0,
+      "position": 2,
+      "category": "════𝙁𝙍𝘼𝙆𝙏𝙄𝙊𝙉════",
+      "overwrites": [
+        {
+          "role": "〢Stv.Fraktionsverwaltung",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "377957124096"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢Fraktionsverwaltung",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦🎉-⟧・𝐕𝐞𝐫𝐥𝐨𝐬𝐮𝐧𝐠",
+      "type": 0,
+      "position": 1,
+      "category": "════𝙍𝙋 𝙄𝙉𝙁𝙊𝙍𝙈𝘼𝙏𝙄𝙊𝙉════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "377957124096"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 15
+    },
+    {
+      "name": "╭⟦💬⟧・𝐂𝐡𝐚𝐭",
+      "type": 0,
+      "position": 0,
+      "category": "════𝘾𝙊𝙈𝙈𝙐𝙉𝙄𝙏𝙔════",
+      "overwrites": [
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "377957125120",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "0"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 15
+    },
+    {
+      "name": "🏠・immobilien-ticket・champnba",
+      "type": 0,
+      "position": 0,
+      "category": "🏡〢 Immobilien ticket",
+      "overwrites": [
+        {
+          "role": "» | Server Founder I Novex-RP",
+          "allow": "101376",
+          "deny": "0"
+        },
+        {
+          "role": "〢Fraktionsverwaltung",
+          "allow": "101376",
+          "deny": "0"
+        },
+        {
+          "role": "» | Developer I Novex-RP",
+          "allow": "101376",
+          "deny": "0"
+        },
+        {
+          "role": "» | Discord  I Leitung I Novex-RP",
+          "allow": "101376",
+          "deny": "0"
+        },
+        {
+          "role": "» | Owner I Novex-RP",
+          "allow": "101376",
+          "deny": "0"
+        },
+        {
+          "role": "» | Co.Owner I Novex-RP",
+          "allow": "101376",
+          "deny": "0"
+        },
+        {
+          "role": "〢Stv.Fraktionsverwaltung",
+          "allow": "101376",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": "NOVEX ticket | 654922966672343050 | immobilien",
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦💬⟧・𝗛𝗶𝗴𝗵-𝗧𝗲𝗮𝗺-𝗖𝗵𝗮𝘁",
+      "type": 0,
+      "position": 1,
+      "category": "|🦺HighTeam Bereich🦺|",
+      "overwrites": [
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "377958173696",
+          "deny": "1"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦📣⟧・𝗦𝗲𝗿𝘃𝗲𝗿𝗧𝗲𝗮𝗺-𝗣𝗶𝗻𝗴",
+      "type": 0,
+      "position": 1,
+      "category": "|📌ᴛᴇᴀᴍ ɪɴꜰᴏꜱ 📌|",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "1049600",
+          "deny": "377957124096"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "309237648384",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦💻⟧・𝐄𝐮𝐞𝐫-𝐒𝐞𝐭𝐮𝐩𝐬",
+      "type": 0,
+      "position": 1,
+      "category": "════𝘾𝙊𝙈𝙈𝙐𝙉𝙄𝙏𝙔════",
+      "overwrites": [
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "377957125120",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 15
+    },
+    {
+      "name": "├⟦🤲⟧・𝐁𝐞𝐰𝐞𝐫𝐛𝐮𝐧𝐠𝐬𝐆𝐞𝐬𝐩𝐫ä𝐜𝐡 1",
+      "type": 2,
+      "position": 1,
+      "category": "═══════ 𝘽𝙀𝙒𝙀𝙍𝘽𝙐𝙉𝙂 𝐓𝐚𝐥𝐤 ═══════",
+      "overwrites": [
+        {
+          "role": "〢 Highteam Anwärter",
+          "allow": "3147264",
+          "deny": "0"
+        },
+        {
+          "role": "I|Bewerbung Angenommen✅",
+          "allow": "2098688",
+          "deny": "309238695936"
+        },
+        {
+          "role": "〢Ausbilder",
+          "allow": "3147264",
+          "deny": "0"
+        },
+        {
+          "role": "〢Low Ausbilder",
+          "allow": "3147264",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "〢 High Team Ausbilder | Novex RP",
+          "allow": "3147264",
+          "deny": "0"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "└───── | Ausbilder Ebene | ─────┐",
+          "allow": "1049600",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000,
+      "userLimit": 4
+    },
+    {
+      "name": "ticket-111",
+      "type": 0,
+      "position": 1,
+      "category": "👥〢Owner/Co.OwnerTicket",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "103079218176"
+        },
+        {
+          "role": "└───── | Founder ebene | ─────┐",
+          "allow": "117760",
+          "deny": "0"
+        },
+        {
+          "role": "——-Owner Ebene——-",
+          "allow": "117760",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦📞⟧・𝗦𝘂𝗽𝗽𝗼𝗿𝘁 2",
+      "type": 2,
+      "position": 2,
+      "category": "└───── |📞Support📞| ─────┐",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "3147264",
+          "deny": "4398046511104"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000,
+      "userLimit": 6
+    },
+    {
+      "name": "├⟦📹⟧・𝐌𝐞𝐝𝐢𝐞𝐧",
+      "type": 0,
+      "position": 3,
+      "category": "════𝘾𝙊𝙈𝙈𝙐𝙉𝙄𝙏𝙔════",
+      "overwrites": [
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "377957155904",
+          "deny": "2048"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 15
+    },
+    {
+      "name": "├⟦🔟⟧・𝐙𝐚̈𝐡𝐥𝐞𝐧",
+      "type": 0,
+      "position": 2,
+      "category": "════𝘾𝙊𝙈𝙈𝙐𝙉𝙄𝙏𝙔════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "2048",
+          "deny": "103079216192"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "3072"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 10
+    },
+    {
+      "name": "ticket-163",
+      "type": 0,
+      "position": 4,
+      "category": "🏡〢 Immobilien ticket",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "103079218176"
+        },
+        {
+          "role": "〢Stv.Fraktionsverwaltung",
+          "allow": "117760",
+          "deny": "0"
+        },
+        {
+          "role": "〢Fraktionsverwaltung",
+          "allow": "117760",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "🎶|I 𝐋𝐨𝐮𝐧𝐠𝐞 𝐯𝐨𝐧 𝐀𝐫𝐬𝐚𝐦",
+      "type": 2,
+      "position": 1,
+      "category": "════𝐋𝐨𝐮𝐧𝐠𝐞𝐬════",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "1024",
+          "deny": "1048576"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "1048576"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "𝐋𝐨𝐮𝐧𝐠𝐞 𝐊𝐞𝐲 𝐀𝐫𝐬𝐚𝐦 🔑",
+          "allow": "3146752",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "╭⟦📁⟧𝐈𝐧𝐠𝐚𝐦𝐞-𝐛𝐚𝐧-𝐥𝐨𝐠𝐬",
+      "type": 0,
+      "position": 0,
+      "category": "|🗄️ɪɴɢᴀᴍᴇ ʙᴇʀᴇɪᴄʜ🗄️|",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "1024",
+          "deny": "377957124096"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "🏠・immobilien-ticket・linus_ay_",
+      "type": 0,
+      "position": 2,
+      "category": "🏡〢 Immobilien ticket",
+      "overwrites": [
+        {
+          "role": "» | Server Founder I Novex-RP",
+          "allow": "101376",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢Fraktionsverwaltung",
+          "allow": "101376",
+          "deny": "0"
+        },
+        {
+          "role": "» | Developer I Novex-RP",
+          "allow": "101376",
+          "deny": "0"
+        },
+        {
+          "role": "» | Discord  I Leitung I Novex-RP",
+          "allow": "101376",
+          "deny": "0"
+        },
+        {
+          "role": "〢Stv.Fraktionsverwaltung",
+          "allow": "101376",
+          "deny": "0"
+        },
+        {
+          "role": "» | Co.Owner I Novex-RP",
+          "allow": "101376",
+          "deny": "0"
+        },
+        {
+          "role": "» | Owner I Novex-RP",
+          "allow": "101376",
+          "deny": "0"
+        }
+      ],
+      "topic": "NOVEX ticket | 1225067247270101095 | immobilien",
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "👤・Members: 10437 Members",
+      "type": 2,
+      "position": 0,
+      "category": "════𝙎𝙀𝙍𝙑𝙀𝙍/𝙎𝙏𝘼𝙏𝙎════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "1048576"
+        },
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "377960319040"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "🛡️∙ Dizzy Code: nvrp-vc",
+      "type": 2,
+      "position": 5,
+      "category": "════𝙎𝙀𝙍𝙑𝙀𝙍/𝙎𝙏𝘼𝙏𝙎════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "1048576"
+        },
+        {
+          "role": "@everyone",
+          "allow": "2098176",
+          "deny": "377958221888"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "├⟦📅⟧・𝗔𝗯𝗺𝗲𝗹𝗱𝘂𝗻𝗴",
+      "type": 0,
+      "position": 2,
+      "category": "|👤ᴛᴇᴀᴍ-ʙᴇʀᴇɪᴄʜ👤|",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╭⟦📣⟧𝗛𝗶𝗴𝗵𝘁𝗲𝗮𝗺-𝗶𝗻𝗳𝗼𝗺𝗮𝘁𝗶𝗼𝗻𝗲𝗻",
+      "type": 0,
+      "position": 0,
+      "category": "|🦺HighTeam Bereich🦺|",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "0",
+          "deny": "3072"
+        },
+        {
+          "role": "» | Server Founder I Novex-RP",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "0",
+          "deny": "3072"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "3072"
+        },
+        {
+          "role": "» | Owner I Novex-RP",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "» | Co.Owner I Novex-RP",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "1049664",
+          "deny": "377957124097"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╭⟦📥⟧・𝐕𝐞𝐫𝐢𝐟𝐲",
+      "type": 0,
+      "position": 0,
+      "category": "════𝙑𝙀𝙍𝙄𝙁𝙄𝙕𝙄𝙀𝙍𝙐𝙉𝙂════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "66624",
+          "deny": "6755932017453056"
+        },
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "66624",
+          "deny": "7389252862539776"
+        },
+        {
+          "role": "» | Discord  I Leitung I Novex-RP",
+          "allow": "3072",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦🧳⟧・𝐇𝐚𝐮𝐩𝐭𝐥𝐞𝐢𝐭𝐮𝐧𝐠",
+      "type": 2,
+      "position": 6,
+      "category": "└───── |💼 Büros 💼| ─────┐",
+      "overwrites": [
+        {
+          "role": "🔑 〢Hauptleitung Schlüssel",
+          "allow": "3147264",
+          "deny": "0"
+        },
+        {
+          "role": "{🔑}𝑨𝒍𝒍 𝑲𝒆𝒚𝒔",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "2098688",
+          "deny": "1048576"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "806355984"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "├⟦📣⟧・𝐅𝐫𝐚𝐤𝐭𝐢𝐨𝐧𝐬-𝐀𝐧𝐤ü𝐧𝐝𝐢𝐠𝐮𝐧𝐠",
+      "type": 0,
+      "position": 1,
+      "category": "════𝙁𝙍𝘼𝙆𝙏𝙄𝙊𝙉════",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "1088",
+          "deny": "103079217152"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1088",
+          "deny": "377957124096"
+        },
+        {
+          "role": "〢Fraktionsverwaltung",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢Stv.Fraktionsverwaltung",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "3072",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦🏡⟧・𝐈𝐦𝐦𝐨𝐛𝐥𝐢𝐥𝐢𝐞𝐧-𝐋𝐢𝐬𝐭𝐞",
+      "type": 0,
+      "position": 4,
+      "category": "════𝙁𝙍𝘼𝙆𝙏𝙄𝙊𝙉════",
+      "overwrites": [
+        {
+          "role": "〢Stv.Fraktionsverwaltung",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "377957124096"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢Fraktionsverwaltung",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦✔️⟧・𝐔𝐩𝐫𝐚𝐧𝐤-𝐄𝐦𝐩𝐟𝐨𝐡𝐥𝐞𝐧",
+      "type": 0,
+      "position": 2,
+      "category": "|🦺HighTeam Bereich🦺|",
+      "overwrites": [
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "377958173696",
+          "deny": "1"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "ticket-182",
+      "type": 0,
+      "position": 2,
+      "category": "🚨 Beschwerde",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "103079218176"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "117760",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "ticket-166",
+      "type": 0,
+      "position": 3,
+      "category": "👥〢Owner/Co.OwnerTicket",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "103079218176"
+        },
+        {
+          "role": "└───── | Founder ebene | ─────┐",
+          "allow": "117760",
+          "deny": "0"
+        },
+        {
+          "role": "——-Owner Ebene——-",
+          "allow": "117760",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "「🛡️」・moderation-logs",
+      "type": 0,
+      "position": 4,
+      "category": "└───── |📉Logs.2.📉| ─────┐",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦📞⟧・𝗦𝘂𝗽𝗽𝗼𝗿𝘁 10",
+      "type": 2,
+      "position": 10,
+      "category": "└───── |📞Support📞| ─────┐",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "3147264",
+          "deny": "4398046511104"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000,
+      "userLimit": 6
+    },
+    {
+      "name": "╭⟦🧳⟧𝐁ü𝐫𝐨-𝗪𝗮𝗿𝘁𝗲𝗿𝗮𝘂𝗺",
+      "type": 2,
+      "position": 0,
+      "category": "└───── |💼 Büros 💼| ─────┐",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1049600",
+          "deny": "2097152"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "275686362640"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "├⟦🦺⟧・𝐓𝐞𝐚𝐦-𝐋𝐢𝐬𝐭",
+      "type": 0,
+      "position": 2,
+      "category": "════𝙍𝙋 𝙄𝙉𝙁𝙊𝙍𝙈𝘼𝙏𝙄𝙊𝙉════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1049600",
+          "deny": "377957140480"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "💎・Boosts: 63 Boosts",
+      "type": 2,
+      "position": 2,
+      "category": "════𝙎𝙀𝙍𝙑𝙀𝙍/𝙎𝙏𝘼𝙏𝙎════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "1048576"
+        },
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "1048576"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "╰⟦💎⟧・𝐕𝐈𝐏 𝐋𝐨𝐮𝐧𝐠𝐞",
+      "type": 2,
+      "position": 3,
+      "category": "════𝙏𝘼𝙇𝙆𝙎════",
+      "overwrites": [
+        {
+          "role": "〢VIP",
+          "allow": "3147264",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "3145728",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "╰⟦🤡⟧・𝐖𝐚𝐥𝐥-𝐎𝐟-𝐒𝐡𝐚𝐦𝐞",
+      "type": 0,
+      "position": 5,
+      "category": "════𝘾𝙊𝙈𝙈𝙐𝙉𝙄𝙏𝙔════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "377957123072",
+          "deny": "2048"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "——-Owner Ebene——-",
+          "allow": "3072",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "ticket-172",
+      "type": 0,
+      "position": 1,
+      "category": "🏭〢fraktionen Ticket",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "103079218176"
+        },
+        {
+          "role": "〢Stv.Fraktionsverwaltung",
+          "allow": "117760",
+          "deny": "0"
+        },
+        {
+          "role": "〢Fraktionsverwaltung",
+          "allow": "117760",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦📞⟧・𝗦𝘂𝗽𝗽𝗼𝗿𝘁 4",
+      "type": 2,
+      "position": 4,
+      "category": "└───── |📞Support📞| ─────┐",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "3147264",
+          "deny": "4398046511104"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000,
+      "userLimit": 6
+    },
+    {
+      "name": "🎶|I 𝐋𝐨𝐮𝐧𝐠𝐞 𝐯𝐨𝐧 𝐋𝐞𝐧𝐧𝐨𝐱",
+      "type": 2,
+      "position": 0,
+      "category": "════𝐋𝐨𝐮𝐧𝐠𝐞𝐬════",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "1024",
+          "deny": "1048576"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "1048576"
+        },
+        {
+          "role": "Lounge Key Lennox 🔑",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "├⟦🔱⟧・𝐁𝐞𝐰𝐞𝐫𝐛𝐮𝐧𝐠",
+      "type": 0,
+      "position": 1,
+      "category": "════𝙏𝙄𝘾𝙆𝙀𝙏𝙎════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1049600",
+          "deny": "377957124096"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦⏳⟧・𝐒𝐮𝐩𝐩𝐨𝐫𝐭-𝐖𝐚𝐫𝐭𝐞𝐫𝐚𝐮𝐦",
+      "type": 2,
+      "position": 0,
+      "category": "└───── |📞Support📞| ─────┐",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1049600",
+          "deny": "2097664"
+        },
+        {
+          "role": "🚀",
+          "allow": "0",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "├⟦⛔⟧・𝐁𝐥𝐚𝐜𝐤-𝐋𝐢𝐬𝐭",
+      "type": 0,
+      "position": 4,
+      "category": "════𝘾𝙊𝙈𝙈𝙐𝙉𝙄𝙏𝙔════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "377957123072",
+          "deny": "2048"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╭⟦🏆⟧・𝐄𝐯𝐞𝐧𝐭-𝐀𝐧𝐤ü𝐧𝐝𝐢𝐠𝐮𝐧𝐠",
+      "type": 0,
+      "position": 0,
+      "category": "════𝙁𝙍𝘼𝙆𝙏𝙄𝙊𝙉════",
+      "overwrites": [
+        {
+          "role": "└───── | Event Ebene| ─────┐",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "377957124096"
+        },
+        {
+          "role": "〢Event-Leitung",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "〢Stv.Event-Leitung",
+          "allow": "3072",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦📞⟧・𝗦𝘂𝗽𝗽𝗼𝗿𝘁 7",
+      "type": 2,
+      "position": 7,
+      "category": "└───── |📞Support📞| ─────┐",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "3147264",
+          "deny": "4398046511104"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000,
+      "userLimit": 6
+    },
+    {
+      "name": "├⟦📣⟧・𝗧𝗕-𝗶𝗻𝗳𝗼𝗺𝗮𝘁𝗶𝗼𝗻𝗲𝗻",
+      "type": 0,
+      "position": 2,
+      "category": "|📌ᴛᴇᴀᴍ ɪɴꜰᴏꜱ 📌|",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "1049600",
+          "deny": "377957124096"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "377957125120",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "ticket-171",
+      "type": 0,
+      "position": 5,
+      "category": "🏡〢 Immobilien ticket",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "103079218176"
+        },
+        {
+          "role": "〢Stv.Fraktionsverwaltung",
+          "allow": "117760",
+          "deny": "0"
+        },
+        {
+          "role": "〢Fraktionsverwaltung",
+          "allow": "117760",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦©⟧・𝐂𝐨𝐩𝐲𝐫𝐢𝐠𝐡𝐭-𝐒𝐜𝐡𝐮𝐭𝐳",
+      "type": 0,
+      "position": 1,
+      "category": "════𝙍𝙋 𝙍𝙀𝙂𝙀𝙇𝙒𝙀𝙍𝙆════",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1049600",
+          "deny": "377957140480"
+        },
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╰⟦🚨⟧・𝐃𝐢𝐬𝐜𝐨𝐫𝐝-𝐊𝐨𝐧𝐭𝐫𝐨𝐥𝐥𝐞",
+      "type": 0,
+      "position": 1,
+      "category": "════𝙑𝙀𝙍𝙄𝙁𝙄𝙕𝙄𝙀𝙍𝙐𝙉𝙂════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "68672",
+          "deny": "6755932017451008"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "377957125120"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "67648",
+          "deny": "7389252862538752"
+        }
+      ],
+      "topic": "# 🛡️・DISCORD KONTROLLE\n\n👤 **Kontrolliert von:** @Teamler\n\n\n### 🔎 Ergebnis\n\n✅ Keine Auffälligkeiten\n⚠️ Auffälligkeit festgestellt\n❌ Regelverstoß festgestellt\n\n📝 **Notiz:**\nHier kann der Teamler kurz eintragen, was bei der Kontrolle festgestellt wurde.\n\n📢 **Wichtig:**\nBei jeder Kontrolle wird der **zuständige Teamler bzw. die Person, die die Kontrolle angefordert hat, angepingt**, damit sie über das Ergebnis informiert ist.",
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╭⟦🎙️⟧・𝐋𝐨𝐮𝐧𝐠𝐞 𝟏",
+      "type": 2,
+      "position": 0,
+      "category": "════𝙏𝘼𝙇𝙆𝙎════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "3147264",
+          "deny": "4398046511104"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "├⟦📃⟧・𝗕𝗲𝘄𝗲𝗿𝗯𝗲𝗻𝐋𝐨𝐠𝐬",
+      "type": 0,
+      "position": 3,
+      "category": "|🦺HighTeam Bereich🦺|",
+      "overwrites": [
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "role": "〢Ausbilder",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "〢Low Ausbilder",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 High Team Ausbilder | Novex RP",
+          "allow": "1024",
+          "deny": "2048"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╭⟦💬⟧𝗧𝗲𝗮𝗺-𝗰𝗵𝗮𝘁",
+      "type": 0,
+      "position": 0,
+      "category": "|👤ᴛᴇᴀᴍ-ʙᴇʀᴇɪᴄʜ👤|",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "35840",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╰⟦📕⟧・𝐓𝐞𝐚𝐦-𝐉𝐨𝐛𝐬",
+      "type": 0,
+      "position": 6,
+      "category": "|📌ᴛᴇᴀᴍ ɪɴꜰᴏꜱ 📌|",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "1049600",
+          "deny": "377957124096"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "🚀",
+          "allow": "0",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "ticket-154",
+      "type": 0,
+      "position": 3,
+      "category": "🏡〢 Immobilien ticket",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "103079218176"
+        },
+        {
+          "role": "〢Stv.Fraktionsverwaltung",
+          "allow": "117760",
+          "deny": "0"
+        },
+        {
+          "role": "〢Fraktionsverwaltung",
+          "allow": "117760",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦📞⟧・𝗦𝘂𝗽𝗽𝗼𝗿𝘁 1",
+      "type": 2,
+      "position": 1,
+      "category": "└───── |📞Support📞| ─────┐",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "3147264",
+          "deny": "4398046511104"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000,
+      "userLimit": 6
+    },
+    {
+      "name": "╰⟦📰⟧・𝐑𝐏-𝐍𝐞𝐰𝐬",
+      "type": 0,
+      "position": 3,
+      "category": "════𝙍𝙋 𝙄𝙉𝙁𝙊𝙍𝙈𝘼𝙏𝙄𝙊𝙉════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1049600",
+          "deny": "377957140480"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦🧳⟧・𝗣𝗿𝗼𝗷𝗲𝗸𝘁𝗹𝗲𝗶𝘁𝘂𝗻𝗴 𝐁ü𝐫𝐨",
+      "type": 2,
+      "position": 5,
+      "category": "└───── |💼 Büros 💼| ─────┐",
+      "overwrites": [
+        {
+          "role": "{🔑}𝑨𝒍𝒍 𝑲𝒆𝒚𝒔",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "2098688",
+          "deny": "1048576"
+        },
+        {
+          "role": "🔑 〢Projektleitung Schlüssel",
+          "allow": "3147264",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "806355984"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "╭⟦🤝⟧・𝐏𝐚𝐭𝐧𝐞𝐫𝐬𝐜𝐡𝐚𝐟𝐭𝐞𝐧",
+      "type": 15,
+      "position": 0,
+      "category": "════𝙋𝘼𝙍𝙏𝙉𝙀𝙍𝙎𝘾𝙃𝘼𝙁𝙏════",
+      "overwrites": [
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "6755811758435392",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "66624",
+          "deny": "7389147635841024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "65600",
+          "deny": "7389147635842048"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╰⟦📻⟧・𝐃𝐢𝐬𝐜𝐨𝐫𝐝-𝐑𝐞𝐠𝐞𝐥𝐰𝐞𝐫𝐤",
+      "type": 0,
+      "position": 2,
+      "category": "════𝙍𝙋 𝙍𝙀𝙂𝙀𝙇𝙒𝙀𝙍𝙆════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "377957124096"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╭⟦📌⟧・𝐁𝐞𝐰𝐞𝐫𝐛𝐮𝐧𝐠𝐬-𝐈𝐧𝐟𝐨",
+      "type": 5,
+      "position": 0,
+      "category": "════𝙏𝙄𝘾𝙆𝙀𝙏𝙎════",
+      "overwrites": [
+        {
+          "role": "» | Co.Owner I Novex-RP",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1049600",
+          "deny": "377957140480"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "——-Owner Ebene——-",
+          "allow": "3072",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦📁⟧・𝐁𝐚𝐧𝐥𝐨𝐠𝐬-𝐞𝐢𝐧𝐭𝐫𝐚𝐠",
+      "type": 0,
+      "position": 1,
+      "category": "|🗄️ɪɴɢᴀᴍᴇ ʙᴇʀᴇɪᴄʜ🗄️|",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "1049600",
+          "deny": "309237647360"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦📞⟧・𝗦𝘂𝗽𝗽𝗼𝗿𝘁 8",
+      "type": 2,
+      "position": 8,
+      "category": "└───── |📞Support📞| ─────┐",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "3147264",
+          "deny": "4398046511104"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000,
+      "userLimit": 6
+    },
+    {
+      "name": "ticket-105",
+      "type": 0,
+      "position": 0,
+      "category": "📋〢Leitung Ticket",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "103079218176"
+        },
+        {
+          "role": "》Leitungsebene 《",
+          "allow": "117760",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "「✏️」・edit-logs",
+      "type": 0,
+      "position": 7,
+      "category": "└───── |📉Logs.2.📉| ─────┐",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『📌』𝔹𝕦̈𝕣𝕠-ℙ𝕚𝕟𝕘",
+      "type": 0,
+      "position": 0,
+      "category": "└───── |💼 Büros 💼| ─────┐",
+      "overwrites": [
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "2097152",
+          "deny": "1051648"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "275686362640"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦🧳⟧・𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭",
+      "type": 2,
+      "position": 3,
+      "category": "└───── |💼 Büros 💼| ─────┐",
+      "overwrites": [
+        {
+          "role": "{🔑}𝑨𝒍𝒍 𝑲𝒆𝒚𝒔",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "🔑 | I 𝐃𝐞𝐯𝐥𝐨𝐩𝐞𝐫 𝐒𝐜𝐡𝐥𝐮̈𝐬𝐬𝐞𝐥",
+          "allow": "3147264",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "2098688",
+          "deny": "1048576"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "806355984"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "「🎫」・ticket-logs",
+      "type": 0,
+      "position": 8,
+      "category": "└───── |📉Logs.2.📉| ─────┐",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦🧳⟧・𝐒𝐮𝐩𝐩𝐨𝐫𝐭𝐋𝐞𝐢𝐭𝐮𝐧𝐠",
+      "type": 2,
+      "position": 13,
+      "category": "└───── |💼 Büros 💼| ─────┐",
+      "overwrites": [
+        {
+          "role": "{🔑}𝑨𝒍𝒍 𝑲𝒆𝒚𝒔",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "🔑 〢SupportLeitung  Schlüssel",
+          "allow": "3147264",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "2098688",
+          "deny": "1048576"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "806355984"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "╭⟦📣⟧・𝐀𝐧𝐤ü𝐧𝐝𝐢𝐠𝐮𝐧𝐠𝐞𝐧",
+      "type": 5,
+      "position": 0,
+      "category": "════𝙍𝙋 𝙄𝙉𝙁𝙊𝙍𝙈𝘼𝙏𝙄𝙊𝙉════",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "1088",
+          "deny": "309237663744"
+        },
+        {
+          "role": "» | Server Founder I Novex-RP",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1049664",
+          "deny": "377957140480"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "——-Owner Ebene——-",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "» | Owner I Novex-RP",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "1088",
+          "deny": "2048"
+        },
+        {
+          "role": "» | Co.Owner I Novex-RP",
+          "allow": "3136",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦🧳⟧・𝐄𝐯𝐞𝐧𝐭𝐥𝐞𝐢𝐭𝐮𝐧𝐠 𝐁𝐮̈𝐫𝐨",
+      "type": 2,
+      "position": 14,
+      "category": "└───── |💼 Büros 💼| ─────┐",
+      "overwrites": [
+        {
+          "role": "🔑 | I Eventleitung Büro Key🔑",
+          "allow": "321057461372672",
+          "deny": "0"
+        },
+        {
+          "role": "{🔑}𝑨𝒍𝒍 𝑲𝒆𝒚𝒔",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "2098688",
+          "deny": "1048576"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "806355984"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "「🤖」・bot-logs-alle-logs",
+      "type": 0,
+      "position": 5,
+      "category": "└───── |📉Logs.2.📉| ─────┐",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "「📤」・leave-logs",
+      "type": 0,
+      "position": 3,
+      "category": "└───── |📉Logs.2.📉| ─────┐",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦🧳⟧・𝐆𝐞𝐬𝐚𝐦𝐭𝐥𝐞𝐢𝐭𝐮𝐧𝐠𝐬 𝐁ü𝐫𝐨",
+      "type": 2,
+      "position": 7,
+      "category": "└───── |💼 Büros 💼| ─────┐",
+      "overwrites": [
+        {
+          "role": "{🔑}𝑨𝒍𝒍 𝑲𝒆𝒚𝒔",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "🔑 〢Gesamtleitung Schlüssel",
+          "allow": "3147264",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "2098688",
+          "deny": "1048576"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "806355984"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "├⟦🗄️⟧・𝗕𝗿𝗼𝗮𝗱𝗰𝗮𝘀𝘁-𝗩𝗼𝗿𝗹𝗮𝗴𝗲𝗻",
+      "type": 0,
+      "position": 3,
+      "category": "|🗄️ɪɴɢᴀᴍᴇ ʙᴇʀᴇɪᴄʜ🗄️|",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "1049600",
+          "deny": "309237647360"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦📣⟧・𝗕𝗶𝗼-𝗳ü𝗿-𝗧𝗲𝗮𝗺",
+      "type": 0,
+      "position": 3,
+      "category": "|📌ᴛᴇᴀᴍ ɪɴꜰᴏꜱ 📌|",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "1049600",
+          "deny": "377957124096"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦🤲⟧・𝐁𝐞𝐰𝐞𝐫𝐛𝐮𝐧𝐠𝐬𝐆𝐞𝐬𝐩𝐫ä𝐜𝐡 2",
+      "type": 2,
+      "position": 2,
+      "category": "═══════ 𝘽𝙀𝙒𝙀𝙍𝘽𝙐𝙉𝙂 𝐓𝐚𝐥𝐤 ═══════",
+      "overwrites": [
+        {
+          "role": "〢 Highteam Anwärter",
+          "allow": "3147264",
+          "deny": "0"
+        },
+        {
+          "role": "I|Bewerbung Angenommen✅",
+          "allow": "2098688",
+          "deny": "309238695936"
+        },
+        {
+          "role": "〢Ausbilder",
+          "allow": "3147264",
+          "deny": "0"
+        },
+        {
+          "role": "〢Low Ausbilder",
+          "allow": "3147264",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "〢 High Team Ausbilder | Novex RP",
+          "allow": "3147264",
+          "deny": "0"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "└───── | Ausbilder Ebene | ─────┐",
+          "allow": "1049600",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000,
+      "userLimit": 4
+    },
+    {
+      "name": "├⟦🧳⟧・𝐇𝐢𝐠𝐡𝐭𝐞𝐚𝐦𝐥𝐞𝐢𝐭𝐮𝐧𝐠 𝐁𝐮̈𝐫𝐨",
+      "type": 2,
+      "position": 8,
+      "category": "└───── |💼 Büros 💼| ─────┐",
+      "overwrites": [
+        {
+          "role": "{🔑}𝑨𝒍𝒍 𝑲𝒆𝒚𝒔",
+          "allow": "3147264",
+          "deny": "4398046511104"
+        },
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "2098688",
+          "deny": "4398047559680"
+        },
+        {
+          "role": "Highteamleitung Schlüssel 🔑",
+          "allow": "321057461372672",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "2098688",
+          "deny": "1048576"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "806355984"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "├⟦⏩⟧・𝐕𝐨𝐫𝐥𝐚𝐠𝐞𝐧",
+      "type": 15,
+      "position": 6,
+      "category": "|👤ᴛᴇᴀᴍ-ʙᴇʀᴇɪᴄʜ👤|",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "377957125120",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "🗂️・𝐀𝐥𝐥𝐠𝐞𝐦𝐞𝐢𝐧𝐞-𝐥𝐨𝐠𝐬",
+      "type": 0,
+      "position": 0,
+      "category": "└───── |📉Logs.2.📉| ─────┐",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦⭐⟧・𝐅𝐞𝐞𝐝𝐛𝐚𝐜𝐤",
+      "type": 0,
+      "position": 1,
+      "category": "└───── |📞Support📞| ─────┐",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1049600",
+          "deny": "377957124096"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "ticket-144",
+      "type": 0,
+      "position": 3,
+      "category": "✉️〢Support Ticket",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "103079218176"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "117760",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "ticket-91",
+      "type": 0,
+      "position": 0,
+      "category": "👥〢Owner/Co.OwnerTicket",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "103079218176"
+        },
+        {
+          "role": "└───── | Founder ebene | ─────┐",
+          "allow": "117760",
+          "deny": "0"
+        },
+        {
+          "role": "——-Owner Ebene——-",
+          "allow": "117760",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "ticket-139",
+      "type": 0,
+      "position": 1,
+      "category": "✉️〢Support Ticket",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "103079218176"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "117760",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "ticket-178",
+      "type": 0,
+      "position": 7,
+      "category": "✉️〢Support Ticket",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "103079218176"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "117760",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦📣⟧・𝗧𝗲𝗮𝗺-𝗯𝗲𝘀𝗽𝗿𝗲𝗰𝗵𝘂𝗻𝗴",
+      "type": 13,
+      "position": 0,
+      "category": "|👤ᴛᴇᴀᴍ-ʙᴇʀᴇɪᴄʜ👤|",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "377958173696",
+          "deny": "0"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "4294967296",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000,
+      "userLimit": 10000
+    },
+    {
+      "name": "ticket-162",
+      "type": 0,
+      "position": 2,
+      "category": "👥〢Owner/Co.OwnerTicket",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "103079218176"
+        },
+        {
+          "role": "└───── | Founder ebene | ─────┐",
+          "allow": "117760",
+          "deny": "0"
+        },
+        {
+          "role": "——-Owner Ebene——-",
+          "allow": "117760",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦💎⟧・𝐏𝐚𝐫𝐭𝐧𝐞𝐫-𝐀𝐧𝐟𝐨𝐫𝐝𝐞𝐫𝐮𝐧𝐠𝐞𝐧",
+      "type": 0,
+      "position": 1,
+      "category": "════𝙋𝘼𝙍𝙏𝙉𝙀𝙍𝙎𝘾𝙃𝘼𝙁𝙏════",
+      "overwrites": [
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "274877908992"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦🆘⟧・𝗦𝘂𝗽𝗽𝗼𝗿𝘁-𝗽𝗶𝗻𝗴",
+      "type": 0,
+      "position": 2,
+      "category": "└───── |📞Support📞| ─────┐",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1048576",
+          "deny": "377957125120"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "ticket-175",
+      "type": 0,
+      "position": 5,
+      "category": "✉️〢Support Ticket",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "103079218176"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "117760",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "🏠・immobilien-ticket・matheo087929",
+      "type": 0,
+      "position": 1,
+      "category": "🏡〢 Immobilien ticket",
+      "overwrites": [
+        {
+          "role": "» | Server Founder I Novex-RP",
+          "allow": "101376",
+          "deny": "0"
+        },
+        {
+          "role": "〢Fraktionsverwaltung",
+          "allow": "101376",
+          "deny": "0"
+        },
+        {
+          "role": "» | Developer I Novex-RP",
+          "allow": "101376",
+          "deny": "0"
+        },
+        {
+          "role": "» | Discord  I Leitung I Novex-RP",
+          "allow": "101376",
+          "deny": "0"
+        },
+        {
+          "role": "〢Stv.Fraktionsverwaltung",
+          "allow": "101376",
+          "deny": "0"
+        },
+        {
+          "role": "» | Co.Owner I Novex-RP",
+          "allow": "101376",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "» | Owner I Novex-RP",
+          "allow": "101376",
+          "deny": "0"
+        }
+      ],
+      "topic": "NOVEX ticket | 1411410866925998212 | immobilien",
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦😴⟧・𝐀𝐅𝐊-𝐥𝐨𝐠𝐬",
+      "type": 0,
+      "position": 1,
+      "category": "└───── |📉Logs.2.📉| ─────┐",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "ticket-135",
+      "type": 0,
+      "position": 0,
+      "category": "✉️〢Support Ticket",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "103079218176"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "117760",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "Roles: 167",
+      "type": 2,
+      "position": 3,
+      "category": "════𝙎𝙀𝙍𝙑𝙀𝙍/𝙎𝙏𝘼𝙏𝙎════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "1048576"
+        },
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "1048576"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "├⟦❌⟧・frak-regeln",
+      "type": 0,
+      "position": 6,
+      "category": "════𝙁𝙍𝘼𝙆𝙏𝙄𝙊𝙉════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "377957124096"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "ticket-181",
+      "type": 0,
+      "position": 2,
+      "category": "📋〢Leitung Ticket",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "103079218176"
+        },
+        {
+          "role": "》Leitungsebene 《",
+          "allow": "117760",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "ticket-177",
+      "type": 0,
+      "position": 1,
+      "category": "🚨 Beschwerde",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "103079218176"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "117760",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦🧳⟧・𝐎𝐰𝐧𝐞𝐫 𝐁ü𝐫𝐨",
+      "type": 2,
+      "position": 2,
+      "category": "└───── |💼 Büros 💼| ─────┐",
+      "overwrites": [
+        {
+          "role": "{🔑}𝑨𝒍𝒍 𝑲𝒆𝒚𝒔",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "🔑 〢Owners Schlüssel",
+          "allow": "3147264",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "2098688",
+          "deny": "1048576"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "806355984"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "「🚨」・nuke-alarm",
+      "type": 0,
+      "position": 9,
+      "category": "└───── |📉Logs.2.📉| ─────┐",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╰⟦⚒️⟧・𝐇𝐢𝐠𝐡 𝐓𝐞𝐚𝐦 𝐁𝐞𝐬𝐩𝐫𝐞𝐜𝐡𝐮𝐧𝐠",
+      "type": 13,
+      "position": 1,
+      "category": "|👤ᴛᴇᴀᴍ-ʙᴇʀᴇɪᴄʜ👤|",
+      "overwrites": [
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000,
+      "userLimit": 10000
+    },
+    {
+      "name": "ticket-161",
+      "type": 0,
+      "position": 4,
+      "category": "✉️〢Support Ticket",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "103079218176"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "117760",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦🖨⟧・𝐖𝐞𝐫𝐛𝐮𝐧𝐠",
+      "type": 0,
+      "position": 2,
+      "category": "════𝙋𝘼𝙍𝙏𝙉𝙀𝙍𝙎𝘾𝙃𝘼𝙁𝙏════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦📞⟧・𝗦𝘂𝗽𝗽𝗼𝗿𝘁 6",
+      "type": 2,
+      "position": 6,
+      "category": "└───── |📞Support📞| ─────┐",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "3147264",
+          "deny": "4398046511104"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000,
+      "userLimit": 6
+    },
+    {
+      "name": "├⟦🎙️⟧・𝐋𝐨𝐮𝐧𝐠𝐞 𝟐",
+      "type": 2,
+      "position": 1,
+      "category": "════𝙏𝘼𝙇𝙆𝙎════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "3147264",
+          "deny": "4398046511104"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "rollen",
+      "type": 0,
+      "position": 2,
+      "category": "Dev",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦📕⟧・𝗜𝗰-𝗦𝘁𝗿𝗮𝗳𝗲",
+      "type": 0,
+      "position": 5,
+      "category": "|📌ᴛᴇᴀᴍ ɪɴꜰᴏꜱ 📌|",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "1049600",
+          "deny": "377957124096"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "ticket-132",
+      "type": 0,
+      "position": 0,
+      "category": "🔫〢Waffenschein",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "103079218176"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "117760",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦🧳⟧・𝗠𝗮𝗻𝗮𝗴𝗲𝗿 𝐁ü𝐫𝐨",
+      "type": 2,
+      "position": 11,
+      "category": "└───── |💼 Büros 💼| ─────┐",
+      "overwrites": [
+        {
+          "role": "{🔑}𝑨𝒍𝒍 𝑲𝒆𝒚𝒔",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "2098688",
+          "deny": "1048576"
+        },
+        {
+          "role": "🔑 〢Manager Schlüssel",
+          "allow": "3147264",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "806355984"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "╰⟦🆘⟧・ NOTFALL BESPRECHUNG",
+      "type": 2,
+      "position": 11,
+      "category": "└───── |📞Support📞| ─────┐",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "377960271360",
+          "deny": "4398046511104"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 384000,
+      "userLimit": 99
+    },
+    {
+      "name": "ki",
+      "type": 0,
+      "position": 1,
+      "category": "Dev",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "🎶|I 𝐋𝐨𝐮𝐧𝐠𝐞 𝐯𝐨𝐧 𝐇𝐚𝐝𝐢",
+      "type": 2,
+      "position": 2,
+      "category": "════𝐋𝐨𝐮𝐧𝐠𝐞𝐬════",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "2098688",
+          "deny": "4398047559680"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "2098688",
+          "deny": "4398047559680"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "Lounge Key Hadi 🔑",
+          "allow": "3147264",
+          "deny": "4398046511104"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "ticket-137",
+      "type": 0,
+      "position": 1,
+      "category": "📋〢Leitung Ticket",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "103079218176"
+        },
+        {
+          "role": "》Leitungsebene 《",
+          "allow": "117760",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╭⟦🤲⟧𝐁𝐞𝐰𝐞𝐫𝐛𝐮𝐧𝐠-𝙬𝙖𝙧𝙩𝙚𝙣𝙧𝙖𝙪𝙢",
+      "type": 2,
+      "position": 0,
+      "category": "═══════ 𝘽𝙀𝙒𝙀𝙍𝘽𝙐𝙉𝙂 𝐓𝐚𝐥𝐤 ═══════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1049600",
+          "deny": "2097664"
+        },
+        {
+          "role": "🚀",
+          "allow": "0",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "ticket-129",
+      "type": 0,
+      "position": 0,
+      "category": "👥〢Termin Ticket",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "103079218176"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "117760",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦📕⟧・𝗔𝗸𝘁𝘃𝗶𝘁ä𝘁𝘀-𝗰𝗵𝗲𝗰𝗸",
+      "type": 0,
+      "position": 3,
+      "category": "|👤ᴛᴇᴀᴍ-ʙᴇʀᴇɪᴄʜ👤|",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "377957125120",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦🧳⟧・𝐃𝐢𝐫𝐞𝐤𝐭𝐨𝐫 𝐁ü𝐫𝐨",
+      "type": 2,
+      "position": 10,
+      "category": "└───── |💼 Büros 💼| ─────┐",
+      "overwrites": [
+        {
+          "role": "{🔑}𝑨𝒍𝒍 𝑲𝒆𝒚𝒔",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "2098688",
+          "deny": "1048576"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "806355984"
+        },
+        {
+          "role": "🔑 〢Direktor-Schlüssel",
+          "allow": "3147264",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "╰⟦📁⟧・𝙉𝙖𝙢𝙚𝙩𝙖𝙜𝙨-𝙄𝙣𝙜𝙖𝙢𝙚",
+      "type": 0,
+      "position": 4,
+      "category": "|🗄️ɪɴɢᴀᴍᴇ ʙᴇʀᴇɪᴄʜ🗄️|",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "1049600",
+          "deny": "309237647360"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "ticket-150",
+      "type": 0,
+      "position": 0,
+      "category": "🚨 Beschwerde",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "103079218176"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "117760",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦📕⟧・𝗦𝘁𝗮𝗳𝗳-𝗥𝗲𝗴𝗲𝗹𝘄𝗲𝗿𝗸",
+      "type": 0,
+      "position": 4,
+      "category": "|📌ᴛᴇᴀᴍ ɪɴꜰᴏꜱ 📌|",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "1049600",
+          "deny": "377957124096"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦🥷🏿⟧・𝐈𝐥𝐥𝐞𝐠𝐚𝐥𝐞-𝐅𝐫𝐚𝐤𝐭𝐢𝐨𝐧",
+      "type": 0,
+      "position": 3,
+      "category": "════𝙁𝙍𝘼𝙆𝙏𝙄𝙊𝙉════",
+      "overwrites": [
+        {
+          "role": "〢Stv.Fraktionsverwaltung",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "377957124096"
+        },
+        {
+          "role": "〢Fraktionsverwaltung",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1040"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦🤲⟧・𝐁𝐞𝐰𝐞𝐫𝐛𝐮𝐧𝐠𝐬𝐆𝐞𝐬𝐩𝐫ä𝐜𝐡 3",
+      "type": 2,
+      "position": 3,
+      "category": "═══════ 𝘽𝙀𝙒𝙀𝙍𝘽𝙐𝙉𝙂 𝐓𝐚𝐥𝐤 ═══════",
+      "overwrites": [
+        {
+          "role": "〢 Highteam Anwärter",
+          "allow": "3147264",
+          "deny": "0"
+        },
+        {
+          "role": "I|Bewerbung Angenommen✅",
+          "allow": "2098688",
+          "deny": "309238695936"
+        },
+        {
+          "role": "〢Ausbilder",
+          "allow": "3147264",
+          "deny": "0"
+        },
+        {
+          "role": "〢Low Ausbilder",
+          "allow": "3147264",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "〢 High Team Ausbilder | Novex RP",
+          "allow": "3147264",
+          "deny": "0"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "└───── | Ausbilder Ebene | ─────┐",
+          "allow": "1049600",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000,
+      "userLimit": 4
+    },
+    {
+      "name": "ticket-176",
+      "type": 0,
+      "position": 6,
+      "category": "✉️〢Support Ticket",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "103079218176"
+        },
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "117760",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦🧳⟧・𝐃𝐢𝐬𝐜𝐨𝐫𝐝 𝐋𝐞𝐢𝐭𝐮𝐧𝐠",
+      "type": 2,
+      "position": 4,
+      "category": "└───── |💼 Büros 💼| ─────┐",
+      "overwrites": [
+        {
+          "role": "{🔑}𝑨𝒍𝒍 𝑲𝒆𝒚𝒔",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "2098688",
+          "deny": "1048576"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "806355984"
+        },
+        {
+          "role": "🔑 |I𝐃𝐢𝐬𝐜𝐨𝐫𝐝 𝐋𝐞𝐢𝐭𝐮𝐧𝐠 𝐒𝐜𝐡𝐥𝐮̈𝐬𝐬𝐞𝐥",
+          "allow": "3147264",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "├⟦🧳⟧・𝐓𝐞𝐚𝐦𝐥𝐞𝐢𝐭𝐮𝐧𝐠",
+      "type": 2,
+      "position": 12,
+      "category": "└───── |💼 Büros 💼| ─────┐",
+      "overwrites": [
+        {
+          "role": "{🔑}𝑨𝒍𝒍 𝑲𝒆𝒚𝒔",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "🔑 〢Teamleitung Schlüssel",
+          "allow": "3147264",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "2098688",
+          "deny": "1048576"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "806355984"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "╭⟦🗒️⟧-•-𝗦𝘂𝗽𝗽𝗼𝗿𝘁-𝗖𝗵𝗮𝘁",
+      "type": 0,
+      "position": 0,
+      "category": "└───── |📞Support📞| ─────┐",
+      "overwrites": [
+        {
+          "role": "🚀",
+          "allow": "0",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╰⟦⛑️⟧・𝐒𝐚𝐟𝐞-𝐙𝐨𝐧𝐞𝐬",
+      "type": 0,
+      "position": 2,
+      "category": "════𝙄𝙉𝙂𝘼𝙈𝙀 𝙄𝙉𝙁𝙊𝙍𝙈𝘼𝙏𝙄𝙊𝙉𝙀𝙉════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "377957124096"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "🎶|I 𝐋𝐨𝐮𝐧𝐠𝐞 𝐯𝐨𝐧 𝐑𝐲𝐚𝐧",
+      "type": 2,
+      "position": 3,
+      "category": "════𝐋𝐨𝐮𝐧𝐠𝐞𝐬════",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "1024",
+          "deny": "1048576"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "1048576"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "Lounge Key Ryan 🔑",
+          "allow": "3147264",
+          "deny": "4398046511104"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "「🔒」・security-logs",
+      "type": 0,
+      "position": 6,
+      "category": "└───── |📉Logs.2.📉| ─────┐",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "「📥」・join-logs",
+      "type": 0,
+      "position": 2,
+      "category": "└───── |📉Logs.2.📉| ─────┐",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦📞⟧・𝗦𝘂𝗽𝗽𝗼𝗿𝘁 3",
+      "type": 2,
+      "position": 3,
+      "category": "└───── |📞Support📞| ─────┐",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "3147264",
+          "deny": "4398046511104"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000,
+      "userLimit": 6
+    },
+    {
+      "name": "├⟦🧳⟧・𝗙𝗼𝘂𝗻𝗱𝗲𝗿𝘀 𝗕ü𝗿𝗼",
+      "type": 2,
+      "position": 1,
+      "category": "└───── |💼 Büros 💼| ─────┐",
+      "overwrites": [
+        {
+          "role": "{🔑}𝑨𝒍𝒍 𝑲𝒆𝒚𝒔",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "2098688",
+          "deny": "1048576"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "806355984"
+        },
+        {
+          "role": "🔑 I| Founders key",
+          "allow": "3146752",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "ticket-134",
+      "type": 0,
+      "position": 1,
+      "category": "👥〢Termin Ticket",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "103079218176"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "117760",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "「🔨」・mod-actions",
+      "type": 0,
+      "position": 10,
+      "category": "└───── |📉Logs.2.📉| ─────┐",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦😴⟧・𝐀𝐅𝐊",
+      "type": 2,
+      "position": 2,
+      "category": "════𝙏𝘼𝙇𝙆𝙎════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1049600",
+          "deny": "2097664"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "╭⟦🏁⟧・𝐑𝐏-𝐒𝐭𝐚𝐫𝐭",
+      "type": 0,
+      "position": 0,
+      "category": "════𝙄𝙉𝙂𝘼𝙈𝙀 𝙄𝙉𝙁𝙊𝙍𝙈𝘼𝙏𝙄𝙊𝙉𝙀𝙉════",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "1088",
+          "deny": "2048"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1088",
+          "deny": "377957124096"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "1024",
+          "deny": "2048"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╭⟦👋⟧・𝐄𝐢𝐧𝐫𝐞𝐢𝐬𝐞",
+      "type": 0,
+      "position": 0,
+      "category": "════𝙀𝙄𝙉𝙂𝘼𝙉𝙂𝙎𝙃𝘼𝙇𝙇𝙀════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "377957125120"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╰⟦🤲⟧・𝐁𝐞𝐰𝐞𝐫𝐛𝐮𝐧𝐠𝐬𝐆𝐞𝐬𝐩𝐫ä𝐜𝐡 4",
+      "type": 2,
+      "position": 4,
+      "category": "═══════ 𝘽𝙀𝙒𝙀𝙍𝘽𝙐𝙉𝙂 𝐓𝐚𝐥𝐤 ═══════",
+      "overwrites": [
+        {
+          "role": "〢 Highteam Anwärter",
+          "allow": "3147264",
+          "deny": "0"
+        },
+        {
+          "role": "I|Bewerbung Angenommen✅",
+          "allow": "2098688",
+          "deny": "309238695936"
+        },
+        {
+          "role": "〢Ausbilder",
+          "allow": "3147264",
+          "deny": "0"
+        },
+        {
+          "role": "〢Low Ausbilder",
+          "allow": "3147264",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "〢 High Team Ausbilder | Novex RP",
+          "allow": "3147264",
+          "deny": "0"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "└───── | Ausbilder Ebene | ─────┐",
+          "allow": "1049600",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000,
+      "userLimit": 4
+    },
+    {
+      "name": "ticket-116",
+      "type": 0,
+      "position": 0,
+      "category": "🏭〢fraktionen Ticket",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "103079218176"
+        },
+        {
+          "role": "〢Stv.Fraktionsverwaltung",
+          "allow": "117760",
+          "deny": "0"
+        },
+        {
+          "role": "〢Fraktionsverwaltung",
+          "allow": "117760",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦🎭⟧・𝐋𝐨𝐛-𝐔𝐧𝐝-𝐊𝐫𝐢𝐭𝐢𝐤",
+      "type": 0,
+      "position": 5,
+      "category": "|👤ᴛᴇᴀᴍ-ʙᴇʀᴇɪᴄʜ👤|",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "377957125120",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╰⟦♦️⟧・𝐅𝐫𝐚𝐤-𝐖𝐚𝐫𝐧𝐬",
+      "type": 0,
+      "position": 5,
+      "category": "════𝙁𝙍𝘼𝙆𝙏𝙄𝙊𝙉════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "377957124096"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦📊⟧・𝑰𝒏𝒈𝒂𝒎𝒆-𝑳𝒐𝒈𝒔",
+      "type": 0,
+      "position": 2,
+      "category": "|🗄️ɪɴɢᴀᴍᴇ ʙᴇʀᴇɪᴄʜ🗄️|",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "1049600",
+          "deny": "309237647360"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╰⟦🧑‍💻⟧・𝐏𝐚𝐭𝐧𝐞𝐫-𝐀𝐧𝐟𝐫𝐚𝐠𝐞",
+      "type": 0,
+      "position": 3,
+      "category": "════𝙋𝘼𝙍𝙏𝙉𝙀𝙍𝙎𝘾𝙃𝘼𝙁𝙏════",
+      "overwrites": [
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "274877908992"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╰⟦📄⟧・𝐁𝐞𝐰𝐞𝐫𝐛𝐮𝐧𝐠𝐬𝐟𝐫𝐚𝐠𝐞𝐧",
+      "type": 0,
+      "position": 4,
+      "category": "|🦺HighTeam Bereich🦺|",
+      "overwrites": [
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "377958173696",
+          "deny": "1"
+        },
+        {
+          "role": "〢Ausbilder",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "〢Low Ausbilder",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 High Team Ausbilder | Novex RP",
+          "allow": "1024",
+          "deny": "2048"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╰⟦🧳⟧・𝗔𝘂𝘀𝗯𝗶𝗹𝗱𝗲𝗿",
+      "type": 2,
+      "position": 16,
+      "category": "└───── |💼 Büros 💼| ─────┐",
+      "overwrites": [
+        {
+          "role": "{🔑}𝑨𝒍𝒍 𝑲𝒆𝒚𝒔",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "2098688",
+          "deny": "1048576"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "806355984"
+        },
+        {
+          "role": "🔑 〢Ausbilder Schlüssel",
+          "allow": "3147264",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "╰⟦💌⟧・𝐓𝐢𝐜𝐤𝐞𝐭-𝐒𝐮𝐩𝐩𝐨𝐫𝐭",
+      "type": 0,
+      "position": 2,
+      "category": "════𝙏𝙄𝘾𝙆𝙀𝙏𝙎════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1049600",
+          "deny": "377957124096"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦🧳⟧・𝐅𝐫𝐚𝐤𝐭𝐢𝐨𝐧𝐬𝐥𝐞𝐢𝐭𝐮𝐧𝐠 𝐁𝐮̈𝐫𝐨",
+      "type": 2,
+      "position": 15,
+      "category": "└───── |💼 Büros 💼| ─────┐",
+      "overwrites": [
+        {
+          "role": "{🔑}𝑨𝒍𝒍 𝑲𝒆𝒚𝒔",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "2098688",
+          "deny": "1048576"
+        },
+        {
+          "role": "🔑 | I Fraktion Büro Key",
+          "allow": "321057461372672",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "806355984"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "├⟦🖼️⟧・𝗧𝗲𝗮𝗺-𝐏𝐫𝐨𝐟𝐢𝐥-𝐁𝐢𝐥𝐝𝐞𝐫",
+      "type": 0,
+      "position": 4,
+      "category": "|👤ᴛᴇᴀᴍ-ʙᴇʀᴇɪᴄʜ👤|",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "377957123072",
+          "deny": "2048"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "🎶|I 𝐋𝐨𝐮𝐧𝐠𝐞 𝐯𝐨𝐧 𝐋𝐮𝐝𝐢",
+      "type": 2,
+      "position": 4,
+      "category": "════𝐋𝐨𝐮𝐧𝐠𝐞𝐬════",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "1024",
+          "deny": "3145728"
+        },
+        {
+          "role": "Lounge Key Ludi 🔑",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "3145728"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "ticket-140",
+      "type": 0,
+      "position": 2,
+      "category": "✉️〢Support Ticket",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "103079218176"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "117760",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╰⟦💕⟧・𝐁𝐨𝐨𝐬𝐭𝐬",
+      "type": 0,
+      "position": 1,
+      "category": "════𝙀𝙄𝙉𝙂𝘼𝙉𝙂𝙎𝙃𝘼𝙇𝙇𝙀════",
+      "overwrites": [
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "377957125120"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦📞⟧・𝗦𝘂𝗽𝗽𝗼𝗿𝘁 5",
+      "type": 2,
+      "position": 5,
+      "category": "└───── |📞Support📞| ─────┐",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "3147264",
+          "deny": "4398046511104"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000,
+      "userLimit": 6
+    },
+    {
+      "name": "├⟦📊⟧・𝗧𝗲𝗮𝗺-𝘂𝗽𝗱𝗮𝘁𝗲𝘀",
+      "type": 0,
+      "position": 1,
+      "category": "|👤ᴛᴇᴀᴍ-ʙᴇʀᴇɪᴄʜ👤|",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "1115200",
+          "deny": "377957132288"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "2147486720",
+          "deny": "8192"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "0",
+          "deny": "8515703330569297"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "3072"
+        },
+        {
+          "role": "📊〢Uprank - Downrank",
+          "allow": "2147486720",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╭⟦📣⟧𝗧𝗲𝗮𝗺-𝗶𝗻𝗳𝗼𝗺𝗮𝘁𝗶𝗼𝗻𝗲𝗻",
+      "type": 5,
+      "position": 0,
+      "category": "|📌ᴛᴇᴀᴍ ɪɴꜰᴏꜱ 📌|",
+      "overwrites": [
+        {
+          "role": "〢Server Team [🎉]",
+          "allow": "1049664",
+          "deny": "377957124096"
+        },
+        {
+          "role": "» | Server Founder I Novex-RP",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "3136"
+        },
+        {
+          "role": "» | Teamleitung I Novex RP",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "——-Owner Ebene——-",
+          "allow": "3072",
+          "deny": "16"
+        },
+        {
+          "role": "» |  Leitende Teamleitung I Novex RP",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "» | Owner I Novex-RP",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "» | HIGH-TEAM",
+          "allow": "1088",
+          "deny": "2048"
+        },
+        {
+          "role": "» | Co.Owner I Novex-RP",
+          "allow": "3072",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦🧳⟧・𝐒𝐞𝐫𝐯𝐞𝐫𝐥𝐞𝐢𝐭𝐮𝐧𝐠𝐬 𝐁ü𝐫𝐨",
+      "type": 2,
+      "position": 9,
+      "category": "└───── |💼 Büros 💼| ─────┐",
+      "overwrites": [
+        {
+          "role": "{🔑}𝑨𝒍𝒍 𝑲𝒆𝒚𝒔",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "🔑 〢Serverleitung-Schlüssel",
+          "allow": "3147264",
+          "deny": "0"
+        },
+        {
+          "role": "⭐️〢Bürger | Novex RP",
+          "allow": "2098688",
+          "deny": "1048576"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "806355984"
+        },
+        {
+          "role": "〢Unverifiziert",
+          "allow": "2097664",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    }
+  ]
+}

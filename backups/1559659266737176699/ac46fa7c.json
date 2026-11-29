@@ -1,0 +1,6115 @@
+{
+  "id": "ac46fa7c",
+  "name": "Test",
+  "created": "2026-10-22T16:22:20.755Z",
+  "guildName": "💫 𝐕𝐞𝐱𝐨 𝐑𝐏 ┃ 𝐕𝟏",
+  "everyonePermissions": "532855154656833",
+  "settings": {
+    "name": "💫 𝐕𝐞𝐱𝐨 𝐑𝐏 ┃ 𝐕𝟏",
+    "verificationLevel": 1
+  },
+  "roles": [
+    {
+      "name": "↪ 🏝️ Low Urlaub",
+      "color": 0,
+      "permissions": "0",
+      "position": 87,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "〢 👤V｜Bürger",
+      "color": 10382335,
+      "permissions": "1024",
+      "position": 46,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "[Jr.Admin] ✗ Jr. Administrator",
+      "color": 5025232,
+      "permissions": "7890238251992641",
+      "position": 71,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "Divers",
+      "color": 3066993,
+      "permissions": "0",
+      "position": 5,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑Developer 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 121,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "◈・⚔️ 𝐅𝐫𝐚𝐤𝐭𝐢𝐨𝐧𝐬-𝐏𝐢𝐧𝐠",
+      "color": 787304,
+      "permissions": "0",
+      "position": 31,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[Admin] ✗ Administrator",
+      "color": 5025232,
+      "permissions": "7890238251992641",
+      "position": 72,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "[T-Sup] ✗ Test Supporter",
+      "color": 3577974,
+      "permissions": "7890238251992641",
+      "position": 61,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "〢Teamsperre",
+      "color": 16711684,
+      "permissions": "0",
+      "position": 48,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "━━Supervisor━━",
+      "color": 0,
+      "permissions": "0",
+      "position": 94,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "Unverified",
+      "color": 0,
+      "permissions": "0",
+      "position": 35,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "━━Administrator━━",
+      "color": 0,
+      "permissions": "0",
+      "position": 70,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "◈・🔄 𝐔𝐩𝐝𝐚𝐭𝐞-𝐏𝐢𝐧𝐠",
+      "color": 787304,
+      "permissions": "0",
+      "position": 32,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑 Eventleitung𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 76,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[Stv.PL] ✗ Stv. Projektleitung",
+      "color": 8547266,
+      "permissions": "7689896814620359",
+      "position": 117,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "[Stv.HAS] ✗ Stv. High Ausbilder",
+      "color": 8886702,
+      "permissions": "353244381523079",
+      "position": 113,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "[LSV] ✗ Leitender Supervisor",
+      "color": 2228249,
+      "permissions": "4883478176214211",
+      "position": 98,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "[HAS] ✗ High Ausbilder",
+      "color": 8886702,
+      "permissions": "353244381523079",
+      "position": 114,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "━━Serverinhaber━━",
+      "color": 0,
+      "permissions": "0",
+      "position": 133,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "⚠・〔𝐓𝐞𝐚𝐦𝐰𝐚𝐫𝐧 𝟐〕",
+      "color": 16711680,
+      "permissions": "0",
+      "position": 39,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑Projektleitung 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 116,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "🔒・〔𝐔𝐩𝐫𝐚𝐧𝐤 𝐒𝐩𝐞𝐫𝐫𝐞〕",
+      "color": 16711680,
+      "permissions": "0",
+      "position": 37,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "🧽 SpongeBob",
+      "color": 10382335,
+      "permissions": "8",
+      "position": 144,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑 Manager 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 100,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑 Fraktionsverwaltung 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 80,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "◈・📢 𝐀𝐧𝐤ü𝐧𝐝𝐢𝐠𝐮𝐧𝐠𝐬-𝐏𝐢𝐧𝐠",
+      "color": 787304,
+      "permissions": "0",
+      "position": 33,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "━━Direktor━━",
+      "color": 0,
+      "permissions": "0",
+      "position": 106,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "━━⬆Low Team⬆━━",
+      "color": 11532999,
+      "permissions": "0",
+      "position": 59,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "━━Projektleitung━━",
+      "color": 0,
+      "permissions": "0",
+      "position": 115,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "✦・💔 𝐒𝐢𝐧𝐠𝐥𝐞・✦",
+      "color": 10485760,
+      "permissions": "0",
+      "position": 16,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[LPL] ✗ Leitende Projektleitung",
+      "color": 8547266,
+      "permissions": "7738362299416263",
+      "position": 119,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "💫Lennox",
+      "color": 885481,
+      "permissions": "8",
+      "position": 143,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "➜ Mitgründer",
+      "color": 8716199,
+      "permissions": "0",
+      "position": 104,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[PL] ✗ Projektleitung",
+      "color": 8547266,
+      "permissions": "7729565132652231",
+      "position": 118,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "〢Teamfreund",
+      "color": 10382335,
+      "permissions": "0",
+      "position": 55,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "🔴 Off Duty",
+      "color": 16711684,
+      "permissions": "0",
+      "position": 42,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "✦・🔫 𝐖𝐚𝐟𝐟𝐞𝐧𝐬𝐜𝐡𝐞𝐢𝐧 𝐀・✦",
+      "color": 2067276,
+      "permissions": "0",
+      "position": 22,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "〢Content Creator",
+      "color": 7640178,
+      "permissions": "0",
+      "position": 50,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "[Sup] ✗ Supporter",
+      "color": 3577974,
+      "permissions": "7890238251992641",
+      "position": 62,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "↪ 🔑 Spongebobs Key",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 13,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[Jr.Mod] ✗ Jr. Moderator",
+      "color": 11156283,
+      "permissions": "7890237178250817",
+      "position": 66,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "🔒・〔IG-Rechte  𝐒𝐩𝐞𝐫𝐫𝐞〕",
+      "color": 16711680,
+      "permissions": "0",
+      "position": 36,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "Verified",
+      "color": 65352,
+      "permissions": "0",
+      "position": 45,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "13-15",
+      "color": 131586,
+      "permissions": "0",
+      "position": 10,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "〢VIP",
+      "color": 3480066,
+      "permissions": "0",
+      "position": 52,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "Männlich",
+      "color": 3447003,
+      "permissions": "0",
+      "position": 7,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "━━Leitung━━",
+      "color": 16773888,
+      "permissions": "0",
+      "position": 105,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "━━⬆High Team⬆━━",
+      "color": 11532999,
+      "permissions": "0",
+      "position": 88,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "◈ ┃ 𝐈𝐂 𝐑𝐞𝐜𝐡𝐭𝐞",
+      "color": 4653056,
+      "permissions": "0",
+      "position": 26,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "━━(Staff Team)━━",
+      "color": 0,
+      "permissions": "0",
+      "position": 58,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "🟢 On Duty",
+      "color": 65284,
+      "permissions": "0",
+      "position": 43,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "✦・🔫 𝐖𝐚𝐟𝐟𝐞𝐧𝐬𝐜𝐡𝐞𝐢𝐧 𝐃・✦",
+      "color": 2067276,
+      "permissions": "0",
+      "position": 25,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "👤 IC Rechte",
+      "color": 0,
+      "permissions": "0",
+      "position": 41,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "〢🤖V｜Bot",
+      "color": 7640178,
+      "permissions": "8",
+      "position": 44,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑 Direktor 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 107,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "Spongebobs linkes EI",
+      "color": 0,
+      "permissions": "0",
+      "position": 129,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[Dev] ✗ Developer",
+      "color": 16760559,
+      "permissions": "8",
+      "position": 123,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "[MA] ✗ Manager",
+      "color": 13927485,
+      "permissions": "379878548909251",
+      "position": 102,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "↪ 🔑 Aleynas Key",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 14,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "✦・🖥️ 𝐏𝐂 / 𝐋𝐚𝐩𝐭𝐨𝐩・✦",
+      "color": 16758711,
+      "permissions": "0",
+      "position": 20,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "━━Fraktionsverwaltung━━",
+      "color": 0,
+      "permissions": "0",
+      "position": 79,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "⚠・〔𝐓𝐞𝐚𝐦𝐰𝐚𝐫𝐧 𝟏〕",
+      "color": 16711680,
+      "permissions": "0",
+      "position": 40,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "✦・ 𝐎𝐆・✦",
+      "color": 3066993,
+      "permissions": "0",
+      "position": 15,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑 Supervisor 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 95,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[Head Sup] ✗ Head Supporter",
+      "color": 3577974,
+      "permissions": "7890238251992641",
+      "position": 64,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "[LMA] ✗ Leitender Manager",
+      "color": 13927485,
+      "permissions": "379878548909251",
+      "position": 103,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "[Sr.Mod] ✗ Sr. Moderator",
+      "color": 11156283,
+      "permissions": "7890238251992641",
+      "position": 68,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "━━Founder/in━━",
+      "color": 0,
+      "permissions": "16",
+      "position": 130,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑 𝐅𝐨𝐮𝐧𝐝𝐞𝐫𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 131,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[Head Admin] ✗ Head Administrator",
+      "color": 5025232,
+      "permissions": "7890238251992641",
+      "position": 74,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "《Serverbesitzer",
+      "color": 10382335,
+      "permissions": "0",
+      "position": 134,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "16-17",
+      "color": 197379,
+      "permissions": "0",
+      "position": 9,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "➜ ✦ 1",
+      "color": 0,
+      "permissions": "8",
+      "position": 128,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[Head Mod] ✗ Head Moderator",
+      "color": 11156283,
+      "permissions": "7890238252123715",
+      "position": 69,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "[Stv.TL] ✗ Stv. Teamleitung",
+      "color": 16735702,
+      "permissions": "379878548909251",
+      "position": 91,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "©Server System",
+      "color": 635376,
+      "permissions": "0",
+      "position": 140,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑 Low  Ausbilder 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 84,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "Weiblich",
+      "color": 15277667,
+      "permissions": "0",
+      "position": 6,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[DT] ✗ Direktor",
+      "color": 13152755,
+      "permissions": "353244382571655",
+      "position": 109,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "[LAS] ✗ Low Ausbilder",
+      "color": 8886702,
+      "permissions": "7899041861338689",
+      "position": 86,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑High Ausbilder 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 112,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[LDT] ✗ Leitender Direktor",
+      "color": 12098288,
+      "permissions": "353244381523079",
+      "position": 110,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "━━Owner/Co.Owner━━",
+      "color": 0,
+      "permissions": "17605070946312",
+      "position": 124,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "〢VIP+",
+      "color": 3685673,
+      "permissions": "0",
+      "position": 53,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "[LTL] ✗ Leitende Teamleitung",
+      "color": 16735702,
+      "permissions": "379878548909251",
+      "position": 93,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "🚀🔨",
+      "color": 5664235,
+      "permissions": "0",
+      "position": 141,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[SV] ✗  Supervisor",
+      "color": 4653110,
+      "permissions": "379878548909251",
+      "position": 97,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "[Stv.DT] ✗ Stv. Direktor",
+      "color": 13745907,
+      "permissions": "353244382571655",
+      "position": 108,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "Partner",
+      "color": 10866176,
+      "permissions": "0",
+      "position": 51,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑 Owner 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 125,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[Mod] ✗ Moderator",
+      "color": 11156283,
+      "permissions": "7890238251992641",
+      "position": 67,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑 Teamleitung 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 90,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[TL] ✗ Teamleitung",
+      "color": 16735702,
+      "permissions": "379878548909251",
+      "position": 92,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "━━Developement━━",
+      "color": 0,
+      "permissions": "8",
+      "position": 120,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "©Bot",
+      "color": 741863,
+      "permissions": "8",
+      "position": 139,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[Stv.EL] ✗ Stv. Eventleitung",
+      "color": 6775913,
+      "permissions": "7899041861338689",
+      "position": 77,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "━━Managment━━",
+      "color": 0,
+      "permissions": "0",
+      "position": 99,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "✦・📸 𝐒𝐨𝐜𝐢𝐚𝐥-𝐌𝐞𝐝𝐢𝐚 𝐓𝐞𝐚𝐦・✦",
+      "color": 9467253,
+      "permissions": "0",
+      "position": 49,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[FV] ✗ Fraktionsverwaltung",
+      "color": 10192486,
+      "permissions": "7899041861338689",
+      "position": 82,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "[Sr.Admin] ✗ Sr. Administrator",
+      "color": 5025232,
+      "permissions": "7890238251992641",
+      "position": 73,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "Lounge key Lennox",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 2,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[Sr.Sup] ✗ Sr. Supporter",
+      "color": 3577974,
+      "permissions": "7890238251992641",
+      "position": 63,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "✦・🔫 𝐖𝐚𝐟𝐟𝐞𝐧𝐬𝐜𝐡𝐞𝐢𝐧 𝐁・✦",
+      "color": 2067276,
+      "permissions": "0",
+      "position": 23,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "↪ 🔑 General Key",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 11,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "《Co. Owner",
+      "color": 1315346,
+      "permissions": "8864262743130111",
+      "position": 126,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "《 Server Founder",
+      "color": 9854847,
+      "permissions": "8864262743130111",
+      "position": 132,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "✦・📱 𝐇𝐚𝐧𝐝𝐲・✦",
+      "color": 16758711,
+      "permissions": "0",
+      "position": 19,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "◈・🎉 𝐄𝐯𝐞𝐧𝐭-𝐏𝐢𝐧𝐠",
+      "color": 787304,
+      "permissions": "0",
+      "position": 30,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[Stv.FV] ✗ Stv. Fraktionsverwaltung",
+      "color": 10192486,
+      "permissions": "7899041861338689",
+      "position": 81,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "[Stv.SV] ✗ Stv. Supervisor",
+      "color": 4128815,
+      "permissions": "379878548909251",
+      "position": 96,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "✦・🔫 𝐖𝐚𝐟𝐟𝐞𝐧𝐬𝐜𝐡𝐞𝐢𝐧 𝐂・✦",
+      "color": 2067276,
+      "permissions": "0",
+      "position": 24,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "━━Moderator━━",
+      "color": 0,
+      "permissions": "0",
+      "position": 65,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[Stv.LAS] ✗ Stv. Low Ausbilder",
+      "color": 8886702,
+      "permissions": "7899041861338689",
+      "position": 85,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "⚠・〔𝐓𝐞𝐚𝐦𝐰𝐚𝐫𝐧 𝟑〕",
+      "color": 16711680,
+      "permissions": "0",
+      "position": 38,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[Stv.MA] ✗ Stv. Manager",
+      "color": 13927485,
+      "permissions": "379878548909251",
+      "position": 101,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "✦・🏙️ 𝐒𝐭𝐚𝐦𝐦𝐬𝐩𝐢𝐞𝐥𝐞𝐫 ・✦",
+      "color": 65535,
+      "permissions": "0",
+      "position": 21,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "✦・❤️ 𝐕𝐞𝐫𝐠𝐞𝐛𝐞𝐧・✦",
+      "color": 16729927,
+      "permissions": "0",
+      "position": 17,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "━━Low-Ausbilder━━",
+      "color": 0,
+      "permissions": "0",
+      "position": 83,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "━━High-Ausbilder━━",
+      "color": 0,
+      "permissions": "0",
+      "position": 111,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "◈・🎁 𝐆𝐢𝐯𝐞𝐚𝐰𝐚𝐲-𝐏𝐢𝐧𝐠",
+      "color": 787304,
+      "permissions": "0",
+      "position": 27,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "〢Mündliche Bewerbung Austehend",
+      "color": 10382335,
+      "permissions": "0",
+      "position": 57,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "©Security System Vexo RP",
+      "color": 635376,
+      "permissions": "0",
+      "position": 138,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "◈・👀 𝐒𝐧𝐞𝐚𝐤 𝐏𝐞𝐞𝐤-𝐏𝐢𝐧𝐠",
+      "color": 787304,
+      "permissions": "0",
+      "position": 28,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "━━Eventleitung━━",
+      "color": 0,
+      "permissions": "0",
+      "position": 75,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "↪ 🔑Patricks Key",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 12,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[STV.Dev] ✗ STV.Developer",
+      "color": 16735702,
+      "permissions": "8",
+      "position": 122,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "━━Supporter━━",
+      "color": 0,
+      "permissions": "0",
+      "position": 60,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "◈・🎫 𝐒𝐮𝐩𝐩𝐨𝐫𝐭-𝐏𝐢𝐧𝐠",
+      "color": 787304,
+      "permissions": "0",
+      "position": 34,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "━━Teamleitung━━",
+      "color": 0,
+      "permissions": "0",
+      "position": 89,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "〢⛑️ Helfer",
+      "color": 11156283,
+      "permissions": "0",
+      "position": 56,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "[EL] ✗ Eventleitung",
+      "color": 6973293,
+      "permissions": "7899041861338689",
+      "position": 78,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "✦・🎮 𝐊𝐨𝐧𝐬𝐨𝐥𝐞・✦",
+      "color": 16758711,
+      "permissions": "0",
+      "position": 18,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "18+",
+      "color": 526344,
+      "permissions": "0",
+      "position": 8,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "◈・🎭 𝐑𝐏 𝐒𝐭𝐚𝐫𝐭/𝐒𝐭𝐨𝐩𝐩-𝐏𝐢𝐧𝐠",
+      "color": 787304,
+      "permissions": "0",
+      "position": 29,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "《Owner",
+      "color": 1446932,
+      "permissions": "8864262743130111",
+      "position": 127,
+      "hoist": true,
+      "mentionable": false
+    }
+  ],
+  "categories": [
+    {
+      "name": "════════ 𝙏𝙚𝙖𝙢-𝙄𝙣𝙛𝙤 ════════",
+      "position": 15,
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ]
+    },
+    {
+      "name": "════════ 𝙁𝙧𝙖𝙠𝙩𝙞𝙤𝙣𝙚𝙣 ════════",
+      "position": 11,
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ]
+    },
+    {
+      "name": "════════ 𝙎𝙪𝙥𝙥𝙤𝙧𝙩-𝙍ä𝙪𝙢𝙚 ════════",
+      "position": 17,
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "274877910016",
+          "deny": "0"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "name": "════════ 𝙃𝙞𝙜𝙝 𝙏𝙚𝙖𝙢 ════════",
+      "position": 22,
+      "overwrites": [
+        {
+          "role": "━━⬆High Team⬆━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "name": "Mündliche Bewerbung",
+      "position": 34,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ]
+    },
+    {
+      "name": "════════tickets════════",
+      "position": 27,
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ]
+    },
+    {
+      "name": "Highteam Fragen",
+      "position": 30,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ]
+    },
+    {
+      "name": "════════ 𝙑𝙚𝙧𝙞𝙛𝙞𝙠𝙖𝙩𝙞𝙤𝙣 ════════",
+      "position": 3,
+      "overwrites": []
+    },
+    {
+      "name": "Leitungs Fragen",
+      "position": 33,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ]
+    },
+    {
+      "name": "════════ 𝘽𝙚𝙬𝙚𝙧𝙗𝙪𝙣𝙜𝙚𝙣 ════════",
+      "position": 26,
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "━━⬆High Team⬆━━",
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "name": "════════ 𝘾𝙤𝙣𝙩𝙚𝙣𝙩 𝘾𝙧𝙚𝙖𝙩𝙤𝙧-𝙄𝙣𝙛𝙤𝙨 ════════",
+      "position": 14,
+      "overwrites": []
+    },
+    {
+      "name": "════════ 𝙱ü𝚛𝚘𝚜 ════════",
+      "position": 24,
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "name": "════════ 𝙄𝙢𝙢𝙤𝙗𝙞𝙡𝙞𝙚𝙣 ════════",
+      "position": 10,
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ]
+    },
+    {
+      "name": "════════ 𝙋𝙖𝙧𝙩𝙣𝙚𝙧 ════════",
+      "position": 12,
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ]
+    },
+    {
+      "name": "════════ 𝙍𝙋 ════════",
+      "position": 9,
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "274877910016",
+          "deny": "0"
+        }
+      ]
+    },
+    {
+      "name": "════════ 𝘽𝙚𝙬𝙚𝙧𝙗𝙪𝙣𝙜 ════════",
+      "position": 13,
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ]
+    },
+    {
+      "name": "════════ 𝙀𝙞𝙣𝙜𝙖𝙣𝙜 ════════",
+      "position": 2,
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ]
+    },
+    {
+      "name": "════════ 𝘾𝙝𝙖𝙩 ════════",
+      "position": 6,
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "0"
+        }
+      ]
+    },
+    {
+      "name": "════════ 𝙉𝙚𝙬𝙨 ════════",
+      "position": 4,
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1088",
+          "deny": "274877908992"
+        }
+      ]
+    },
+    {
+      "name": "Teambeschwerden",
+      "position": 29,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ]
+    },
+    {
+      "name": "Fraktionen und Waffenscheine",
+      "position": 36,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ]
+    },
+    {
+      "name": "════════ 𝙎𝙥𝙞𝙚𝙡𝙚 ════════",
+      "position": 8,
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "0"
+        }
+      ]
+    },
+    {
+      "name": "║ 🔎 | Hosted By Spongebob X Patrick",
+      "position": 0,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "378763528209"
+        }
+      ]
+    },
+    {
+      "name": "════════ 𝙇𝙤𝙜𝙨 ════════",
+      "position": 25,
+      "overwrites": [
+        {
+          "role": "━━⬆High Team⬆━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "name": "Bau Genehmigungen",
+      "position": 35,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ]
+    },
+    {
+      "name": "════════ 𝙎𝙥𝙞𝙚𝙡𝙚-𝘼𝙗𝙚𝙣𝙙 ════════",
+      "position": 21,
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "name": "════════ 𝙇𝙤𝙪𝙣𝙜𝙚 ════════",
+      "position": 23,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "name": "════════ 𝙎𝙪𝙥𝙥𝙤𝙧𝙩 ════════",
+      "position": 16,
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "name": "════════ 𝙏𝙖𝙡𝙠𝙨 ════════",
+      "position": 7,
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "274877910016",
+          "deny": "0"
+        }
+      ]
+    },
+    {
+      "name": "Allgemeiner Support",
+      "position": 28,
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "117824",
+          "deny": "3958513248632849"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ]
+    },
+    {
+      "name": "Entbannungsantrag",
+      "position": 32,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ]
+    },
+    {
+      "name": "════════ 𝙏𝙚𝙖𝙢 ════════",
+      "position": 18,
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "name": "════════ Stats ════════",
+      "position": 1,
+      "overwrites": []
+    },
+    {
+      "name": "════════ 𝙏𝙪𝙩𝙤𝙧𝙞𝙖𝙡𝙨 ════════",
+      "position": 20,
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "name": "════════ 𝙑𝙤𝙧𝙡𝙖𝙜𝙚𝙣 ════════",
+      "position": 19,
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "name": "════════ 𝙎𝙩𝙖𝙩𝙪𝙨 ════════",
+      "position": 5,
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ]
+    },
+    {
+      "name": "Fehler Report",
+      "position": 31,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "name": "『⬛』◈｜𝐂𝐂-𝐀𝐮𝐬𝐭𝐞𝐡𝐞𝐧𝐝",
+      "type": 0,
+      "position": 1,
+      "category": "════════ 𝘽𝙚𝙬𝙚𝙧𝙗𝙪𝙣𝙜𝙚𝙣 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "━━⬆High Team⬆━━",
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "2048",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『💡』◈｜𝐈𝐝𝐞𝐞𝐧",
+      "type": 0,
+      "position": 2,
+      "category": "════════ 𝘾𝙝𝙖𝙩 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🎧』◈｜𝐒𝐮𝐩𝐩𝐨𝐫𝐭-𝟒",
+      "type": 2,
+      "position": 4,
+      "category": "════════ 𝙎𝙪𝙥𝙥𝙤𝙧𝙩-𝙍ä𝙪𝙢𝙚 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "274877910016",
+          "deny": "0"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🔒』◈｜𝐔𝐧𝐯𝐞𝐫𝐢𝐟𝐢𝐞𝐝-𝐂𝐡𝐚𝐭",
+      "type": 0,
+      "position": 1,
+      "category": "════════ 𝙑𝙚𝙧𝙞𝙛𝙞𝙠𝙖𝙩𝙞𝙤𝙣 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『💎』◈｜𝐒𝐞𝐫𝐯𝐞𝐫-𝐁𝐨𝐨𝐬𝐭",
+      "type": 0,
+      "position": 4,
+      "category": "════════ 𝘾𝙝𝙖𝙩 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "2048"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🟪』◈｜𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲-𝐓𝐮𝐭𝐨𝐫𝐢𝐚𝐥",
+      "type": 0,
+      "position": 2,
+      "category": "════════ 𝙏𝙪𝙩𝙤𝙧𝙞𝙖𝙡𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "moderator-only",
+      "type": 0,
+      "position": 0,
+      "category": null,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『👋』◈｜𝐀𝐮𝐬𝐫𝐞𝐢𝐬𝐞",
+      "type": 0,
+      "position": 1,
+      "category": "════════ 𝙀𝙞𝙣𝙜𝙖𝙣𝙜 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『📂』◈｜𝐂𝐨𝐩𝐲𝐫𝐢𝐠𝐡𝐭-𝐇𝐢𝐧𝐰𝐞𝐢𝐬",
+      "type": 0,
+      "position": 5,
+      "category": "════════ 𝙀𝙞𝙣𝙜𝙖𝙣𝙜 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🔑』◈｜Lennox -𝐋𝐨𝐮𝐧𝐠𝐞",
+      "type": 2,
+      "position": 3,
+      "category": "════════ 𝙇𝙤𝙪𝙣𝙜𝙚 ════════",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🚑』◈｜𝐑𝐞𝐭𝐭𝐮𝐧𝐠-𝐓𝐚𝐥𝐤",
+      "type": 2,
+      "position": 4,
+      "category": "════════ 𝙍𝙋 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "274877910016",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000,
+      "userLimit": 15
+    },
+    {
+      "name": "⟦💼⟧・𝐒𝐮𝐩𝐞𝐫𝐯𝐢𝐬𝐨𝐫-𝐁ü𝐫𝐨",
+      "type": 2,
+      "position": 8,
+      "category": "════════ 𝙱ü𝚛𝚘𝚜 ════════",
+      "overwrites": [
+        {
+          "role": "『🔑 Supervisor 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+          "allow": "3145728",
+          "deny": "0"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "2098176",
+          "deny": "1048576"
+        },
+        {
+          "role": "↪ 🔑 General Key",
+          "allow": "3146752",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🔑』◈｜Spongebobs-𝐋𝐨𝐮𝐧𝐠𝐞♕",
+      "type": 2,
+      "position": 1,
+      "category": "════════ 𝙇𝙤𝙪𝙣𝙜𝙚 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "↪ 🔑 Spongebobs Key",
+          "allow": "3146752",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🟥』◈｜𝙎𝙥𝙞𝙚𝙡𝙚-𝘼𝙗𝙚𝙣𝙙-𝙏𝙖𝙡𝙠",
+      "type": 2,
+      "position": 0,
+      "category": "════════ 𝙎𝙥𝙞𝙚𝙡𝙚-𝘼𝙗𝙚𝙣𝙙 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🔑』◈｜𝑷𝒂𝒕𝒓𝒊𝒄𝒌s -𝐋𝐨𝐮𝐧𝐠𝐞♛",
+      "type": 2,
+      "position": 2,
+      "category": "════════ 𝙇𝙤𝙪𝙣𝙜𝙚 ════════",
+      "overwrites": [
+        {
+          "role": "↪ 🔑Patricks Key",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🟢』◈｜𝐑𝐏-𝐒𝐭𝐚𝐭𝐮𝐬",
+      "type": 0,
+      "position": 2,
+      "category": "════════ 𝙎𝙩𝙖𝙩𝙪𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🎧』◈｜𝐒𝐮𝐩𝐩𝐨𝐫𝐭-𝟕",
+      "type": 2,
+      "position": 7,
+      "category": "════════ 𝙎𝙪𝙥𝙥𝙤𝙧𝙩-𝙍ä𝙪𝙢𝙚 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "274877910016",
+          "deny": "0"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『📸』◈｜𝐌𝐞𝐝𝐢𝐚",
+      "type": 0,
+      "position": 4,
+      "category": "════════ 𝙉𝙚𝙬𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1088",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『📺』◈｜𝐖𝐞𝐫𝐛𝐮𝐧𝐠",
+      "type": 0,
+      "position": 2,
+      "category": "════════ 𝙋𝙖𝙧𝙩𝙣𝙚𝙧 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🎧』◈｜𝐒𝐮𝐩𝐩𝐨𝐫𝐭-𝟖",
+      "type": 2,
+      "position": 8,
+      "category": "════════ 𝙎𝙪𝙥𝙥𝙤𝙧𝙩-𝙍ä𝙪𝙢𝙚 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "274877910016",
+          "deny": "0"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🟩』◈｜𝐓𝐞𝐚𝐦-𝐀𝐧𝐤ü𝐧𝐝𝐢𝐠𝐮𝐧𝐠𝐞𝐧",
+      "type": 0,
+      "position": 3,
+      "category": "════════ 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🟩』◈｜𝐈𝐂-𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲",
+      "type": 0,
+      "position": 12,
+      "category": "════════ 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "⟦💼⟧・𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫-𝐁ü𝐫𝐨",
+      "type": 2,
+      "position": 3,
+      "category": "════════ 𝙱ü𝚛𝚘𝚜 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "2098176",
+          "deny": "1048576"
+        },
+        {
+          "role": "『🔑Developer 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+          "allow": "3146752",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "⟦💼⟧・𝐎𝐰𝐧𝐞𝐫𝐬-𝐁ü𝐫𝐨",
+      "type": 2,
+      "position": 2,
+      "category": "════════ 𝙱ü𝚛𝚘𝚜 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "『🔑 Owner 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "2098176",
+          "deny": "1048576"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🟩』◈｜𝐏𝐫𝐨𝐟𝐢𝐥𝐛𝐢𝐥𝐝𝐞𝐫",
+      "type": 0,
+      "position": 8,
+      "category": "════════ 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『📜』◈｜𝐀𝐧𝐟𝐨𝐫𝐝𝐞𝐫𝐮𝐧𝐠𝐞𝐧",
+      "type": 0,
+      "position": 0,
+      "category": "════════ 𝙋𝙖𝙧𝙩𝙣𝙚𝙧 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "⟦💼⟧・𝐅𝐨𝐮𝐧𝐝𝐞𝐫𝐬-𝐁ü𝐫𝐨",
+      "type": 2,
+      "position": 1,
+      "category": "════════ 𝙱ü𝚛𝚘𝚜 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "『🔑 𝐅𝐨𝐮𝐧𝐝𝐞𝐫𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+          "allow": "3146752",
+          "deny": "16"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "2097152",
+          "deny": "1049600"
+        },
+        {
+          "role": "[Dev] ✗ Developer",
+          "allow": "3147264",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🎁』◈｜𝐆𝐢𝐯𝐞𝐚𝐰𝐚𝐲",
+      "type": 0,
+      "position": 8,
+      "category": "════════ 𝙉𝙚𝙬𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1088",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🏆』◈｜𝐋𝐞𝐚𝐝𝐞𝐫𝐛𝐨𝐚𝐫𝐝",
+      "type": 0,
+      "position": 3,
+      "category": "════════ 𝙎𝙥𝙞𝙚𝙡𝙚 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🟩』◈｜𝐃𝐢𝐬𝐜𝐨𝐫𝐝-𝐍𝐚𝐦𝐞𝐭𝐚𝐠𝐬",
+      "type": 0,
+      "position": 15,
+      "category": "════════ 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🛋️』◈｜𝐋𝐨𝐮𝐧𝐠𝐞 𝟐",
+      "type": 2,
+      "position": 1,
+      "category": "════════ 𝙏𝙖𝙡𝙠𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "274877910016",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🎥』◈｜𝐔𝐧𝐬𝐞𝐫-𝐓𝐢𝐤𝐓𝐨𝐤",
+      "type": 0,
+      "position": 2,
+      "category": "════════ 𝘾𝙤𝙣𝙩𝙚𝙣𝙩 𝘾𝙧𝙚𝙖𝙩𝙤𝙧-𝙄𝙣𝙛𝙤𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🏆』◈｜𝐓𝐞𝐚𝐦𝐥𝐞𝐫-𝐝𝐞𝐫-𝐖𝐨𝐜𝐡𝐞",
+      "type": 0,
+      "position": 6,
+      "category": "════════ 𝙉𝙚𝙬𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1088",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🟥』◈｜𝙎𝙥𝙞𝙚𝙡𝙚-𝘼𝙗𝙚𝙣𝙙-𝘼𝙗𝙨𝙩𝙞𝙢𝙢𝙪𝙣𝙜𝙚𝙣",
+      "type": 0,
+      "position": 0,
+      "category": "════════ 𝙎𝙥𝙞𝙚𝙡𝙚-𝘼𝙗𝙚𝙣𝙙 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦🔰⟧・𝐓𝐢𝐜𝐤𝐞𝐭-𝐋𝐨𝐠𝐬",
+      "type": 0,
+      "position": 4,
+      "category": "════════ 𝙇𝙤𝙜𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "━━Projektleitung━━",
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "━━Owner/Co.Owner━━",
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "role": "━━Developement━━",
+          "allow": "1024",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『⬛』◈｜𝐂𝐂-𝐀𝐧𝐠𝐞𝐧𝐨𝐦𝐦𝐞𝐧",
+      "type": 0,
+      "position": 2,
+      "category": "════════ 𝘽𝙚𝙬𝙚𝙧𝙗𝙪𝙣𝙜𝙚𝙣 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "━━⬆High Team⬆━━",
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🎧』◈｜𝐒𝐮𝐩𝐩𝐨𝐫𝐭-𝟏𝟎",
+      "type": 2,
+      "position": 10,
+      "category": "════════ 𝙎𝙪𝙥𝙥𝙤𝙧𝙩-𝙍ä𝙪𝙢𝙚 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "274877910016",
+          "deny": "0"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🟩』◈｜𝐓𝐞𝐚𝐦-𝐅𝐮𝐧𝐤-𝟐",
+      "type": 2,
+      "position": 1,
+      "category": "════════ 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "├⟦🔰⟧・bot-status",
+      "type": 0,
+      "position": 6,
+      "category": "════════ 𝙇𝙤𝙜𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "━━⬆High Team⬆━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『📷』◈｜𝐒𝐜𝐫𝐞𝐞𝐧𝐬𝐡𝐨𝐭𝐬",
+      "type": 0,
+      "position": 3,
+      "category": "════════ 𝘾𝙝𝙖𝙩 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🟢』◈｜𝐏𝐚𝐫𝐭𝐧𝐞𝐫𝐬𝐜𝐡𝐚𝐟𝐭-𝐒𝐭𝐚𝐭𝐮𝐬",
+      "type": 0,
+      "position": 1,
+      "category": "════════ 𝙋𝙖𝙧𝙩𝙣𝙚𝙧 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『📝』◈｜𝐓𝐞𝐚𝐦-𝐁𝐞𝐰𝐞𝐫𝐛𝐮𝐧𝐠",
+      "type": 0,
+      "position": 2,
+      "category": "════════ 𝘽𝙚𝙬𝙚𝙧𝙗𝙪𝙣𝙜 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🏢』◈｜𝐁ü𝐫𝐨-𝐖𝐚𝐫𝐭𝐞𝐫𝐚𝐮𝐦",
+      "type": 2,
+      "position": 0,
+      "category": "════════ 𝙱ü𝚛𝚘𝚜 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1049600",
+          "deny": "321057460374336"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🤝』◈｜große-𝐏𝐚𝐫𝐭𝐧𝐞𝐫𝐬𝐜𝐡𝐚𝐟𝐭𝐞𝐧",
+      "type": 15,
+      "position": 5,
+      "category": "════════ 𝙋𝙖𝙧𝙩𝙣𝙚𝙧 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🟩』◈｜support-leaderboard",
+      "type": 0,
+      "position": 10,
+      "category": "════════ 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『⬜』◈｜𝐓𝐞𝐚𝐦𝐦𝐞𝐞𝐭𝐢𝐧𝐠-𝐏𝐥𝐚𝐧",
+      "type": 0,
+      "position": 1,
+      "category": "════════ 𝙃𝙞𝙜𝙝 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━⬆High Team⬆━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🟩』◈｜robloxnamen",
+      "type": 0,
+      "position": 13,
+      "category": "════════ 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╰⟦🔰⟧・𝐀𝐧𝐭𝐢-𝐍𝐮𝐤𝐞-𝐋𝐨𝐠𝐬",
+      "type": 0,
+      "position": 7,
+      "category": "════════ 𝙇𝙤𝙜𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "━━Projektleitung━━",
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "━━Owner/Co.Owner━━",
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "role": "━━Developement━━",
+          "allow": "1024",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『👋』◈｜𝐄𝐢𝐧𝐫𝐞𝐢𝐬𝐞",
+      "type": 0,
+      "position": 0,
+      "category": "════════ 𝙀𝙞𝙣𝙜𝙖𝙣𝙜 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🏙️』◈｜𝐑𝐏-𝐓𝐚𝐥𝐤",
+      "type": 2,
+      "position": 0,
+      "category": "════════ 𝙍𝙋 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "274877910016",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "├⟦🔰⟧・𝐈𝐧𝐠𝐚𝐦𝐞-𝐋𝐨𝐠𝐬",
+      "type": 0,
+      "position": 1,
+      "category": "════════ 𝙇𝙤𝙜𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "━━Projektleitung━━",
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "━━Owner/Co.Owner━━",
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "role": "━━Developement━━",
+          "allow": "1024",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "⬇️content-creator-bewerbungen⬇️",
+      "type": 0,
+      "position": 0,
+      "category": "════════ 𝘽𝙚𝙬𝙚𝙧𝙗𝙪𝙣𝙜𝙚𝙣 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "━━⬆High Team⬆━━",
+          "allow": "1024",
+          "deny": "274877908992"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🟩』◈｜𝐓𝐞𝐚𝐦-𝐌𝐞𝐞𝐭𝐢𝐧𝐠",
+      "type": 2,
+      "position": 3,
+      "category": "════════ 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🎫』◈｜𝐓𝐢𝐜𝐤𝐞𝐭-𝐒𝐮𝐩𝐩𝐨𝐫𝐭",
+      "type": 0,
+      "position": 2,
+      "category": "════════ 𝙎𝙪𝙥𝙥𝙤𝙧𝙩 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "🤖 • 8 Bots",
+      "type": 2,
+      "position": 2,
+      "category": "════════ Stats ════════",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "3146240"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🧠』◈｜𝐀𝐤𝐢𝐧𝐚𝐭𝐨𝐫",
+      "type": 0,
+      "position": 0,
+      "category": "════════ 𝙎𝙥𝙞𝙚𝙡𝙚 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『📘』◈｜𝐈𝐂-𝐑𝐞𝐠𝐞𝐥𝐧",
+      "type": 0,
+      "position": 3,
+      "category": "════════ 𝙀𝙞𝙣𝙜𝙖𝙣𝙜 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『⬛』◈｜𝐂𝐂-𝐀𝐛𝐠𝐞𝐥𝐞𝐡𝐧𝐭",
+      "type": 0,
+      "position": 3,
+      "category": "════════ 𝘽𝙚𝙬𝙚𝙧𝙗𝙪𝙣𝙜𝙚𝙣 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "━━⬆High Team⬆━━",
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『⬜』◈｜𝐓𝐞𝐚𝐦𝐬𝐩𝐞𝐫𝐫𝐞",
+      "type": 0,
+      "position": 6,
+      "category": "════════ 𝙃𝙞𝙜𝙝 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━⬆High Team⬆━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦🔰⟧・𝐒𝐡𝐢𝐟𝐭𝐬",
+      "type": 0,
+      "position": 2,
+      "category": "════════ 𝙇𝙤𝙜𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "━━Projektleitung━━",
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "━━Owner/Co.Owner━━",
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "role": "━━Developement━━",
+          "allow": "1024",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『📅』◈｜𝐁ü𝐫𝐨-𝐓𝐞𝐫𝐦𝐢𝐧𝐞",
+      "type": 0,
+      "position": 0,
+      "category": "════════ 𝙱ü𝚛𝚘𝚜 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "274877910016",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『💤』◈｜𝐀𝐅𝐊-𝐋𝐨𝐮𝐧𝐠𝐞",
+      "type": 2,
+      "position": 3,
+      "category": "════════ 𝙏𝙖𝙡𝙠𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "274878958592",
+          "deny": "2097152"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "⟦💼⟧・𝐄𝐯𝐞𝐧𝐭𝐥𝐞𝐢𝐭𝐮𝐧𝐠-𝐁ü𝐫𝐨",
+      "type": 2,
+      "position": 12,
+      "category": "════════ 𝙱ü𝚛𝚘𝚜 ════════",
+      "overwrites": [
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "2098176",
+          "deny": "1048576"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "↪ 🔑 General Key",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "『🔑 Eventleitung𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+          "allow": "3146752",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🎧』◈｜𝐒𝐮𝐩𝐩𝐨𝐫𝐭-𝟐",
+      "type": 2,
+      "position": 2,
+      "category": "════════ 𝙎𝙪𝙥𝙥𝙤𝙧𝙩-𝙍ä𝙪𝙢𝙚 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "274877910016",
+          "deny": "0"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🤖』◈｜bot-status",
+      "type": 0,
+      "position": 9,
+      "category": "════════ 𝙉𝙚𝙬𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1088",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🏡』◈｜𝐈𝐦𝐦𝐨𝐛𝐢𝐥𝐢𝐞𝐧-𝐋𝐢𝐬𝐭𝐞",
+      "type": 0,
+      "position": 2,
+      "category": "════════ 𝙄𝙢𝙢𝙤𝙗𝙞𝙡𝙞𝙚𝙣 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『📰』◈｜𝐑𝐏-𝐍𝐞𝐰𝐬",
+      "type": 0,
+      "position": 2,
+      "category": "════════ 𝙉𝙚𝙬𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1088",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🛡️』◈｜𝐒𝐚𝐟𝐞𝐳𝐨𝐧𝐞𝐬",
+      "type": 0,
+      "position": 4,
+      "category": "════════ 𝙀𝙞𝙣𝙜𝙖𝙣𝙜 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🚗』◈｜𝐀𝐃𝐀𝐂",
+      "type": 0,
+      "position": 6,
+      "category": "════════ 𝙁𝙧𝙖𝙠𝙩𝙞𝙤𝙣𝙚𝙣 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🚒』◈｜𝐅𝐞𝐮𝐞𝐫𝐰𝐞𝐡𝐫",
+      "type": 0,
+      "position": 4,
+      "category": "════════ 𝙁𝙧𝙖𝙠𝙩𝙞𝙤𝙣𝙚𝙣 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『📅』◈｜𝐄𝐯𝐞𝐧𝐭𝐬",
+      "type": 0,
+      "position": 7,
+      "category": "════════ 𝙉𝙚𝙬𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1088",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🟢』◈｜𝐁𝐞𝐰𝐞𝐫𝐛𝐮𝐧𝐠𝐬-𝐒𝐭𝐚𝐭𝐮𝐬",
+      "type": 0,
+      "position": 1,
+      "category": "════════ 𝘽𝙚𝙬𝙚𝙧𝙗𝙪𝙣𝙜 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🟨』◈｜𝐇𝐢𝐠𝐡-𝐓𝐞𝐚𝐦-𝐕𝐨𝐫𝐥𝐚𝐠𝐞𝐧",
+      "type": 15,
+      "position": 0,
+      "category": "════════ 𝙑𝙤𝙧𝙡𝙖𝙜𝙚𝙣 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": ".",
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『📊』◈｜𝐔𝐦𝐟𝐫𝐚𝐠𝐞𝐧",
+      "type": 0,
+      "position": 5,
+      "category": "════════ 𝙉𝙚𝙬𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1088",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🟩』◈｜𝐓𝐞𝐚𝐦-𝐂𝐡𝐚𝐭",
+      "type": 0,
+      "position": 5,
+      "category": "════════ 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "💂 • 145 Roles",
+      "type": 2,
+      "position": 3,
+      "category": "════════ Stats ════════",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "3146240"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『👮』◈｜𝐏𝐨𝐥𝐢𝐳𝐞𝐢-𝐓𝐚𝐥𝐤",
+      "type": 2,
+      "position": 2,
+      "category": "════════ 𝙍𝙋 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "274877910016",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000,
+      "userLimit": 15
+    },
+    {
+      "name": "『⬜』◈｜𝐔𝐩𝐫𝐚𝐧𝐤-𝐒𝐲𝐬𝐭𝐞𝐦",
+      "type": 0,
+      "position": 4,
+      "category": "════════ 𝙃𝙞𝙜𝙝 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━⬆High Team⬆━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『⬜』◈｜𝐇𝐢𝐠𝐡-𝐓𝐞𝐚𝐦-𝐅𝐮𝐧𝐤-𝟐",
+      "type": 2,
+      "position": 1,
+      "category": "════════ 𝙃𝙞𝙜𝙝 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━⬆High Team⬆━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『⬛』◈｜𝐓𝐞𝐚𝐦𝐥𝐞𝐫-𝐀𝐛𝐠𝐞𝐥𝐞𝐡𝐧𝐭",
+      "type": 0,
+      "position": 7,
+      "category": "════════ 𝘽𝙚𝙬𝙚𝙧𝙗𝙪𝙣𝙜𝙚𝙣 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "━━⬆High Team⬆━━",
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🔐』◈｜𝐒𝐞𝐫𝐯𝐞𝐫-𝐂𝐨𝐝𝐞𝐬",
+      "type": 0,
+      "position": 1,
+      "category": "════════ 𝙎𝙩𝙖𝙩𝙪𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🎬』◈｜𝐓𝐢𝐤𝐓𝐨𝐤",
+      "type": 0,
+      "position": 3,
+      "category": "════════ 𝙉𝙚𝙬𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1088",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🆘』◈｜𝐒𝐮𝐩𝐩𝐨𝐫𝐭-𝐂𝐡𝐚𝐭",
+      "type": 0,
+      "position": 1,
+      "category": "════════ 𝙎𝙪𝙥𝙥𝙤𝙧𝙩 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『⏳』◈｜𝐒𝐮𝐩𝐩𝐨𝐫𝐭-𝐖𝐚𝐫𝐭𝐞𝐫𝐚𝐮𝐦",
+      "type": 2,
+      "position": 0,
+      "category": "════════ 𝙎𝙪𝙥𝙥𝙤𝙧𝙩-𝙍ä𝙪𝙢𝙚 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "274878958592",
+          "deny": "2097152"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1049600",
+          "deny": "2097152"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『⬛』◈｜𝐓𝐞𝐚𝐦𝐥𝐞𝐫-𝐀𝐮𝐬𝐭𝐞𝐡𝐞𝐧𝐝",
+      "type": 0,
+      "position": 5,
+      "category": "════════ 𝘽𝙚𝙬𝙚𝙧𝙗𝙪𝙣𝙜𝙚𝙣 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "━━⬆High Team⬆━━",
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🚑』◈｜𝐑𝐞𝐭𝐭𝐮𝐧𝐠",
+      "type": 0,
+      "position": 3,
+      "category": "════════ 𝙁𝙧𝙖𝙠𝙩𝙞𝙤𝙣𝙚𝙣 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🚒』◈｜𝐅𝐞𝐮𝐞𝐫𝐰𝐞𝐡𝐫-𝐓𝐚𝐥𝐤",
+      "type": 2,
+      "position": 3,
+      "category": "════════ 𝙍𝙋 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "274877910016",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000,
+      "userLimit": 15
+    },
+    {
+      "name": "『❤️』◈｜𝐅𝐞𝐞𝐝𝐛𝐚𝐜𝐤",
+      "type": 0,
+      "position": 0,
+      "category": "════════ 𝙎𝙪𝙥𝙥𝙤𝙧𝙩 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "68672",
+          "deny": "8515703330500625"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🆙』◈｜𝐓𝐞𝐚𝐦-updates",
+      "type": 0,
+      "position": 0,
+      "category": "════════ 𝙏𝙚𝙖𝙢-𝙄𝙣𝙛𝙤 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "━━⬆High Team⬆━━",
+          "allow": "274877910016",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🔢』◈｜𝐂𝐨𝐮𝐧𝐭𝐢𝐧𝐠",
+      "type": 0,
+      "position": 1,
+      "category": "════════ 𝙎𝙥𝙞𝙚𝙡𝙚 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🎵』◈｜𝐌𝐮𝐬𝐢𝐤",
+      "type": 2,
+      "position": 1,
+      "category": "════════ 𝘾𝙝𝙖𝙩 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "2097152"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🟨』◈｜𝐓𝐢𝐜𝐤𝐞𝐭-𝐕𝐨𝐫𝐥𝐚𝐠𝐞𝐧",
+      "type": 15,
+      "position": 1,
+      "category": "════════ 𝙑𝙤𝙧𝙡𝙖𝙜𝙚𝙣 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『📜』◈｜𝐈𝐦𝐦𝐨𝐛𝐢𝐥𝐢𝐞𝐧-𝐑𝐞𝐠𝐞𝐥𝐧",
+      "type": 0,
+      "position": 0,
+      "category": "════════ 𝙄𝙢𝙢𝙤𝙗𝙞𝙡𝙞𝙚𝙣 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🔴』◈｜𝐒𝐮𝐩𝐩𝐨𝐫𝐭-𝐏𝐢𝐧𝐠𝐬",
+      "type": 0,
+      "position": 0,
+      "category": "════════ 𝙎𝙪𝙥𝙥𝙤𝙧𝙩-𝙍ä𝙪𝙢𝙚 ════════",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "🟢 On Duty",
+          "allow": "1024",
+          "deny": "2064"
+        },
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "274877907968",
+          "deny": "2048"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🤝』◈｜mittlere-𝐏𝐚𝐫𝐭𝐧𝐞𝐫𝐬𝐜𝐡𝐚𝐟𝐭𝐞𝐧",
+      "type": 15,
+      "position": 4,
+      "category": "════════ 𝙋𝙖𝙧𝙩𝙣𝙚𝙧 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🔴』◈｜𝐈𝐥𝐥𝐞𝐠𝐚𝐥𝐞-𝐅𝐫𝐚𝐤𝐭𝐢𝐨𝐧𝐞𝐧",
+      "type": 15,
+      "position": 1,
+      "category": "════════ 𝙁𝙧𝙖𝙠𝙩𝙞𝙤𝙣𝙚𝙣 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🟩』◈｜𝐓𝐞𝐚𝐦-𝐑𝐞𝐠𝐞𝐥𝐧",
+      "type": 0,
+      "position": 0,
+      "category": "════════ 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🟩』◈｜teampanel",
+      "type": 0,
+      "position": 14,
+      "category": "════════ 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『📜』◈｜𝐀𝐧𝐟𝐨𝐫𝐝𝐞𝐫𝐮𝐧𝐠𝐞𝐧",
+      "type": 0,
+      "position": 0,
+      "category": "════════ 𝘽𝙚𝙬𝙚𝙧𝙗𝙪𝙣𝙜 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🎮』◈｜𝐆𝐚𝐦𝐢𝐧𝐠",
+      "type": 2,
+      "position": 0,
+      "category": "════════ 𝘾𝙝𝙖𝙩 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🟩』◈｜𝐓𝐞𝐚𝐦-𝐀𝐛𝐬𝐭𝐢𝐦𝐦𝐮𝐧𝐠𝐞𝐧",
+      "type": 0,
+      "position": 6,
+      "category": "════════ 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🟩』◈｜𝐓𝐞𝐚𝐦-𝐀𝐮𝐟𝐠𝐚𝐛𝐞𝐧",
+      "type": 0,
+      "position": 7,
+      "category": "════════ 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『⬜』◈｜𝐇𝐢𝐠𝐡-𝐓𝐞𝐚𝐦-𝐅𝐮𝐧𝐤-𝟑",
+      "type": 2,
+      "position": 2,
+      "category": "════════ 𝙃𝙞𝙜𝙝 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━⬆High Team⬆━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "flavibot-updates",
+      "type": 0,
+      "position": 1,
+      "category": null,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🟩』◈｜𝐈𝐧𝐠𝐚𝐦𝐞-𝐍𝐚𝐦𝐞𝐭𝐚𝐠𝐬",
+      "type": 0,
+      "position": 16,
+      "category": "════════ 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🏙️』◈｜𝐈𝐧𝐧𝐞𝐧𝐬𝐭𝐚𝐝𝐭-𝐓𝐚𝐥𝐤",
+      "type": 2,
+      "position": 1,
+      "category": "════════ 𝙍𝙋 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "274877910016",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『📅』◈｜𝐁ü𝐫𝐨-𝐏𝐢𝐧𝐠𝐬",
+      "type": 0,
+      "position": 1,
+      "category": "════════ 𝙱ü𝚛𝚘𝚜 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🎧』◈｜𝐒𝐮𝐩𝐩𝐨𝐫𝐭-𝟗",
+      "type": 2,
+      "position": 9,
+      "category": "════════ 𝙎𝙪𝙥𝙥𝙤𝙧𝙩-𝙍ä𝙪𝙢𝙚 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "274877910016",
+          "deny": "0"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🚗』◈｜𝐀𝐃𝐀𝐂-𝐓𝐚𝐥𝐤",
+      "type": 2,
+      "position": 6,
+      "category": "════════ 𝙍𝙋 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "274877910016",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000,
+      "userLimit": 15
+    },
+    {
+      "name": "『🎥』◈｜𝐂𝐫𝐞𝐚𝐭𝐨𝐫-𝐈𝐧𝐟𝐨𝐬",
+      "type": 0,
+      "position": 0,
+      "category": "════════ 𝘾𝙤𝙣𝙩𝙚𝙣𝙩 𝘾𝙧𝙚𝙖𝙩𝙤𝙧-𝙄𝙣𝙛𝙤𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🛋️』◈｜𝐋𝐨𝐮𝐧𝐠𝐞 𝟏",
+      "type": 2,
+      "position": 0,
+      "category": "════════ 𝙏𝙖𝙡𝙠𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "274877910016",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『❌』◈｜𝐒𝐞𝐫𝐯𝐞𝐫-𝐁𝐥𝐚𝐜𝐤𝐥𝐢𝐬𝐭",
+      "type": 0,
+      "position": 0,
+      "category": "════════ 𝙉𝙚𝙬𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1088",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🎧』◈｜𝐒𝐮𝐩𝐩𝐨𝐫𝐭-𝟑",
+      "type": 2,
+      "position": 3,
+      "category": "════════ 𝙎𝙪𝙥𝙥𝙤𝙧𝙩-𝙍ä𝙪𝙢𝙚 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "274877910016",
+          "deny": "0"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "⟦💼⟧・𝐅𝐫𝐚𝐤𝐭𝐢𝐨𝐧𝐬𝐯𝐞𝐫𝐰𝐚𝐥𝐭𝐮𝐧𝐠-𝐁ü𝐫𝐨",
+      "type": 2,
+      "position": 11,
+      "category": "════════ 𝙱ü𝚛𝚘𝚜 ════════",
+      "overwrites": [
+        {
+          "role": "『🔑 Fraktionsverwaltung 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "2098176",
+          "deny": "1048576"
+        },
+        {
+          "role": "↪ 🔑 General Key",
+          "allow": "3146752",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "💎 • 28 Boosts",
+      "type": 2,
+      "position": 1,
+      "category": "════════ Stats ════════",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "3146240"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🟩』◈｜𝐓𝐞𝐫𝐦𝐢𝐧𝐞",
+      "type": 0,
+      "position": 4,
+      "category": "════════ 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🟥』◈｜𝙎𝙥𝙞𝙚𝙡𝙚-𝘼𝙗𝙚𝙣𝙙-𝘾𝙝𝙖𝙩",
+      "type": 0,
+      "position": 1,
+      "category": "════════ 𝙎𝙥𝙞𝙚𝙡𝙚-𝘼𝙗𝙚𝙣𝙙 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『⬜』◈｜𝐇𝐢𝐠𝐡-𝐓𝐞𝐚𝐦-𝐑𝐞𝐠𝐞𝐥𝐰𝐞𝐫𝐤",
+      "type": 0,
+      "position": 0,
+      "category": "════════ 𝙃𝙞𝙜𝙝 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━⬆High Team⬆━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🎧』◈｜𝐒𝐮𝐩𝐩𝐨𝐫𝐭-𝟔",
+      "type": 2,
+      "position": 6,
+      "category": "════════ 𝙎𝙪𝙥𝙥𝙤𝙧𝙩-𝙍ä𝙪𝙢𝙚 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "274877910016",
+          "deny": "0"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🏙️』◈｜𝐒𝐨𝐧𝐬𝐭𝐢𝐠𝐞-𝐅𝐫𝐚𝐤𝐭𝐢𝐨𝐧",
+      "type": 15,
+      "position": 0,
+      "category": "════════ 𝙁𝙧𝙖𝙠𝙩𝙞𝙤𝙣𝙚𝙣 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🪖』◈｜𝐁𝐮𝐧𝐝𝐞𝐬𝐰𝐞𝐡𝐫",
+      "type": 0,
+      "position": 5,
+      "category": "════════ 𝙁𝙧𝙖𝙠𝙩𝙞𝙤𝙣𝙚𝙣 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🔴』◈｜𝐒𝐭𝐨𝐫𝐮𝐧𝐠𝐞𝐧",
+      "type": 0,
+      "position": 3,
+      "category": "════════ 𝙎𝙩𝙖𝙩𝙪𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🍕』◈｜𝐄𝐬𝐬𝐞𝐧𝐬-𝐋𝐨𝐮𝐧𝐠𝐞",
+      "type": 2,
+      "position": 2,
+      "category": "════════ 𝙏𝙖𝙡𝙠𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "274877910016",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🔑』◈｜Aleyna -𝐋𝐨𝐮𝐧𝐠𝐞𓍢𖾕𖾝꙼ᩚ𛲕𖾟",
+      "type": 2,
+      "position": 0,
+      "category": "════════ 𝙇𝙤𝙪𝙣𝙜𝙚 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "↪ 🔑 Aleynas Key",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『❓』◈｜𝐐𝐮𝐢𝐳",
+      "type": 0,
+      "position": 2,
+      "category": "════════ 𝙎𝙥𝙞𝙚𝙡𝙚 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "⟦💼⟧・𝐓𝐞𝐚𝐦𝐥𝐞𝐢𝐭𝐮𝐧𝐠-𝐁ü𝐫𝐨",
+      "type": 2,
+      "position": 9,
+      "category": "════════ 𝙱ü𝚛𝚘𝚜 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "2098176",
+          "deny": "1048576"
+        },
+        {
+          "role": "↪ 🔑 General Key",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "『🔑 Teamleitung 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+          "allow": "3146752",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『⬛』◈｜𝐓𝐞𝐚𝐦𝐥𝐞𝐫-𝐀𝐧𝐠𝐞𝐧𝐨𝐦𝐦𝐞𝐧",
+      "type": 0,
+      "position": 6,
+      "category": "════════ 𝘽𝙚𝙬𝙚𝙧𝙗𝙪𝙣𝙜𝙚𝙣 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "━━⬆High Team⬆━━",
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『👮』◈｜𝐏𝐨𝐥𝐢𝐳𝐞𝐢",
+      "type": 0,
+      "position": 2,
+      "category": "════════ 𝙁𝙧𝙖𝙠𝙩𝙞𝙤𝙣𝙚𝙣 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🚌』◈｜𝐁𝐮𝐬-𝐓𝐚𝐥𝐤",
+      "type": 2,
+      "position": 5,
+      "category": "════════ 𝙍𝙋 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "274877910016",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000,
+      "userLimit": 15
+    },
+    {
+      "name": "『🎧』◈｜𝐒𝐮𝐩𝐩𝐨𝐫𝐭-𝟏",
+      "type": 2,
+      "position": 1,
+      "category": "════════ 𝙎𝙪𝙥𝙥𝙤𝙧𝙩-𝙍ä𝙪𝙢𝙚 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "274881055744",
+          "deny": "0"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『📕』◈｜𝐃𝐂-𝐑𝐞𝐠𝐞𝐥𝐧",
+      "type": 0,
+      "position": 2,
+      "category": "════════ 𝙀𝙞𝙣𝙜𝙖𝙣𝙜 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『📜』◈｜𝐒𝐞𝐫𝐯𝐞𝐫-𝐈𝐧𝐟𝐨",
+      "type": 0,
+      "position": 1,
+      "category": "════════ 𝙉𝙚𝙬𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1088",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🟩』◈｜𝐀𝐝𝐦𝐢𝐧-𝐅𝐚𝐡𝐫𝐳𝐞𝐮𝐠-𝐑𝐞𝐠𝐞𝐥𝐰𝐞𝐫𝐤",
+      "type": 0,
+      "position": 2,
+      "category": "════════ 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🟨』◈｜𝐁𝐞𝐰𝐞𝐫𝐛𝐮𝐧𝐠𝐬-𝐕𝐨𝐫𝐥𝐚𝐠𝐞𝐧",
+      "type": 15,
+      "position": 2,
+      "category": "════════ 𝙑𝙤𝙧𝙡𝙖𝙜𝙚𝙣 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🎥』◈｜𝐂𝐫𝐞𝐚𝐭𝐨𝐫-𝐁𝐞𝐰𝐞𝐫𝐛𝐮𝐧𝐠",
+      "type": 0,
+      "position": 1,
+      "category": "════════ 𝘾𝙤𝙣𝙩𝙚𝙣𝙩 𝘾𝙧𝙚𝙖𝙩𝙤𝙧-𝙄𝙣𝙛𝙤𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『⬜』◈｜𝐁𝐞𝐰𝐞𝐫𝐛𝐮𝐧𝐠𝐬-𝐅𝐨𝐫𝐦𝐮𝐥𝐚𝐫",
+      "type": 0,
+      "position": 3,
+      "category": "════════ 𝙃𝙞𝙜𝙝 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━⬆High Team⬆━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "⟦💼⟧・𝐋𝐨𝐰-𝐀𝐮𝐬𝐛𝐢𝐥𝐝𝐞𝐫-𝐁ü𝐫𝐨",
+      "type": 2,
+      "position": 10,
+      "category": "════════ 𝙱ü𝚛𝚘𝚜 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "『🔑 Low  Ausbilder 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "2098176",
+          "deny": "1048576"
+        },
+        {
+          "role": "↪ 🔑 General Key",
+          "allow": "3146752",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『⚒️』◈｜𝐓𝐞𝐚𝐦-𝐋𝐢𝐬𝐭𝐞",
+      "type": 0,
+      "position": 1,
+      "category": "════════ 𝙏𝙚𝙖𝙢-𝙄𝙣𝙛𝙤 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🏠』◈｜𝐈𝐦𝐦𝐨𝐛𝐢𝐥𝐢𝐞𝐧-𝐀𝐤𝐭𝐢𝐯𝐢𝐭ä𝐭",
+      "type": 0,
+      "position": 1,
+      "category": "════════ 𝙄𝙢𝙢𝙤𝙗𝙞𝙡𝙞𝙚𝙣 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🚀』◈｜𝐁𝐨𝐨𝐬𝐭𝐞𝐫-𝐋𝐨𝐮𝐧𝐠𝐞",
+      "type": 2,
+      "position": 5,
+      "category": "════════ 𝙏𝙖𝙡𝙠𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "Server Booster",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "274877910016",
+          "deny": "3145728"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "├⟦🔰⟧・𝐀𝐮𝐝𝐢𝐭-𝐋𝐨𝐠𝐬",
+      "type": 0,
+      "position": 3,
+      "category": "════════ 𝙇𝙤𝙜𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "━━Projektleitung━━",
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "━━Owner/Co.Owner━━",
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "role": "━━Developement━━",
+          "allow": "1024",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🟩』◈｜𝐓𝐞𝐚𝐦-𝐅𝐮𝐧𝐤-𝟏",
+      "type": 2,
+      "position": 0,
+      "category": "════════ 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『⬜』◈｜𝐇𝐢𝐠𝐡-𝐓𝐞𝐚𝐦-𝐅𝐮𝐧𝐤-𝟏",
+      "type": 2,
+      "position": 0,
+      "category": "════════ 𝙃𝙞𝙜𝙝 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━⬆High Team⬆━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🎟️』◈｜𝐈𝐦𝐦𝐨𝐛𝐢𝐥𝐢𝐞𝐧-𝐓𝐢𝐜𝐤𝐞𝐭",
+      "type": 0,
+      "position": 3,
+      "category": "════════ 𝙄𝙢𝙢𝙤𝙗𝙞𝙡𝙞𝙚𝙣 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🎧』◈｜𝐒𝐮𝐩𝐩𝐨𝐫𝐭-𝟓",
+      "type": 2,
+      "position": 5,
+      "category": "════════ 𝙎𝙪𝙥𝙥𝙤𝙧𝙩-𝙍ä𝙪𝙢𝙚 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "274877910016",
+          "deny": "0"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "├⟦🔰⟧・secruity-𝐋𝐨𝐠𝐬",
+      "type": 0,
+      "position": 5,
+      "category": "════════ 𝙇𝙤𝙜𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "━━⬆High Team⬆━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🟩』◈｜𝐓𝐞𝐚𝐦-𝐅𝐮𝐧𝐤-𝟑",
+      "type": 2,
+      "position": 2,
+      "category": "════════ 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🟪』◈｜𝐌𝐞𝐥𝐨𝐧𝐥𝐲-𝐓𝐮𝐭𝐨𝐫𝐢𝐚𝐥",
+      "type": 0,
+      "position": 1,
+      "category": "════════ 𝙏𝙪𝙩𝙤𝙧𝙞𝙖𝙡𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├⟦🔰⟧・𝐃𝐄𝐕-𝐂𝐨𝐦𝐦𝐚𝐧𝐝𝐬",
+      "type": 0,
+      "position": 0,
+      "category": "════════ 𝙇𝙤𝙜𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "[LPL] ✗ Leitende Projektleitung",
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "━━Developement━━",
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "role": "[PL] ✗ Projektleitung",
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "role": "[Stv.PL] ✗ Stv. Projektleitung",
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "role": "━━Owner/Co.Owner━━",
+          "allow": "1024",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "🧑 • 2266 Members",
+      "type": 2,
+      "position": 0,
+      "category": "════════ Stats ════════",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "3146240"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🟩』◈｜𝐈𝐧𝐠𝐚𝐦𝐞-𝐈𝐧𝐟𝐨𝐬",
+      "type": 0,
+      "position": 1,
+      "category": "════════ 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『✅』◈｜𝐕𝐞𝐫𝐢𝐟𝐢𝐤𝐚𝐭𝐢𝐨𝐧",
+      "type": 0,
+      "position": 0,
+      "category": "════════ 𝙑𝙚𝙧𝙞𝙛𝙞𝙠𝙖𝙩𝙞𝙤𝙣 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "0"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "⟦💼⟧・𝐌𝐚𝐧𝐚𝐠𝐞𝐦𝐞𝐧𝐭-𝐁ü𝐫𝐨",
+      "type": 2,
+      "position": 7,
+      "category": "════════ 𝙱ü𝚛𝚘𝚜 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "2098176",
+          "deny": "1048576"
+        },
+        {
+          "role": "『🔑 Manager 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "↪ 🔑 General Key",
+          "allow": "3146752",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🚛』◈｜𝐋𝐊𝐖-𝐓𝐚𝐥𝐤",
+      "type": 2,
+      "position": 7,
+      "category": "════════ 𝙍𝙋 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "274877910016",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000,
+      "userLimit": 15
+    },
+    {
+      "name": "『😂』◈｜𝐌𝐞𝐦𝐞",
+      "type": 0,
+      "position": 1,
+      "category": "════════ 𝘾𝙝𝙖𝙩 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『⬜』◈｜𝐇𝐢𝐠𝐡-𝐓𝐞𝐚𝐦-𝐂𝐡𝐚𝐭",
+      "type": 0,
+      "position": 2,
+      "category": "════════ 𝙃𝙞𝙜𝙝 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━⬆High Team⬆━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "logs-support",
+      "type": 0,
+      "position": 8,
+      "category": "════════ 𝙇𝙤𝙜𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "━━⬆High Team⬆━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『⬜』◈｜𝐑𝐏-𝐒𝐭𝐚𝐫𝐭-𝐒𝐭𝐨𝐩",
+      "type": 0,
+      "position": 7,
+      "category": "════════ 𝙃𝙞𝙜𝙝 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━⬆High Team⬆━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『⬜』◈｜𝐓𝐞𝐚𝐦-𝐁𝐞𝐰𝐞𝐫𝐛𝐮𝐧𝐠",
+      "type": 0,
+      "position": 5,
+      "category": "════════ 𝙃𝙞𝙜𝙝 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━⬆High Team⬆━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "⬇️teamler-bewerbungen⬇️",
+      "type": 0,
+      "position": 4,
+      "category": "════════ 𝘽𝙚𝙬𝙚𝙧𝙗𝙪𝙣𝙜𝙚𝙣 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "━━⬆High Team⬆━━",
+          "allow": "1024",
+          "deny": "274877908992"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "⟦💼⟧・𝐏𝐫𝐨𝐣𝐞𝐤𝐭𝐥𝐞𝐢𝐭𝐮𝐧𝐠-𝐁ü𝐫𝐨",
+      "type": 2,
+      "position": 4,
+      "category": "════════ 𝙱ü𝚛𝚘𝚜 ════════",
+      "overwrites": [
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "2098176",
+          "deny": "1048576"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "『🔑Projektleitung 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "↪ 🔑 General Key",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『💎』◈｜𝐕𝐈𝐏-𝐋𝐨𝐮𝐧𝐠𝐞",
+      "type": 2,
+      "position": 4,
+      "category": "════════ 𝙏𝙖𝙡𝙠𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "〢VIP+",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "〢VIP",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "274880007168",
+          "deny": "1048576"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『💻』◈｜𝟏-𝐒𝐞𝐫𝐯𝐞𝐫-𝐒𝐭𝐚𝐭𝐮𝐬",
+      "type": 0,
+      "position": 0,
+      "category": "════════ 𝙎𝙩𝙖𝙩𝙪𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『💬』◈｜𝐂𝐡𝐚𝐭",
+      "type": 0,
+      "position": 0,
+      "category": "════════ 𝘾𝙝𝙖𝙩 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "0"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "Verified",
+          "allow": "1024",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 5
+    },
+    {
+      "name": "⟦💼⟧・𝐇𝐢𝐠𝐡-𝐀𝐮𝐬𝐛𝐢𝐥𝐝𝐞𝐫-𝐁ü𝐫𝐨",
+      "type": 2,
+      "position": 5,
+      "category": "════════ 𝙱ü𝚛𝚘𝚜 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "『🔑High Ausbilder 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+          "allow": "3145728",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "2098176",
+          "deny": "1048576"
+        },
+        {
+          "role": "↪ 🔑 General Key",
+          "allow": "3146752",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🟩』◈｜𝐊𝐞𝐧𝐧𝐳𝐞𝐢𝐜𝐡𝐞𝐧",
+      "type": 0,
+      "position": 9,
+      "category": "════════ 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🟪』◈｜𝐁𝐨𝐭𝐭𝐞𝐧-𝐓𝐮𝐭𝐨𝐫𝐢𝐚𝐥",
+      "type": 0,
+      "position": 0,
+      "category": "════════ 𝙏𝙪𝙩𝙤𝙧𝙞𝙖𝙡𝙨 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "『🟩』◈｜𝐀𝐜𝐭𝐢𝐯𝐢𝐭𝐲-𝐂𝐡𝐞𝐜𝐤",
+      "type": 0,
+      "position": 11,
+      "category": "════════ 𝙏𝙚𝙖𝙢 ════════",
+      "overwrites": [
+        {
+          "role": "━━(Staff Team)━━",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "🔢 • Code: 83ej67c7",
+      "type": 2,
+      "position": 4,
+      "category": "════════ Stats ════════",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "3146752"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "⟦💼⟧・𝐃𝐢𝐫𝐞𝐤𝐭𝐨𝐫-𝐁ü𝐫𝐨",
+      "type": 2,
+      "position": 6,
+      "category": "════════ 𝙱ü𝚛𝚘𝚜 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "『🔑 Direktor 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "2098176",
+          "deny": "1048576"
+        },
+        {
+          "role": "↪ 🔑 General Key",
+          "allow": "3146752",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "『🤝』◈｜kleine-𝐏𝐚𝐫𝐭𝐧𝐞𝐫𝐬𝐜𝐡𝐚𝐟𝐭𝐞𝐧",
+      "type": 15,
+      "position": 3,
+      "category": "════════ 𝙋𝙖𝙧𝙩𝙣𝙚𝙧 ════════",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢 👤V｜Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    }
+  ]
+}

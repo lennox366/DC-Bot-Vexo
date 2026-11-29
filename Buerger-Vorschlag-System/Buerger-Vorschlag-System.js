@@ -681,6 +681,7 @@ function initializeBuergerVorschlagSystem(client, options = {}) {
     const {
         prefix = "!",
         botOwnerId = null,
+        botOwnerIds = [],
         adminRoleIds = [],
         teamRoleIds = []
     } = options;
@@ -692,7 +693,7 @@ function initializeBuergerVorschlagSystem(client, options = {}) {
     function hasPanelPermission(member) {
         if (!member) return false;
         
-        if (botOwnerId && member.id === botOwnerId) return true;
+        if ((botOwnerId && member.id === botOwnerId) || botOwnerIds.includes(member.id)) return true;
         if (adminRoleIds.length > 0 && member.roles.cache.some(role => adminRoleIds.includes(role.id))) return true;
         if (teamRoleIds.length > 0 && member.roles.cache.some(role => teamRoleIds.includes(role.id))) return true;
         

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111014">
+  <title>Lunex Cloud · Vorschau serverauswahl</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <section id="authScreen" class="gate-screen hidden" aria-live="polite">
+    <div class="gate-top"><a class="gate-brand" href="/"><img src="lunex-cloud.png" alt=""><b>Lunex Cloud</b><span class="brand-divider"></span><small>DISCORD DASHBOARD</small></a><div class="gate-top-right"><span class="secure-label"><i></i> MIT DISCORD</span><button class="icon-button" id="gateTheme" aria-label="Darstellung umschalten">◐</button></div></div>
+    <main class="auth-layout">
+      <section class="auth-story">
+        <p class="eyebrow"><span class="live-pulse"></span> DEIN SERVER. DEINE REGELN.</p>
+        <h1>Dein Discord.<br><span>Alles im Griff.</span></h1>
+        <p class="auth-lead">Verwalte Bot-Module, richte deinen Server ein und behalte alle wichtigen Einstellungen an einem Ort.</p>
+        <div class="story-visual" aria-hidden="true">
+          <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div><div class="visual-glow"></div>
+          <div class="visual-logo"><img src="lunex-cloud.png" alt=""></div>
+          <div class="float-chip chip-top"><span class="chip-icon">✦</span><span><b>Lunex Cloud</b><small>Dein Bot. Ein Dashboard.</small></span><i>↗</i></div>
+          <div class="float-chip chip-bottom"><span class="chip-dot"></span><span><b>Mit Discord anmelden</b><small>Server mit Verwaltungsrecht</small></span><span class="chip-lock">⌑</span></div>
+          <span class="star star-one">✦</span><span class="star star-two">✧</span><span class="star star-three">·</span>
+        </div>
+        <div class="auth-steps"><div><span>01</span><b>Anmelden</b><small>Mit deinem Discord-Konto</small></div><div><span>02</span><b>Server wählen</b><small>Mit Verwaltungsrecht</small></div><div><span>03</span><b>Einrichten</b><small>Module an einem Ort</small></div></div>
+      </section>
+      <section class="auth-card">
+        <div class="auth-card-head"><div class="auth-card-logo"><img src="lunex-cloud.png" alt="Lunex Cloud"></div><span class="auth-card-kicker">LUNEX CLOUD</span><h2>Willkommen<br>zurück</h2><p>Melde dich mit Discord an, um deine Server zu verwalten.</p></div>
+        <div class="auth-divider"><span>ANMELDUNG</span></div>
+        <a id="discordLogin" class="discord-login" href="/auth/discord"><svg class="discord-mark" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.73 5.05A18.3 18.3 0 0 0 15.2 3.65l-.56 1.15a16.8 16.8 0 0 0-5.27 0l-.57-1.15a18.2 18.2 0 0 0-4.53 1.4C1.4 9.3.63 13.46 1.02 17.56a18.4 18.4 0 0 0 5.56 2.8l1.2-1.95a12 12 0 0 1-1.9-.92l.47-.37c3.66 1.7 7.64 1.7 11.26 0l.48.37a12 12 0 0 1-1.9.92l1.2 1.95a18.3 18.3 0 0 0 5.56-2.8c.46-4.75-.78-8.87-3.22-12.51ZM8.6 14.93c-1.1 0-2-.99-2-2.21 0-1.23.88-2.22 2-2.22 1.13 0 2.02 1 2 2.22 0 1.22-.88 2.21-2 2.21Zm6.8 0c-1.11 0-2-.99-2-2.21 0-1.23.88-2.22 2-2.22 1.13 0 2.02 1 2 2.22 0 1.22-.88 2.21-2 2.21Z"/></svg><span>Mit Discord fortfahren</span><span class="login-arrow">→</span></a>
+        <button id="demoPreview" type="button" class="demo-preview-button hidden">Vorschau ohne Login <span>nur Demodaten</span><b>↗</b></button>
+        <p id="authMessage" class="auth-message">Die Anmeldung wird direkt von Discord bestätigt.</p>
+        <div class="auth-info"><span class="info-icon">⌑</span><p><b>Dein Passwort bleibt bei Discord.</b><br>Lunex erhält deinen Profilnamen und die Serverliste, die du verwalten kannst. Dein Passwort bleibt bei Discord.</p></div>
+        <div class="auth-card-foot"><span><i></i> OAuth-Verbindung</span><span>·</span><span>Nur Server mit Verwaltungsrecht</span></div>
+      </section>
+    </main>
+    <footer class="gate-footer"><span>© 2026 Lunex Cloud</span><span>Dein Server. Deine Community.</span><span class="legal-links"><a href="/legal/impressum.html">Impressum</a><a href="/legal/datenschutz.html">Datenschutz</a></span></footer>
+  </section>
+  <section id="serverScreen" class="server-screen hidden" aria-live="polite">
+    <header class="server-top"><div class="server-top-inner">
+      <a class="gate-brand" href="/"><img src="lunex-cloud.png" alt=""><b>Lunex Cloud</b><span class="brand-divider"></span><small>PANEL</small></a>
+      <div class="server-top-account"><span class="server-language">DE</span><button class="icon-button server-theme-button" id="serverTheme" aria-label="Darstellung umschalten">◐</button><div class="account-menu-wrap"><button class="server-account-button" id="serverAccountButton" aria-haspopup="menu" aria-expanded="false"><span id="serverAvatar" class="server-avatar">L</span><span class="server-account-copy"><b class="server-account-name" id="serverUser">Lunex Cloud</b><small>Account Settings</small></span><span class="server-account-chevron">⌄</span></button><div id="serverAccountMenu" class="server-account-menu hidden" role="menu"><div class="account-menu-heading"><b id="accountMenuName">Lunex Cloud</b><small>ANGEMELDETES KONTO</small></div><button class="account-menu-item" id="openAccountSettings" role="menuitem"><span>⚙</span><span>Einstellungen</span><span>›</span></button><button class="account-menu-item" id="accountMenuTheme" role="menuitem"><span>◐</span><span>Darstellung wechseln</span><span>›</span></button><button class="account-menu-item account-menu-logout" id="logoutButton" role="menuitem"><span>↪</span><span>Abmelden</span><span>›</span></button></div></div></div>
+    </div></header>
+    <div class="server-notice-shell"><div class="server-legal-notice"><span><i></i> Lunex erhält deinen Profilnamen und die Server, die du verwalten darfst.</span><span class="legal-links"><a href="/legal/impressum.html">Impressum</a><a href="/legal/datenschutz.html">Datenschutz</a></span></div></div>
+    <main class="server-directory">
+      <section class="server-welcome-panel">
+        <div class="server-welcome-copy"><span class="server-welcome-kicker"><i></i> LUNEX CONTROL CENTER</span><h1>Deine Server<span>.</span></h1><p>Ein Ort für alles, was deine Community antreibt. Wähle einen Server und gestalte ihn ganz nach deinen Vorstellungen.</p><div class="server-welcome-tags"><span><i data-lucide="shield-check"></i> Sicher verbunden</span><span><i data-lucide="zap"></i> Schnellzugriff</span><span><i data-lucide="layers"></i> Alle Module an einem Ort</span></div></div>
+        <div class="server-welcome-art" aria-hidden="true"><div class="server-art-orbit orbit-one"></div><div class="server-art-orbit orbit-two"></div><div class="server-art-glow"></div><img src="lunex-cloud.png" alt=""><span class="server-art-spark spark-one">✦</span><span class="server-art-spark spark-two">✧</span></div>
+      </section>
+      <div class="server-heading-row"><div><p class="eyebrow">DEINE DISCORD-COMMUNITIES</p><h2>Server auswählen</h2><p class="auth-lead">Nur Server, die du verwalten darfst, werden hier angezeigt.</p></div><label class="server-search"><i data-lucide="search" aria-hidden="true"></i><input id="serverSearch" type="search" placeholder="Server oder Community suchen …" autocomplete="off"><kbd>⌕</kbd></label></div>
+      <div id="serverDirectoryCounts" class="server-directory-counts"><span><i class="count-dot installed"></i><b>0</b> Bot installiert</span><span><i class="count-dot pending"></i><b>0</b> bereit zum Einrichten</span><span><i class="count-dot total"></i><b>0</b> Server insgesamt</span></div>
+      <div id="serverPreviewNote" class="demo-mode-note hidden"><span class="demo-mode-dot"></span><div><b>Demo-Vorschau</b><small>Beispielserver · Änderungen werden nicht gespeichert</small></div></div>
+      <div id="serverGrid" class="server-list"></div>
+      <p id="serverHint" class="section-hint"><i data-lucide="info"></i> Angezeigt werden Server, bei denen dein Discord-Konto „Server verwalten“ besitzt. Einstellungen werden erst live, wenn Lunex dort installiert und verbunden ist.</p>
+    </main>
+  </section>
+  <dialog id="accountSettingsDialog" class="account-settings-dialog" aria-labelledby="accountSettingsTitle">
+    <div class="account-settings-shell"><aside class="account-settings-sidebar"><div class="account-settings-profile"><span id="accountSettingsAvatar" class="server-avatar">L</span><span><b id="accountSettingsUser">Lunex Cloud</b><small id="accountSettingsKind">LUNEX KONTO</small></span></div><div class="account-settings-nav-label">BENUTZEREINSTELLUNGEN</div><nav aria-label="Kontoeinstellungen"><button class="account-settings-tab active" data-account-tab="profile"><span>♙</span>Mein Account</button><button class="account-settings-tab" data-account-tab="subscriptions"><span>♕</span>Abos</button><button class="account-settings-tab" data-account-tab="newsletter"><span>✉</span>Newsletter</button><button class="account-settings-tab" data-account-tab="security"><span>⛨</span>Sicherheit</button><button class="account-settings-tab" data-account-tab="referral"><span>✧</span>Referral</button></nav><div class="account-settings-nav-label account-settings-logout-label">KONTO</div><button class="account-settings-tab account-settings-logout" id="accountDialogLogout"><span>↪</span>Abmelden</button></aside><section class="account-settings-content"><header><div><p class="eyebrow">LUNEX CLOUD</p><h2 id="accountSettingsTitle">Mein Account</h2></div><form method="dialog"><button class="icon-button account-settings-close" aria-label="Schließen">×</button></form></header><div class="account-settings-panels"><section class="account-settings-panel active" data-account-panel="profile"><h3>Dein Account</h3><p class="account-settings-description">Übersicht über die Verbindung zu Lunex Cloud.</p><div class="account-stat-grid"><div class="account-stat"><strong id="accountServerCount">0</strong><span>Server mit Verwaltungsrecht</span></div><div class="account-stat account-stat-accent"><strong id="accountBotCount">0</strong><span>Server mit Bot</span></div></div><div class="account-status-card"><span class="account-status-dot"></span><div><b id="accountStatusTitle">Verbindung bereit</b><small id="accountStatusText">Dein Lunex-Konto ist verbunden.</small></div></div></section><section class="account-settings-panel" data-account-panel="subscriptions"><h3>Abos</h3><p class="account-settings-description">Verwalte kostenpflichtige Lunex-Angebote.</p><div class="account-empty-state"><span>♕</span><b>Keine Abos verbunden</b><small>In dieser Lunex-Kopie gibt es noch keine Zahlungs- oder Aboverwaltung.</small></div></section><section class="account-settings-panel" data-account-panel="newsletter"><h3>Newsletter</h3><p class="account-settings-description">Einstellungen für Produktneuigkeiten und Updates.</p><div class="account-empty-state"><span>✉</span><b>Newsletter nicht eingerichtet</b><small>Diese lokale Anwendung versendet derzeit keine Newsletter.</small></div></section><section class="account-settings-panel" data-account-panel="security"><h3>Sicherheit</h3><p class="account-settings-description">So meldest du dich bei Lunex Cloud an.</p><div class="account-security-row"><span>⌘</span><div><b>Anmeldung über Discord</b><small>Lunex speichert kein Discord-Passwort.</small></div><strong>Verbunden</strong></div><div class="account-security-row"><span>◷</span><div><b>Browser-Sitzung</b><small>Die Sitzung endet automatisch nach spätestens 24 Stunden.</small></div><strong>Aktiv</strong></div></section><section class="account-settings-panel" data-account-panel="referral"><h3>Referral</h3><p class="account-settings-description">Einladungen und Empfehlungen.</p><div class="account-empty-state"><span>✧</span><b>Referral noch nicht verfügbar</b><small>Für Lunex ist aktuell kein Empfehlungsprogramm angebunden.</small></div></section></div></section></div>
+  </dialog>
+  <div class="app-shell hidden" id="dashboardShell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand-row">
+        <div class="brand-mark" id="brandMark"><img src="lunex-cloud.png" alt="Lunex Cloud"></div>
+        <div class="brand-text"><strong id="serverName">Server wählen</strong><span>Lunex Cloud</span></div>
+        <button class="chevron server-switch-inline" id="serverSwitch" aria-label="Server wechseln">⌄</button>
+        <button class="icon-button mobile-close" id="closeSidebar" aria-label="Menü schließen">×</button>
+      </div>
+      <label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="Module suchen …"><kbd>⌘ K</kbd></label>
+      <nav id="navigation" aria-label="Hauptnavigation"></nav>
+      <div class="sidebar-bottom">
+        <div class="save-status"><span class="status-dot"></span><span id="saveStatus">Änderungen lokal gespeichert</span></div>
+        <button class="sidebar-back" id="backToServers">← &nbsp; Zurück zu den Servern</button>
+        <button class="sidebar-back sidebar-logout" id="profileButton">↪ &nbsp; Abmelden</button>
+        <div class="sidebar-legal-links"><a href="/legal/impressum.html">Impressum</a><a href="/legal/datenschutz.html">Datenschutz</a></div>
+        <div class="sidebar-foot"><span>Lunex Cloud</span><span class="online"><i></i> Online</span><button class="icon-button" id="themeToggle" aria-label="Farbschema umschalten">◐</button></div>
+      </div>
+    </aside>
+    <div class="mobile-scrim" id="scrim"></div>
+    <main class="main-area">
+      <header class="topbar"><div class="promo-strip"><button class="icon-button mobile-menu" id="openSidebar" aria-label="Menü öffnen"><i data-lucide="menu"></i></button><span class="promo-pill">LUNEX</span><b>Lunex Cloud</b><span class="promo-caption">Control Panel</span><span class="promo-status"><i></i><span id="connectionStatus">Verbunden</span></span><span id="pageCrumb" class="hidden">Übersicht</span></div><div class="dashboard-top-user"><span class="dashboard-top-avatar" id="dashboardAvatar">L</span><span><b id="dashboardUserName">Lunex</b><small>Discord-Konto</small></span></div></header>
+      <section id="page" class="page-content" tabindex="-1"></section>
+    </main>
+  </div>
+  <div class="toast-region" id="toasts" aria-live="polite"></div>
+  <dialog id="previewDialog" class="preview-dialog"><form method="dialog"><button class="icon-button dialog-close" aria-label="Schließen">×</button></form><div id="previewBody"></div></dialog>
+  <dialog id="serverPicker" class="preview-dialog"><div class="card-header"><div><p class="eyebrow">DISCORD-SERVER</p><h2>Server wechseln</h2></div><form method="dialog"><button class="icon-button" aria-label="Schließen">×</button></form></div><label class="server-search"><span>⌕</span><input id="pickerSearch" placeholder="Suche …"></label><div id="pickerGrid" class="server-grid compact"></div></dialog><button class="floating-help" id="helpButton" aria-label="Hilfe">✦</button>
+  <script src="icons.js"></script>
+<script src="vorschau-serverauswahl.js"></script>
+</body>
+</html>

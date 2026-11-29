@@ -1,12 +1,12 @@
 // =====================================================
-// VEXO SYSTEM – TEAMVERWALTUNGSPANEL (discord.js v14)
+// LUNEX SYSTEM – TEAMVERWALTUNGSPANEL (discord.js v14)
 // =====================================================
 // Eigenständiges Modul: kollidiert nicht mit dem
 // bestehenden Team-System (eigene customIds „vxp_").
 //
 // Einbindung in index.js:
-//   const { initVexoTeamPanel, sendVexoTeamPanel } = require("./Vexo-Team-Panel");
-//   initVexoTeamPanel(client);   // einmalig nach client-Erstellung
+//   const { initLunexTeamPanel, sendLunexTeamPanel } = require("./Lunex-Team-Panel");
+//   initLunexTeamPanel(client);   // einmalig nach client-Erstellung
 // Panel posten: !vexpanel (nur berechtigte Nutzer)
 // =====================================================
 
@@ -56,8 +56,8 @@ const CONFIG = {
     // (wird aus RANKS + JOIN_ROLE_ID automatisch gebildet)
 
     // Speicher-Dateien (nicht ändern)
-    WARNS_FILE: path.join(__dirname, "vexo-team-warns.json"),
-    HISTORY_FILE: path.join(__dirname, "vexo-team-history.json"),
+    WARNS_FILE: path.join(__dirname, "lunex-team-warns.json"),
+    HISTORY_FILE: path.join(__dirname, "lunex-team-history.json"),
 
     MAX_WARNS: 3,
     PANEL_COLOR: 0x7B2FF7
@@ -72,7 +72,7 @@ function loadJson(file, fallback) {
         if (!fs.existsSync(file)) return fallback;
         return JSON.parse(fs.readFileSync(file, "utf8")) || fallback;
     } catch (error) {
-        console.error(`❌ [Vexo-Panel] Fehler beim Lesen von ${path.basename(file)}:`, error.message);
+        console.error(`❌ [Lunex-Panel] Fehler beim Lesen von ${path.basename(file)}:`, error.message);
         return fallback;
     }
 }
@@ -84,7 +84,7 @@ function saveJson(file, data) {
         fs.renameSync(tmp, file);
         return true;
     } catch (error) {
-        console.error(`❌ [Vexo-Panel] Fehler beim Schreiben von ${path.basename(file)}:`, error.message);
+        console.error(`❌ [Lunex-Panel] Fehler beim Schreiben von ${path.basename(file)}:`, error.message);
         return false;
     }
 }
@@ -168,14 +168,14 @@ function getHistory(guildId) {
 // ---- Protokoll-Log ----
 async function sendActionLog(guild, { title, color, lines }) {
     if (!CONFIG.LOG_CHANNEL_ID) {
-        console.warn(`⚠️ [Vexo-Panel] LOG_CHANNEL_ID nicht gesetzt – Log „${title}“ nur in Konsole.`);
-        console.log(`[Vexo-Panel] ${title}:`, lines.join(" | "));
+        console.warn(`⚠️ [Lunex-Panel] LOG_CHANNEL_ID nicht gesetzt – Log „${title}“ nur in Konsole.`);
+        console.log(`[Lunex-Panel] ${title}:`, lines.join(" | "));
         return false;
     }
     try {
         const channel = await guild.channels.fetch(CONFIG.LOG_CHANNEL_ID).catch(() => null);
         if (!channel?.isTextBased()) {
-            console.error(`❌ [Vexo-Panel] Log-Kanal ${CONFIG.LOG_CHANNEL_ID} nicht gefunden/kein Textkanal.`);
+            console.error(`❌ [Lunex-Panel] Log-Kanal ${CONFIG.LOG_CHANNEL_ID} nicht gefunden/kein Textkanal.`);
             return false;
         }
         const embed = new EmbedBuilder()
@@ -185,12 +185,12 @@ async function sendActionLog(guild, { title, color, lines }) {
                 "▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n" +
                 lines.map(l => `${l}\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬`).join("\n")
             )
-            .setFooter({ text: "Vexo System • Teamverwaltung" })
+            .setFooter({ text: "Lunex • Teamverwaltung" })
             .setTimestamp();
         await channel.send({ embeds: [embed] });
         return true;
     } catch (error) {
-        console.error(`❌ [Vexo-Panel] Log-Versand fehlgeschlagen:`, error.message);
+        console.error(`❌ [Lunex-Panel] Log-Versand fehlgeschlagen:`, error.message);
         return false;
     }
 }
@@ -202,7 +202,7 @@ async function sendActionLog(guild, { title, color, lines }) {
 function panelEmbed() {
     return new EmbedBuilder()
         .setColor(CONFIG.PANEL_COLOR)
-        .setTitle("👥 ・ TEAMVERWALTUNG ・ Vexo System")
+        .setTitle("👥 ・ TEAMVERWALTUNG ・ Lunex")
         .setDescription(
             "▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n" +
             "⚡ Verwalte dein Team schnell, sicher und übersichtlich.\n" +
@@ -213,7 +213,7 @@ function panelEmbed() {
             { name: "⚠️ Verwarnungen", value: "Warnen / Warnung zurücknehmen", inline: true },
             { name: "🛡️ Team", value: "Beitreten / Kick / Historie", inline: true }
         )
-        .setFooter({ text: "Vexo System • Teamverwaltung" })
+        .setFooter({ text: "Lunex • Teamverwaltung" })
         .setTimestamp();
 }
 
@@ -242,7 +242,7 @@ function panelPayload() {
     return { embeds: [panelEmbed()], components: panelComponents() };
 }
 
-async function sendVexoTeamPanel(channel) {
+async function sendLunexTeamPanel(channel) {
     return channel.send(panelPayload());
 }
 
@@ -361,7 +361,7 @@ async function executeAction(interaction, action) {
             summary = `**${target.user.tag}** verwarnt (${list.length}/${CONFIG.MAX_WARNS}).`;
         }
     } catch (error) {
-        console.error(`❌ [Vexo-Panel] Aktion ${action} fehlgeschlagen:`, error);
+        console.error(`❌ [Lunex-Panel] Aktion ${action} fehlgeschlagen:`, error);
         return interaction.reply({ content: `❌ Aktion fehlgeschlagen: ${error.message}`, flags: MessageFlags.Ephemeral });
     }
 
@@ -406,7 +406,7 @@ function warnbackEmbed(guildId, target) {
                 `**#${i + 1}** • ${w.reason.slice(0, 80)}\n└ Von: ${w.by} • ${new Date(w.at).toLocaleDateString("de-DE")}`
             ).join("\n\n")
         )
-        .setFooter({ text: `Vexo System • Teamverwaltung • ${list.length}/${CONFIG.MAX_WARNS}` });
+        .setFooter({ text: `Lunex • Teamverwaltung • ${list.length}/${CONFIG.MAX_WARNS}` });
     return { embed, count: list.length };
 }
 
@@ -414,7 +414,7 @@ function warnbackEmbed(guildId, target) {
 // INITIALISIERUNG
 // =====================================================
 
-function initVexoTeamPanel(client) {
+function initLunexTeamPanel(client) {
 
     // Panel über !vexpanel posten
     client.on("messageCreate", async message => {
@@ -423,9 +423,9 @@ function initVexoTeamPanel(client) {
             return message.reply("❌ Du hast keine Berechtigung für die Teamverwaltung.");
         }
         try {
-            await sendVexoTeamPanel(message.channel);
+            await sendLunexTeamPanel(message.channel);
         } catch (error) {
-            console.error("❌ [Vexo-Panel] Panel konnte nicht gesendet werden:", error);
+            console.error("❌ [Lunex-Panel] Panel konnte nicht gesendet werden:", error);
             await message.reply("❌ Panel konnte nicht gesendet werden.").catch(() => {});
         }
     });
@@ -537,7 +537,7 @@ function initVexoTeamPanel(client) {
                             `**${i + 1}.** ${ACTION_META[h.action]?.emoji || "•"} ${h.action} • von ${h.by}\n└ ${h.reason.slice(0, 100)} • ${new Date(h.at).toLocaleString("de-DE")}`
                         ).join("\n\n")
                     )
-                    .setFooter({ text: `Vexo System • Teamverwaltung • ${history.length} Einträge` });
+                    .setFooter({ text: `Lunex • Teamverwaltung • ${history.length} Einträge` });
                 return interaction.reply({ embeds: [embed], flags: MessageFlags.Ephemeral });
             }
 
@@ -588,14 +588,14 @@ function initVexoTeamPanel(client) {
             }
 
         } catch (error) {
-            console.error("❌ [Vexo-Panel] Interaktionsfehler:", error);
+            console.error("❌ [Lunex-Panel] Interaktionsfehler:", error);
             if (interaction.isRepliable?.() && !interaction.replied && !interaction.deferred) {
                 await interaction.reply({ content: "❌ Ein Fehler ist aufgetreten.", flags: MessageFlags.Ephemeral }).catch(() => {});
             }
         }
     });
 
-    console.log("✅ [Vexo-Panel] Teamverwaltungs-Panel initialisiert.");
+    console.log("✅ [Lunex-Panel] Teamverwaltungs-Panel initialisiert.");
 }
 
-module.exports = { initVexoTeamPanel, sendVexoTeamPanel, panelPayload };
+module.exports = { initLunexTeamPanel, sendLunexTeamPanel, panelPayload };

@@ -114,7 +114,35 @@
   "gameSuggestions": [],
   "announcements": [],
   "events": [],
-  "autoMessages": [],
+  "autoMessages": [
+    {
+      "id": "1f5db1ebf607c621",
+      "message": "test",
+      "channel": "1570783320072134777",
+      "time": "1d",
+      "active": true,
+      "panelChannelId": null,
+      "panelMessageId": null,
+      "guildId": "1510593847972073653",
+      "createdBy": "1322191083303731201",
+      "createdAt": "2026-11-15T14:32:52.220Z",
+      "sentChannelId": "1570783320072134777",
+      "sentMessageId": "1575519793291858042",
+      "lastSentAt": "2026-11-29T14:25:01.654Z"
+    },
+    {
+      "id": "575d11b7a22dd78c",
+      "message": "📅 Neuer Büro-Termin \n──────────────────────────\n\n👤 Ersteller:\n@\n\n──────────────────────────\n\n🤝 Mit wem:\n@\n\n──────────────────────────\n\n🕐 Wann:\n\n\n──────────────────────────\n\n📝 Grund:\n\n\n──────────────────────────",
+      "channel": "1569408943414050856",
+      "time": "1d",
+      "active": false,
+      "panelChannelId": "1569408943414050856",
+      "panelMessageId": "1571535207440449638",
+      "guildId": "1510593847972073653",
+      "createdBy": "1322191083303731201",
+      "createdAt": "2026-11-15T14:39:29.922Z"
+    }
+  ],
   "movieNights": [],
   "ratings": [],
   "panels": {}

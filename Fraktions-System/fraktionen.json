@@ -62,10 +62,16 @@
       "protectionUntil": null,
       "protectionExpired": false,
       "status": "aktiv",
-      "warns": [],
+      "warns": [
+        {
+          "reason": "Test",
+          "by": "1322191083303731201",
+          "at": 1794678784886
+        }
+      ],
       "createdAt": 1794551647829,
       "createdBy": "1491692206057328670",
-      "updatedAt": 1794551647829,
+      "updatedAt": 1794678784886,
       "dissolvedAt": null,
       "dissolvedBy": null,
       "dissolveReason": null

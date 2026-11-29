@@ -283,9 +283,9 @@ async function refreshTaskMessage(client, task) {
 // 🔐 BERECHTIGUNGEN
 // =====================================================
 
-function isDeveloper(member, developerRoleId, botOwnerId) {
+function isDeveloper(member, developerRoleId, botOwnerId, botOwnerIds = []) {
     if (!member) return false;
-    if (botOwnerId && member.id === botOwnerId) return true;
+    if ((botOwnerId && member.id === botOwnerId) || botOwnerIds.includes(member.id)) return true;
     return member.roles?.cache?.has(developerRoleId) || false;
 }
 
@@ -303,7 +303,7 @@ async function sendDoneDM(client, task) {
                 `📝 **Deine Aufgabe:**\n${task.task}\n\nVielen Dank für deinen Vorschlag – er wurde erfolgreich umgesetzt! 🎉`
             )
             .setColor(STATUS_COLORS[STATUS.DONE])
-            .setFooter({ text: "Vexo RP • Dev-Aufgaben-System" })
+            .setFooter({ text: "Lunex RP • Dev-Aufgaben-System" })
             .setTimestamp();
 
         await user.send({ embeds: [embed] });
@@ -326,7 +326,7 @@ async function sendRejectDM(client, task) {
             .setTitle("❌ Deine Dev-Aufgabe wurde abgelehnt")
             .setDescription(descriptionParts.join("\n\n"))
             .setColor(STATUS_COLORS[STATUS.REJECTED])
-            .setFooter({ text: "Vexo RP • Dev-Aufgaben-System" })
+            .setFooter({ text: "Lunex RP • Dev-Aufgaben-System" })
             .setTimestamp();
 
         await user.send({ embeds: [embed] });
@@ -343,6 +343,7 @@ function initializeDevTaskSystem(client, options = {}) {
     const PREFIX = options.prefix || "!";
     const DEVELOPER_ROLE_ID = options.developerRoleId || DEFAULT_DEVELOPER_ROLE_ID;
     const BOT_OWNER_ID = options.botOwnerId || null;
+    const BOT_OWNER_IDS = Array.isArray(options.botOwnerIds) ? options.botOwnerIds : [];
 
     // Verhindert, dass ein Spieler mehrfach gleichzeitig
     // einen offenen "Schreib deine Aufgabe"-Collector startet.
@@ -364,7 +365,7 @@ function initializeDevTaskSystem(client, options = {}) {
             // !DEV-KANAL — Konfiguriert den Ziel-Kanal
             // =============================================
             if (command === "dev-kanal") {
-                if (!isDeveloper(message.member, DEVELOPER_ROLE_ID, BOT_OWNER_ID)) {
+                if (!isDeveloper(message.member, DEVELOPER_ROLE_ID, BOT_OWNER_ID, BOT_OWNER_IDS)) {
                     return message.reply("❌ Du hast keine Berechtigung, den Dev-Aufgaben-Kanal zu konfigurieren.");
                 }
 
@@ -383,7 +384,7 @@ function initializeDevTaskSystem(client, options = {}) {
             // !DEV-AUFGABEN-PANEL — Erstellt ein dauerhaftes Panel
             // =============================================
             if (command === "dev-aufgaben-panel") {
-                if (!isDeveloper(message.member, DEVELOPER_ROLE_ID, BOT_OWNER_ID)) {
+                if (!isDeveloper(message.member, DEVELOPER_ROLE_ID, BOT_OWNER_ID, BOT_OWNER_IDS)) {
                     return message.reply("❌ Du hast keine Berechtigung, ein Dev-Aufgaben-Panel zu erstellen.");
                 }
 
@@ -479,7 +480,7 @@ function initializeDevTaskSystem(client, options = {}) {
             // !DEV-ANTWORT — Developer wählt offene Aufgabe aus
             // =============================================
             if (command === "dev-antwort") {
-                if (!isDeveloper(message.member, DEVELOPER_ROLE_ID, BOT_OWNER_ID)) {
+                if (!isDeveloper(message.member, DEVELOPER_ROLE_ID, BOT_OWNER_ID, BOT_OWNER_IDS)) {
                     return message.reply("❌ Nur Developer dürfen auf Dev-Aufgaben antworten.");
                 }
 
@@ -527,7 +528,7 @@ function initializeDevTaskSystem(client, options = {}) {
                 }
 
                 if (interaction.commandName === "dev-kanal") {
-                    if (!isDeveloper(interaction.member, DEVELOPER_ROLE_ID, BOT_OWNER_ID)) {
+                    if (!isDeveloper(interaction.member, DEVELOPER_ROLE_ID, BOT_OWNER_ID, BOT_OWNER_IDS)) {
                         return interaction.reply({
                             content: "❌ Du hast keine Berechtigung, den Dev-Aufgaben-Kanal zu konfigurieren.",
                             flags: MessageFlags.Ephemeral
@@ -550,7 +551,7 @@ function initializeDevTaskSystem(client, options = {}) {
                 }
 
                 if (interaction.commandName === "dev-aufgaben-panel") {
-                    if (!isDeveloper(interaction.member, DEVELOPER_ROLE_ID, BOT_OWNER_ID)) {
+                    if (!isDeveloper(interaction.member, DEVELOPER_ROLE_ID, BOT_OWNER_ID, BOT_OWNER_IDS)) {
                         return interaction.reply({
                             content: "❌ Du hast keine Berechtigung, ein Dev-Aufgaben-Panel zu erstellen.",
                             flags: MessageFlags.Ephemeral
@@ -597,7 +598,7 @@ function initializeDevTaskSystem(client, options = {}) {
                 }
 
                 if (interaction.commandName === "dev-antwort") {
-                    if (!isDeveloper(interaction.member, DEVELOPER_ROLE_ID, BOT_OWNER_ID)) {
+                    if (!isDeveloper(interaction.member, DEVELOPER_ROLE_ID, BOT_OWNER_ID, BOT_OWNER_IDS)) {
                         return interaction.reply({
                             content: "❌ Nur Developer dürfen auf Dev-Aufgaben antworten.",
                             flags: MessageFlags.Ephemeral
@@ -640,7 +641,7 @@ function initializeDevTaskSystem(client, options = {}) {
                     return interaction.reply({ content: "❌ Diese Dev-Aufgabe wurde nicht gefunden.", flags: MessageFlags.Ephemeral });
                 }
 
-                if (!isDeveloper(interaction.member, DEVELOPER_ROLE_ID, BOT_OWNER_ID)) {
+                if (!isDeveloper(interaction.member, DEVELOPER_ROLE_ID, BOT_OWNER_ID, BOT_OWNER_IDS)) {
                     return interaction.reply({ content: "❌ Nur Developer dürfen Dev-Aufgaben bearbeiten.", flags: MessageFlags.Ephemeral });
                 }
 
@@ -668,7 +669,7 @@ function initializeDevTaskSystem(client, options = {}) {
                     return interaction.reply({ content: "❌ Diese Dev-Aufgabe wurde nicht gefunden.", flags: MessageFlags.Ephemeral });
                 }
 
-                if (!isDeveloper(interaction.member, DEVELOPER_ROLE_ID, BOT_OWNER_ID)) {
+                if (!isDeveloper(interaction.member, DEVELOPER_ROLE_ID, BOT_OWNER_ID, BOT_OWNER_IDS)) {
                     return interaction.reply({ content: "❌ Nur Developer dürfen Dev-Aufgaben bearbeiten.", flags: MessageFlags.Ephemeral });
                 }
 
@@ -714,7 +715,7 @@ function initializeDevTaskSystem(client, options = {}) {
 
             // ============== SELECT: AUFGABE FÜR ANTWORT WÄHLEN ==============
             if (interaction.isStringSelectMenu() && interaction.customId === "devtask_answer_select") {
-                if (!isDeveloper(interaction.member, DEVELOPER_ROLE_ID, BOT_OWNER_ID)) {
+                if (!isDeveloper(interaction.member, DEVELOPER_ROLE_ID, BOT_OWNER_ID, BOT_OWNER_IDS)) {
                     return interaction.reply({ content: "❌ Nur Developer dürfen auf Dev-Aufgaben antworten.", flags: MessageFlags.Ephemeral });
                 }
 

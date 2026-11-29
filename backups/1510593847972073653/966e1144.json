@@ -1,0 +1,4730 @@
+{
+  "id": "966e1144",
+  "name": "erfurt",
+  "created": "2026-10-23T14:02:20.642Z",
+  "guildName": "〔🌆〕┊𝑬𝒓𝒇𝒖𝒓𝒕 𝑪𝒊𝒕𝒚 ┊𝑹𝑷𝑽𝑪",
+  "everyonePermissions": "1095633375446592",
+  "settings": {
+    "name": "〔🌆〕┊𝑬𝒓𝒇𝒖𝒓𝒕 𝑪𝒊𝒕𝒚 ┊𝑹𝑷𝑽𝑪",
+    "verificationLevel": 1
+  },
+  "roles": [
+    {
+      "name": "[Admin] ✗ Administrator",
+      "color": 2549735,
+      "permissions": "0",
+      "position": 97,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "👷‍♂️ Bau Manager 👷‍♂️",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 59,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "◈・𝐀𝐧𝐤ü𝐧𝐝𝐢𝐠𝐮𝐧𝐠𝐬𝐛𝐞𝐫𝐞𝐜𝐡𝐭𝐢𝐠𝐮𝐧𝐠",
+      "color": 1752220,
+      "permissions": "0",
+      "position": 46,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[LMA] ✗ Leitender Manager",
+      "color": 15772742,
+      "permissions": "0",
+      "position": 123,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "╰────|Event Ebene|────╮",
+      "color": 0,
+      "permissions": "0",
+      "position": 100,
+      "hoist": false,
+      "mentionable": true
+    },
+    {
+      "name": "『🔑 Teamleitung 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 115,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "╰────|Direktor Ebene |────╮",
+      "color": 0,
+      "permissions": "5067649326326275",
+      "position": 127,
+      "hoist": false,
+      "mentionable": true
+    },
+    {
+      "name": "✦・𝟏𝟐–𝟏𝟒・✦",
+      "color": 6680763,
+      "permissions": "0",
+      "position": 24,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "╰────|Hight Team|────╮",
+      "color": 9807270,
+      "permissions": "0",
+      "position": 113,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[LPL] ✗ Leitende Projektleitung",
+      "color": 8338677,
+      "permissions": "1100013897223",
+      "position": 135,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "[Sr.Mod] ✗ Sr. Moderator",
+      "color": 11731715,
+      "permissions": "0",
+      "position": 93,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "[Sr.Admin] ✗ Sr. Administrator",
+      "color": 2549735,
+      "permissions": "0",
+      "position": 98,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "Kopie von ╰────| 《𝐅𝐨𝐮𝐧𝐝𝐞𝐫》|────╮",
+      "color": 0,
+      "permissions": "8",
+      "position": 142,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "🔒・〔𝐔𝐩𝐫𝐚𝐧𝐤 𝐒𝐩𝐞𝐫𝐫𝐞〕",
+      "color": 9896450,
+      "permissions": "0",
+      "position": 70,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "16-17",
+      "color": 131072,
+      "permissions": "0",
+      "position": 16,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑 Eventleitung𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 101,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑 VIP Lounge Key』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 62,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "◈・👀 𝐒𝐧𝐞𝐚𝐤 𝐏𝐞𝐞𝐤-𝐏𝐢𝐧𝐠",
+      "color": 15158332,
+      "permissions": "0",
+      "position": 51,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "✦・🎮 𝐊𝐨𝐧𝐬𝐨𝐥𝐞・✦",
+      "color": 11342935,
+      "permissions": "0",
+      "position": 27,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[MA] ✗ Manager",
+      "color": 15772742,
+      "permissions": "8797669623505",
+      "position": 122,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "╰────|Teamleitung Ebene |────╮",
+      "color": 0,
+      "permissions": "1764722675288579",
+      "position": 114,
+      "hoist": false,
+      "mentionable": true
+    },
+    {
+      "name": "[Sr.Sup] ✗ Sr. Supporter",
+      "color": 6552131,
+      "permissions": "0",
+      "position": 88,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "✦・📱 𝐇𝐚𝐧𝐝𝐲・✦",
+      "color": 11342935,
+      "permissions": "0",
+      "position": 28,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "🚫・〔𝐀𝐛𝐠𝐞𝐦𝐞𝐥𝐝𝐞𝐭〕",
+      "color": 9437955,
+      "permissions": "0",
+      "position": 112,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "〢VIP+",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 82,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "[Stv.MA] ✗ Stv. Manager",
+      "color": 15772742,
+      "permissions": "0",
+      "position": 121,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "『🔑 Fraktionsverwaltung 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 109,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "✦・Erfurt City 𝐎𝐆・✦",
+      "color": 13430361,
+      "permissions": "0",
+      "position": 18,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "╰┈➤ 《Inhaber》",
+      "color": 10813440,
+      "permissions": "8864262743130111",
+      "position": 141,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "[PL] ✗ Projektleitung",
+      "color": 8338677,
+      "permissions": "0",
+      "position": 134,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "『🔑 Hansas Lounge Key』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 64,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "Weiblich",
+      "color": 15277667,
+      "permissions": "0",
+      "position": 13,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "⚠・〔𝐓𝐞𝐚𝐦𝐰𝐚𝐫𝐧 𝟑〕",
+      "color": 16711680,
+      "permissions": "0",
+      "position": 71,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "◈・🎫 𝐒𝐮𝐩𝐩𝐨𝐫𝐭-𝐏𝐢𝐧𝐠",
+      "color": 15158332,
+      "permissions": "0",
+      "position": 57,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "╰────|Support Ebene |────╮",
+      "color": 0,
+      "permissions": "0",
+      "position": 85,
+      "hoist": false,
+      "mentionable": true
+    },
+    {
+      "name": "◈・📢 𝐀𝐧𝐤ü𝐧𝐝𝐢𝐠𝐮𝐧𝐠𝐬-𝐏𝐢𝐧𝐠",
+      "color": 15158332,
+      "permissions": "0",
+      "position": 56,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "◈・𝐌𝐃𝐋-𝐏𝐫ü𝐟𝐮𝐧𝐠𝐬𝐛𝐞𝐫𝐞𝐜𝐡𝐭𝐢𝐠𝐮𝐧𝐠",
+      "color": 1752220,
+      "permissions": "0",
+      "position": 43,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑General Key』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 60,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 63,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑 Ausbilder 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 105,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "〢ECRP ✘ Bürger",
+      "color": 1661696,
+      "permissions": "36701697",
+      "position": 76,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "[Head Admin] ✗ Head Administrator",
+      "color": 2549735,
+      "permissions": "0",
+      "position": 99,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "✦・📸 𝐒𝐨𝐜𝐢𝐚𝐥-𝐌𝐞𝐝𝐢𝐚 𝐓𝐞𝐚𝐦・✦",
+      "color": 6496404,
+      "permissions": "0",
+      "position": 30,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑 𝐅𝐨𝐮𝐧𝐝𝐞𝐫𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 144,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[DT] ✗ Direktor",
+      "color": 3226099,
+      "permissions": "0",
+      "position": 129,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "✦・💔 𝐒𝐢𝐧𝐠𝐥𝐞・✦",
+      "color": 15624789,
+      "permissions": "0",
+      "position": 19,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[Head Mod] ✗ Head Moderator",
+      "color": 11731715,
+      "permissions": "0",
+      "position": 94,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "[TL] ✗ Teamleitung",
+      "color": 16142835,
+      "permissions": "1024",
+      "position": 117,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "neue Rolle",
+      "color": 0,
+      "permissions": "0",
+      "position": 11,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[Mod] ✗ Moderator",
+      "color": 11731715,
+      "permissions": "0",
+      "position": 92,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "Männlich",
+      "color": 3447003,
+      "permissions": "0",
+      "position": 14,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "✦・🟢 𝐎𝐧 𝐃𝐮𝐭𝐲・✦",
+      "color": 2948864,
+      "permissions": "0",
+      "position": 40,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[Stv.TL] ✗ Stv. Teamleitung",
+      "color": 16142835,
+      "permissions": "0",
+      "position": 116,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "◈・𝐑𝐏 𝐒𝐭𝐚𝐫𝐭/𝐒𝐭𝐨𝐩𝐩-𝐁𝐞𝐫𝐞𝐜𝐡𝐭𝐢𝐠𝐮𝐧𝐠",
+      "color": 1752220,
+      "permissions": "0",
+      "position": 45,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "neue Rolle",
+      "color": 0,
+      "permissions": "0",
+      "position": 9,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑 Direktor 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 125,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[Stv.EL] ✗ Stv. Eventleitung",
+      "color": 11181827,
+      "permissions": "0",
+      "position": 102,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "©Server System",
+      "color": 9133302,
+      "permissions": "0",
+      "position": 155,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "✦・🖥️ 𝐏𝐂 / 𝐋𝐚𝐩𝐭𝐨𝐩・✦",
+      "color": 11342935,
+      "permissions": "0",
+      "position": 29,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑 Benjis Lounge Key』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 65,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "neue Rolle",
+      "color": 0,
+      "permissions": "0",
+      "position": 26,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "◈・⚔️ 𝐅𝐫𝐚𝐤𝐭𝐢𝐨𝐧𝐬-𝐏𝐢𝐧𝐠",
+      "color": 15158332,
+      "permissions": "0",
+      "position": 54,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "Divers",
+      "color": 3066993,
+      "permissions": "0",
+      "position": 12,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "✦・❤️ 𝐕𝐞𝐫𝐠𝐞𝐛𝐞𝐧・✦",
+      "color": 2031360,
+      "permissions": "0",
+      "position": 20,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑 Manager 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 120,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[T-Sup] ✗ Test Supporter",
+      "color": 6552131,
+      "permissions": "0",
+      "position": 86,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "╰────| Developer |────╮",
+      "color": 0,
+      "permissions": "8",
+      "position": 136,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "✦・🏠 𝐈𝐦𝐦𝐨𝐛𝐢𝐥𝐢𝐞𝐧𝐦𝐚𝐤𝐥𝐞𝐫・✦",
+      "color": 2123412,
+      "permissions": "0",
+      "position": 31,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[VD] VideoGraf",
+      "color": 2112404,
+      "permissions": "0",
+      "position": 126,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "◈ ┃ 𝐈𝐂 𝐑𝐞𝐜𝐡𝐭𝐞",
+      "color": 2067276,
+      "permissions": "0",
+      "position": 42,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "❯❯❯ ❌",
+      "color": 0,
+      "permissions": "8",
+      "position": 146,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑 Jannis Lounge Key』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 3,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "✦・🔫 𝐖𝐚𝐟𝐟𝐞𝐧𝐬𝐜𝐡𝐞𝐢𝐧 𝐁・✦",
+      "color": 3066993,
+      "permissions": "0",
+      "position": 36,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[Stv.FV] ✗ Stv. Fraktionsverwaltung",
+      "color": 9066499,
+      "permissions": "0",
+      "position": 110,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "✦・𝟏𝟓–𝟏𝟕・✦",
+      "color": 6680763,
+      "permissions": "0",
+      "position": 23,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "✦・🏙️ 𝐒𝐭𝐚𝐦𝐦𝐬𝐩𝐢𝐞𝐥𝐞𝐫 Erfurt・✦",
+      "color": 2123412,
+      "permissions": "0",
+      "position": 34,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑Johis Lounge Key』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 67,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[Stv.DT] ✗ Stv. Direktor",
+      "color": 3226099,
+      "permissions": "0",
+      "position": 128,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "〢VIP",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 81,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "Quarantined",
+      "color": 10038562,
+      "permissions": "0",
+      "position": 10,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "╰────|Administrator Ebene |────╮",
+      "color": 0,
+      "permissions": "0",
+      "position": 95,
+      "hoist": false,
+      "mentionable": true
+    },
+    {
+      "name": "◈・𝐁𝐞𝐰𝐞𝐫𝐛𝐮𝐧𝐠𝐬𝐚𝐧𝐧𝐚𝐡𝐦𝐞𝐛𝐞𝐫𝐞𝐜𝐡𝐭𝐢𝐠𝐮𝐧𝐠",
+      "color": 1752220,
+      "permissions": "0",
+      "position": 49,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "◈・𝐒𝐡𝐮𝐭𝐝𝐨𝐰𝐧-𝐁𝐞𝐫𝐞𝐜𝐡𝐭𝐢𝐠𝐮𝐧𝐠",
+      "color": 1752220,
+      "permissions": "0",
+      "position": 44,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "〢Teamfreund",
+      "color": 15277667,
+      "permissions": "0",
+      "position": 80,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "18+",
+      "color": 327680,
+      "permissions": "0",
+      "position": 15,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "✦・🔫 𝐖𝐚𝐟𝐟𝐞𝐧𝐬𝐜𝐡𝐞𝐢𝐧 𝐃・✦",
+      "color": 3066993,
+      "permissions": "0",
+      "position": 38,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "⚠・〔𝐓𝐞𝐚𝐦𝐰𝐚𝐫𝐧 𝟐〕",
+      "color": 16711680,
+      "permissions": "0",
+      "position": 72,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑 LionsLounge Key』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 66,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[Dev] ✗ Developer",
+      "color": 14916851,
+      "permissions": "8864258447638519",
+      "position": 137,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "╰────| Projektleitung Ebene |────╮",
+      "color": 0,
+      "permissions": "6603286932607810",
+      "position": 131,
+      "hoist": false,
+      "mentionable": true
+    },
+    {
+      "name": "R.I.P",
+      "color": 524288,
+      "permissions": "0",
+      "position": 7,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[Jr.Admin] ✗ Jr. Administrator",
+      "color": 2549735,
+      "permissions": "0",
+      "position": 96,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "◈・🎭 𝐑𝐏 𝐒𝐭𝐚𝐫𝐭/𝐒𝐭𝐨𝐩𝐩-𝐏𝐢𝐧𝐠",
+      "color": 15158332,
+      "permissions": "0",
+      "position": 52,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[LDT] ✗ Leitender Direktor",
+      "color": 3226099,
+      "permissions": "0",
+      "position": 130,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "〢Teamsperre",
+      "color": 5832710,
+      "permissions": "0",
+      "position": 74,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "✦・𝟏𝟖–𝟐𝟎・✦",
+      "color": 6680763,
+      "permissions": "0",
+      "position": 22,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "✦・🔫 𝐖𝐚𝐟𝐟𝐞𝐧𝐬𝐜𝐡𝐞𝐢𝐧 𝐂・✦",
+      "color": 3066993,
+      "permissions": "0",
+      "position": 37,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "〢Partner",
+      "color": 12745742,
+      "permissions": "0",
+      "position": 77,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "╰────| 《𝐅𝐨𝐮𝐧𝐝𝐞𝐫》|────╮",
+      "color": 0,
+      "permissions": "8",
+      "position": 143,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "13-15",
+      "color": 789516,
+      "permissions": "0",
+      "position": 17,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "✦・⚖️ 𝐀𝐧𝐞𝐫𝐤𝐚𝐧𝐧𝐭𝐞𝐫 𝐑𝐞𝐜𝐡𝐭𝐬𝐚𝐧𝐰𝐚𝐥𝐭・✦",
+      "color": 2123412,
+      "permissions": "0",
+      "position": 33,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[Sup] ✗ Supporter",
+      "color": 6552131,
+      "permissions": "0",
+      "position": 87,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "╰────|Fraktion Ebene |────╮",
+      "color": 0,
+      "permissions": "0",
+      "position": 108,
+      "hoist": false,
+      "mentionable": true
+    },
+    {
+      "name": "╰┈➤ 《𝐅𝐨𝐮𝐧𝐝𝐞𝐫》",
+      "color": 5459283,
+      "permissions": "8",
+      "position": 145,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "Unverified",
+      "color": 10038562,
+      "permissions": "0",
+      "position": 69,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "◈・𝐑𝐨𝐥𝐥𝐞𝐧𝐛𝐞𝐫𝐞𝐜𝐡𝐭𝐢𝐠𝐮𝐧𝐠",
+      "color": 1752220,
+      "permissions": "0",
+      "position": 47,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[FV] ✗ Fraktionsverwaltung",
+      "color": 9066499,
+      "permissions": "1",
+      "position": 111,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "『🔑 Projektleitung 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 132,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "╰────|Moderator Ebene |────╮",
+      "color": 0,
+      "permissions": "0",
+      "position": 90,
+      "hoist": false,
+      "mentionable": true
+    },
+    {
+      "name": "╰────|Leitung|────╮",
+      "color": 0,
+      "permissions": "0",
+      "position": 124,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑 Lennox Lounge Key』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 68,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "✦・🔴 𝐎𝐟𝐟 𝐃𝐮𝐭𝐲・✦",
+      "color": 16711680,
+      "permissions": "0",
+      "position": 39,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "〢Content Creator",
+      "color": 16761125,
+      "permissions": "0",
+      "position": 78,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "✦・🔫 𝐖𝐚𝐟𝐟𝐞𝐧𝐬𝐜𝐡𝐞𝐢𝐧 𝐀・✦",
+      "color": 3066993,
+      "permissions": "0",
+      "position": 35,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑 Booster Lounge Key』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 61,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "✦・𝟐𝟏+・✦",
+      "color": 6680763,
+      "permissions": "0",
+      "position": 21,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "◈・𝐓𝐢𝐜𝐤𝐞𝐭-𝐁𝐞𝐫𝐞𝐜𝐡𝐭𝐢𝐠𝐮𝐧𝐠",
+      "color": 1752220,
+      "permissions": "0",
+      "position": 48,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[EL] ✗ Eventleitung",
+      "color": 11181827,
+      "permissions": "0",
+      "position": 103,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "◈・🎉 𝐄𝐯𝐞𝐧𝐭-𝐏𝐢𝐧𝐠",
+      "color": 15158332,
+      "permissions": "0",
+      "position": 53,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "Erfurt City Bots",
+      "color": 16091015,
+      "permissions": "8864262743130111",
+      "position": 75,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "╰────|Ausbildung Ebene|────╮",
+      "color": 0,
+      "permissions": "0",
+      "position": 104,
+      "hoist": false,
+      "mentionable": true
+    },
+    {
+      "name": "『🔑 Leander Lounge Key』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 4,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "❯❯❯ ⭐",
+      "color": 11776947,
+      "permissions": "8864262743130111",
+      "position": 154,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[Stv.PL] ✗ Stv. Projektleitung",
+      "color": 8338677,
+      "permissions": "0",
+      "position": 133,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "[Head Sup] ✗ Head Supporter",
+      "color": 6552131,
+      "permissions": "0",
+      "position": 89,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "╰┈➤ 《Stv.Inhaber》",
+      "color": 10813440,
+      "permissions": "0",
+      "position": 140,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "╰────|Management Ebene |────╮",
+      "color": 0,
+      "permissions": "5458132553106176",
+      "position": 119,
+      "hoist": false,
+      "mentionable": true
+    },
+    {
+      "name": "[LTL] ✗ Leitende Teamleitung",
+      "color": 16142835,
+      "permissions": "0",
+      "position": 118,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "〢Erfurt City 𝐑𝐏 𝐓𝐞𝐚𝐦",
+      "color": 368666,
+      "permissions": "29361152",
+      "position": 84,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "✦・👮 𝐀𝐧𝐞𝐫𝐤𝐚𝐧𝐧𝐭𝐞𝐫 𝐏𝐨𝐥𝐢𝐳𝐢𝐬𝐭・✦",
+      "color": 2123412,
+      "permissions": "0",
+      "position": 32,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "✦・🎤 𝐒𝐭𝐚𝐠𝐞𝐦𝐨𝐝𝐞𝐫𝐚𝐭𝐨𝐫・✦",
+      "color": 2123412,
+      "permissions": "0",
+      "position": 41,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[Stv.AS] ✗ Stv. Ausbilder",
+      "color": 6511965,
+      "permissions": "0",
+      "position": 106,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "Stv. Baumanager",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 58,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "╰────| 𝐈𝐧𝐡𝐚𝐛𝐞𝐫 |────╮",
+      "color": 0,
+      "permissions": "8",
+      "position": 138,
+      "hoist": false,
+      "mentionable": true
+    },
+    {
+      "name": "〢Mündliche Bewerbung Austehend",
+      "color": 5511425,
+      "permissions": "0",
+      "position": 79,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "Bot",
+      "color": 0,
+      "permissions": "0",
+      "position": 147,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[Jr.Mod] ✗ Jr. Moderator",
+      "color": 11731715,
+      "permissions": "0",
+      "position": 91,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "『🔑 Owner 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 139,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "neue Rolle",
+      "color": 15844367,
+      "permissions": "0",
+      "position": 8,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "◈・🔄 𝐔𝐩𝐝𝐚𝐭𝐞-𝐏𝐢𝐧𝐠",
+      "color": 15158332,
+      "permissions": "0",
+      "position": 55,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "[AS] ✗ Ausbilder",
+      "color": 6511965,
+      "permissions": "0",
+      "position": 107,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "⚠・〔𝐓𝐞𝐚𝐦𝐰𝐚𝐫𝐧 𝟏〕",
+      "color": 16711680,
+      "permissions": "0",
+      "position": 73,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "◈・🎁 𝐆𝐢𝐯𝐞𝐚𝐰𝐚𝐲-𝐏𝐢𝐧𝐠",
+      "color": 15158332,
+      "permissions": "0",
+      "position": 50,
+      "hoist": false,
+      "mentionable": false
+    }
+  ],
+  "categories": [
+    {
+      "name": "👑・𝐎𝐰𝐧𝐞𝐫 𝐊𝐨𝐧𝐭𝐚𝐤𝐭𝐢𝐞𝐫𝐞𝐧",
+      "position": 23,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ]
+    },
+    {
+      "name": "🎥・𝐂𝐨𝐧𝐭𝐞𝐧𝐭 𝐂𝐫𝐞𝐚𝐭𝐨𝐫",
+      "position": 19,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ]
+    },
+    {
+      "name": "╭・🏠 𝐈𝐌𝐌𝐎𝐁𝐈𝐋𝐈𝐄𝐍",
+      "position": 5,
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1024",
+          "deny": "274877908992"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "274877910016"
+        },
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "274877908992"
+        }
+      ]
+    },
+    {
+      "name": "👋 𝐖𝐈𝐋𝐋𝐊𝐎𝐌𝐌𝐄𝐍",
+      "position": 1,
+      "overwrites": []
+    },
+    {
+      "name": "🏠・𝐅𝐫𝐚𝐤𝐭𝐢𝐨𝐧 𝐕𝐞𝐫𝐰𝐚𝐥𝐭𝐞𝐧",
+      "position": 21,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ]
+    },
+    {
+      "name": "🔊 𝐋𝐎𝐔𝐍𝐆𝐄𝐒",
+      "position": 14,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ]
+    },
+    {
+      "name": "🏢 𝐅𝐑𝐀𝐊𝐓𝐈𝐎𝐍𝐄𝐍",
+      "position": 6,
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "274878957568"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "3072"
+        }
+      ]
+    },
+    {
+      "name": "👑 𝐓𝐄𝐀𝐌 𝐁𝐄𝐑𝐄𝐈𝐂𝐇",
+      "position": 11,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "〢Erfurt City 𝐑𝐏 𝐓𝐞𝐚𝐦",
+          "allow": "1049600",
+          "deny": "0"
+        }
+      ]
+    },
+    {
+      "name": "╭・📢 INFORMATIONEN",
+      "position": 2,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "2048"
+        }
+      ]
+    },
+    {
+      "name": "🔐・𝐄𝐧𝐭𝐛𝐚𝐧𝐧𝐮𝐧𝐠𝐬-𝐀𝐧𝐭𝐫𝐚𝐠",
+      "position": 17,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ]
+    },
+    {
+      "name": "╭・🖥️ SERVER",
+      "position": 3,
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1024",
+          "deny": "0"
+        }
+      ]
+    },
+    {
+      "name": "🔊 𝐓𝐄𝐀𝐌 𝐕𝐎𝐈𝐂𝐄",
+      "position": 15,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ]
+    },
+    {
+      "name": "📝 𝐁𝐄𝐖𝐄𝐑𝐁𝐔𝐍𝐆𝐄𝐍",
+      "position": 8,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "274878957568"
+        }
+      ]
+    },
+    {
+      "name": "🗣️・𝐓𝐞𝐚𝐦 𝐁𝐞𝐬𝐜𝐡𝐰𝐞𝐫𝐝𝐞",
+      "position": 18,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ]
+    },
+    {
+      "name": "👑 𝐓𝐄𝐀𝐌",
+      "position": 9,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "274878958592"
+        },
+        {
+          "role": "〢Erfurt City 𝐑𝐏 𝐓𝐞𝐚𝐦",
+          "allow": "4298182145",
+          "deny": "8854361564705104"
+        }
+      ]
+    },
+    {
+      "name": "DEV",
+      "position": 26,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ]
+    },
+    {
+      "name": "Logs",
+      "position": 25,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ]
+    },
+    {
+      "name": "🤝 𝐏𝐀𝐑𝐓𝐍𝐄𝐑𝐒𝐂𝐇𝐀𝐅𝐓𝐄𝐍",
+      "position": 7,
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "274878957568"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "name": "👑 𝐇𝐈𝐆𝐇𝐓𝐄𝐀𝐌",
+      "position": 13,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "╰────|Hight Team|────╮",
+          "allow": "3072",
+          "deny": "0"
+        }
+      ]
+    },
+    {
+      "name": "📑 𝐕𝐎𝐑𝐋𝐀𝐆𝐄𝐍",
+      "position": 12,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "3072"
+        },
+        {
+          "role": "〢Erfurt City 𝐑𝐏 𝐓𝐞𝐚𝐦",
+          "allow": "1024",
+          "deny": "309237647360"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "0",
+          "deny": "3072"
+        }
+      ]
+    },
+    {
+      "name": "📈 𝐒𝐓𝐀𝐓𝐒",
+      "position": 0,
+      "overwrites": []
+    },
+    {
+      "name": "╭・📻 𝐅𝐔𝐍𝐊",
+      "position": 4,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "3072",
+          "deny": "0"
+        }
+      ]
+    },
+    {
+      "name": "🎫・𝐓𝐢𝐜𝐤𝐞𝐭 𝐒𝐮𝐩𝐩𝐨𝐫𝐭",
+      "position": 16,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ]
+    },
+    {
+      "name": "💻・𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫 𝐊𝐨𝐧𝐭𝐚𝐤𝐭𝐢𝐞𝐫𝐞𝐧",
+      "position": 22,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ]
+    },
+    {
+      "name": "Honeypot",
+      "position": 24,
+      "overwrites": []
+    },
+    {
+      "name": "🤝・𝐏𝐚𝐫𝐭𝐧𝐞𝐫𝐬𝐜𝐡𝐚𝐟",
+      "position": 20,
+      "overwrites": []
+    },
+    {
+      "name": "🎫 𝐒𝐔𝐏𝐏𝐎𝐑𝐓",
+      "position": 10,
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "0",
+          "deny": "3072"
+        },
+        {
+          "role": "〢Erfurt City 𝐑𝐏 𝐓𝐞𝐚𝐦",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "name": "╭・⬆️⬇️・𝐔𝐩-𝐃𝐨𝐰𝐧-𝐑𝐚𝐧𝐤𝐬",
+      "type": 0,
+      "position": 0,
+      "category": "👑 𝐓𝐄𝐀𝐌",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・✅・𝐕𝐞𝐫𝐢𝐟𝐲",
+      "type": 0,
+      "position": 2,
+      "category": "👋 𝐖𝐈𝐋𝐋𝐊𝐎𝐌𝐌𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "66624",
+          "deny": "8515703330502673"
+        },
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "Unverified",
+          "allow": "1024",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🔊・𝐋𝐢𝐨𝐧𝐬-𝐋𝐨𝐮𝐧𝐠𝐞💵",
+      "type": 2,
+      "position": 4,
+      "category": "🔊 𝐋𝐎𝐔𝐍𝐆𝐄𝐒",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "『🔑General Key』",
+          "allow": "1048576",
+          "deny": "1024"
+        },
+        {
+          "role": "『🔑 LionsLounge Key』",
+          "allow": "1049600",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "┣・😂・𝐌𝐞𝐦𝐞𝐬",
+      "type": 0,
+      "position": 3,
+      "category": "╭・🖥️ SERVER",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "84993",
+          "deny": "8515703330484304"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├・📝・𝐍𝐚𝐜𝐡𝐫𝐢𝐜𝐡𝐭𝐞𝐧-𝐋𝐨𝐠𝐬",
+      "type": 0,
+      "position": 6,
+      "category": "Logs",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "🎟️-mirac89083",
+      "type": 0,
+      "position": 0,
+      "category": "🤝・𝐏𝐚𝐫𝐭𝐧𝐞𝐫𝐬𝐜𝐡𝐚𝐟",
+      "overwrites": [
+        {
+          "role": "╰────|Management Ebene |────╮",
+          "allow": "117824",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "3072"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🔊・Johi-𝐋𝐨𝐮𝐧𝐠𝐞👑",
+      "type": 2,
+      "position": 7,
+      "category": "🔊 𝐋𝐎𝐔𝐍𝐆𝐄𝐒",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "2097152",
+          "deny": "1049600"
+        },
+        {
+          "role": "『🔑Johis Lounge Key』",
+          "allow": "3146752",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "├・🛡️・𝐒𝐞𝐜𝐮𝐫𝐢𝐭𝐲-𝐋𝐨𝐠𝐬",
+      "type": 0,
+      "position": 10,
+      "category": "Logs",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╰・🤖・𝐁𝐨𝐭-𝐋𝐨𝐠𝐬",
+      "type": 0,
+      "position": 12,
+      "category": "Logs",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・📸・𝐌𝐞𝐝𝐢𝐚",
+      "type": 0,
+      "position": 4,
+      "category": "╭・🖥️ SERVER",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "117825",
+          "deny": "8515703330451472"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "「🤖」・erfurt-bot",
+      "type": 0,
+      "position": 11,
+      "category": "Logs",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├・👢・𝐊𝐢𝐜𝐤-𝐋𝐨𝐠𝐬",
+      "type": 0,
+      "position": 3,
+      "category": "Logs",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🔑・𝐒𝐞𝐫𝐯𝐞𝐫-𝐂𝐨𝐝𝐞",
+      "type": 0,
+      "position": 1,
+      "category": "╭・🖥️ SERVER",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "66624",
+          "deny": "8515703330502673"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "3072"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "dev-aufgaben",
+      "type": 0,
+      "position": 6,
+      "category": "DEV",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・📋・𝐓𝐞𝐚𝐦-𝐋𝐢𝐬𝐭𝐞",
+      "type": 0,
+      "position": 4,
+      "category": "👑 𝐓𝐄𝐀𝐌",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├・📝・𝐌𝐨𝐝𝐞𝐫𝐚𝐭𝐨𝐫-𝐋𝐨𝐠𝐬",
+      "type": 0,
+      "position": 9,
+      "category": "Logs",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・👑・Teamleitungs Office",
+      "type": 2,
+      "position": 6,
+      "category": "🔊 𝐓𝐄𝐀𝐌 𝐕𝐎𝐈𝐂𝐄",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "2098176",
+          "deny": "1048576"
+        },
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "1048576"
+        },
+        {
+          "role": "『🔑 Teamleitung 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+          "allow": "3146752",
+          "deny": "805306385"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "╰・👑・𝐋𝐞𝐢𝐭𝐮𝐧𝐠",
+      "type": 0,
+      "position": 10,
+      "category": "👑 𝐇𝐈𝐆𝐇𝐓𝐄𝐀𝐌",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・📜・𝐃𝐂-𝐑𝐞𝐠𝐞𝐥𝐧",
+      "type": 0,
+      "position": 3,
+      "category": "👋 𝐖𝐈𝐋𝐋𝐊𝐎𝐌𝐌𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "65536",
+          "deny": "8515703330500689"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・📋・𝐓𝐞𝐚𝐦-𝐀𝐮𝐟𝐠𝐚𝐛𝐞𝐧",
+      "type": 0,
+      "position": 2,
+      "category": "👑 𝐓𝐄𝐀𝐌 𝐁𝐄𝐑𝐄𝐈𝐂𝐇",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╰・🚀・𝐒𝐞𝐫𝐯𝐞𝐫-𝐁𝐨𝐨𝐬𝐭",
+      "type": 0,
+      "position": 8,
+      "category": "╭・🖥️ SERVER",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "66624",
+          "deny": "8515703330502673"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "test",
+      "type": 0,
+      "position": 8,
+      "category": "DEV",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🔊・Leander-𝐋𝐨𝐮𝐧𝐠𝐞👑",
+      "type": 2,
+      "position": 3,
+      "category": "🔊 𝐋𝐎𝐔𝐍𝐆𝐄𝐒",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "『🔑 Hansas Lounge Key』",
+          "allow": "0",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "┣・⭐・𝐒𝐮𝐩𝐩𝐨𝐫𝐭-𝐅𝐞𝐞𝐝𝐛𝐚𝐜𝐤𝐬",
+      "type": 0,
+      "position": 1,
+      "category": "🎫 𝐒𝐔𝐏𝐏𝐎𝐑𝐓",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "3072",
+          "deny": "0"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "3072",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╭・📅・𝐁ü𝐫𝐨-𝐓𝐞𝐫𝐦𝐢𝐧𝐞",
+      "type": 0,
+      "position": 0,
+      "category": "🔊 𝐓𝐄𝐀𝐌 𝐕𝐎𝐈𝐂𝐄",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "3072",
+          "deny": "1048576"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├・🎭・𝐑𝐨𝐥𝐥𝐞𝐧-𝐋𝐨𝐠𝐬",
+      "type": 0,
+      "position": 4,
+      "category": "Logs",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・💡・𝐒𝐞𝐫𝐯𝐞𝐫-𝐈𝐝𝐞𝐞𝐧",
+      "type": 0,
+      "position": 5,
+      "category": "╭・🖥️ SERVER",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "66624",
+          "deny": "8515703330502673"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╭・🔊・𝐋𝐨𝐮𝐧𝐠𝐞 𝟏",
+      "type": 2,
+      "position": 0,
+      "category": "╭・📻 𝐅𝐔𝐍𝐊",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1049601",
+          "deny": "6602166616193872"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "┣・🏘️・𝐈𝐦𝐦𝐨𝐛𝐢𝐥𝐢𝐞𝐧𝐥𝐢𝐬𝐭𝐞",
+      "type": 0,
+      "position": 1,
+      "category": "╭・🏠 𝐈𝐌𝐌𝐎𝐁𝐈𝐋𝐈𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1024",
+          "deny": "2048"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・👥・𝐓𝐞𝐚𝐦-𝐏𝐥𝐚𝐧𝐮𝐧𝐠",
+      "type": 0,
+      "position": 3,
+      "category": "👑 𝐇𝐈𝐆𝐇𝐓𝐄𝐀𝐌",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🔊・𝐒𝐮𝐩𝐩𝐨𝐫𝐭-𝟗",
+      "type": 2,
+      "position": 9,
+      "category": "🎫 𝐒𝐔𝐏𝐏𝐎𝐑𝐓",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "〢Erfurt City 𝐑𝐏 𝐓𝐞𝐚𝐦",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "┣・🔊・𝐒𝐮𝐩𝐩𝐨𝐫𝐭-𝟐",
+      "type": 2,
+      "position": 2,
+      "category": "🎫 𝐒𝐔𝐏𝐏𝐎𝐑𝐓",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "〢Erfurt City 𝐑𝐏 𝐓𝐞𝐚𝐦",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "┣・🎵・𝐓𝐢𝐤𝐓𝐨𝐤",
+      "type": 0,
+      "position": 3,
+      "category": "╭・📢 INFORMATIONEN",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "66624",
+          "deny": "8515703330502673"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╭・👤・ 𝐌𝐄𝐌𝐁𝐄𝐑",
+      "type": 2,
+      "position": 0,
+      "category": "📈 𝐒𝐓𝐀𝐓𝐒",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1024",
+          "deny": "3146240"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "┣・🏢・Fraktionsverwaltungs Office",
+      "type": 2,
+      "position": 7,
+      "category": "🔊 𝐓𝐄𝐀𝐌 𝐕𝐎𝐈𝐂𝐄",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "1048576"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "2098176",
+          "deny": "1048576"
+        },
+        {
+          "role": "『🔑 Fraktionsverwaltung 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+          "allow": "1024",
+          "deny": "1048576"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "┣・🛡️ ・𝐓𝐄𝐀𝐌𝐋𝐄𝐑",
+      "type": 2,
+      "position": 1,
+      "category": "📈 𝐒𝐓𝐀𝐓𝐒",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1024",
+          "deny": "3146240"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "┣・🔄・𝐅𝐫𝐚𝐤𝐭𝐢𝐨𝐧𝐬-𝐔𝐩𝐝𝐚𝐭𝐞",
+      "type": 0,
+      "position": 2,
+      "category": "🏢 𝐅𝐑𝐀𝐊𝐓𝐈𝐎𝐍𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1024",
+          "deny": "2048"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・📜・𝐅𝐫𝐚𝐤𝐭𝐢𝐨𝐧𝐬𝐫𝐞𝐠𝐞𝐥𝐧",
+      "type": 0,
+      "position": 1,
+      "category": "🏢 𝐅𝐑𝐀𝐊𝐓𝐈𝐎𝐍𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "3072"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・📅・𝐓𝐞𝐚𝐦-𝐓𝐞𝐫𝐦𝐢𝐧𝐞",
+      "type": 0,
+      "position": 3,
+      "category": "👑 𝐓𝐄𝐀𝐌 𝐁𝐄𝐑𝐄𝐈𝐂𝐇",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╰・📢・𝐖𝐞𝐫𝐛𝐮𝐧𝐠-𝐏𝐚𝐫𝐭𝐧𝐞𝐫𝐬𝐜𝐡𝐚𝐟𝐭𝐞𝐧",
+      "type": 0,
+      "position": 3,
+      "category": "🤝 𝐏𝐀𝐑𝐓𝐍𝐄𝐑𝐒𝐂𝐇𝐀𝐅𝐓𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1024",
+          "deny": "2048"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "🎟️-dino_ddorf14",
+      "type": 0,
+      "position": 2,
+      "category": "🤝・𝐏𝐚𝐫𝐭𝐧𝐞𝐫𝐬𝐜𝐡𝐚𝐟",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "3072"
+        },
+        {
+          "role": "╰────|Management Ebene |────╮",
+          "allow": "117824",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・💼・Owner Office",
+      "type": 2,
+      "position": 2,
+      "category": "🔊 𝐓𝐄𝐀𝐌 𝐕𝐎𝐈𝐂𝐄",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "3145728"
+        },
+        {
+          "role": "『🔑 Owner 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+          "allow": "3146752",
+          "deny": "4398851818001"
+        },
+        {
+          "role": "『🔑General Key』",
+          "allow": "3146752",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "┣・📢・𝐓𝐞𝐚𝐦-𝐀𝐧𝐤ü𝐧𝐝𝐢𝐠𝐮𝐧𝐠𝐞𝐧",
+      "type": 0,
+      "position": 1,
+      "category": "👑 𝐓𝐄𝐀𝐌 𝐁𝐄𝐑𝐄𝐈𝐂𝐇",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "274877910016"
+        },
+        {
+          "role": "〢Erfurt City 𝐑𝐏 𝐓𝐞𝐚𝐦",
+          "allow": "330817",
+          "deny": "8515703330238480"
+        },
+        {
+          "role": "╰────|Support Ebene |────╮",
+          "allow": "0",
+          "deny": "0"
+        },
+        {
+          "role": "╰────| Projektleitung Ebene |────╮",
+          "allow": "2815265432136769",
+          "deny": "5700437898428432"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🔊・𝐒𝐮𝐩𝐩𝐨𝐫𝐭-𝟕",
+      "type": 2,
+      "position": 7,
+      "category": "🎫 𝐒𝐔𝐏𝐏𝐎𝐑𝐓",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "〢Erfurt City 𝐑𝐏 𝐓𝐞𝐚𝐦",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "╭・🟢・𝐏𝐚𝐫𝐭𝐧𝐞𝐫𝐬𝐜𝐡𝐚𝐟𝐭𝐬𝐬𝐭𝐚𝐭𝐮𝐬",
+      "type": 0,
+      "position": 0,
+      "category": "🤝 𝐏𝐀𝐑𝐓𝐍𝐄𝐑𝐒𝐂𝐇𝐀𝐅𝐓𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1024",
+          "deny": "2048"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・📋・𝐓𝐞𝐚𝐦-𝐀𝐮𝐟𝐠𝐚𝐛𝐞𝐧",
+      "type": 0,
+      "position": 6,
+      "category": "👑 𝐓𝐄𝐀𝐌 𝐁𝐄𝐑𝐄𝐈𝐂𝐇",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・📕・𝐈𝐂-𝐑𝐞𝐠𝐞𝐥𝐧",
+      "type": 0,
+      "position": 4,
+      "category": "👋 𝐖𝐈𝐋𝐋𝐊𝐎𝐌𝐌𝐄𝐍",
+      "overwrites": [],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🏷️・𝐈𝐧𝐠𝐚𝐦𝐞-𝐍𝐚𝐦𝐞𝐭𝐚𝐠𝐬",
+      "type": 0,
+      "position": 7,
+      "category": "👑 𝐓𝐄𝐀𝐌 𝐁𝐄𝐑𝐄𝐈𝐂𝐇",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🔊・𝐁𝐞𝐧𝐣𝐢𝐬 𝐋𝐨𝐮𝐧𝐠𝐞🐨",
+      "type": 2,
+      "position": 5,
+      "category": "🔊 𝐋𝐎𝐔𝐍𝐆𝐄𝐒",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "『🔑 Benjis Lounge Key』",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "『🔑General Key』",
+          "allow": "1049600",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "┣・📖・𝐑𝐏-𝐈𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧𝐞𝐧",
+      "type": 0,
+      "position": 1,
+      "category": "╭・📢 INFORMATIONEN",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "66560",
+          "deny": "8515703330502737"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╭・🟢・𝐒𝐞𝐫𝐯𝐞𝐫-𝐒𝐭𝐚𝐭𝐮𝐬",
+      "type": 0,
+      "position": 0,
+      "category": "╭・🖥️ SERVER",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "3072"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "66560",
+          "deny": "8515703330502737"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╰・📋・𝐈𝐦𝐦𝐨𝐛𝐢𝐥𝐢𝐞𝐧-𝐀𝐧𝐟𝐫𝐚𝐠𝐞𝐧",
+      "type": 0,
+      "position": 4,
+      "category": "╭・🏠 𝐈𝐌𝐌𝐎𝐁𝐈𝐋𝐈𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "3072",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╰・🪖・bundeswehr",
+      "type": 0,
+      "position": 6,
+      "category": "🏢 𝐅𝐑𝐀𝐊𝐓𝐈𝐎𝐍𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🛫・𝐀𝐮𝐬𝐫𝐞𝐢𝐬𝐞",
+      "type": 0,
+      "position": 1,
+      "category": "👋 𝐖𝐈𝐋𝐋𝐊𝐎𝐌𝐌𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "66624",
+          "deny": "8515703330502673"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "3072"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🔄・𝐆𝐚𝐧𝐠",
+      "type": 0,
+      "position": 3,
+      "category": "🏢 𝐅𝐑𝐀𝐊𝐓𝐈𝐎𝐍𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "3072"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1024",
+          "deny": "2048"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╭・🆘・𝐒𝐮𝐩𝐩𝐨𝐫𝐭",
+      "type": 0,
+      "position": 0,
+      "category": "🎫 𝐒𝐔𝐏𝐏𝐎𝐑𝐓",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "3072",
+          "deny": "377957138432"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1051648"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・📊・𝐓𝐞𝐚𝐦-𝐒𝐭𝐚𝐭𝐢𝐬𝐭𝐢𝐤",
+      "type": 0,
+      "position": 4,
+      "category": "👑 𝐇𝐈𝐆𝐇𝐓𝐄𝐀𝐌",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "🎫-ticket-–-allgemein",
+      "type": 15,
+      "position": 1,
+      "category": "📑 𝐕𝐎𝐑𝐋𝐀𝐆𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "0",
+          "deny": "3072"
+        },
+        {
+          "role": "〢Erfurt City 𝐑𝐏 𝐓𝐞𝐚𝐦",
+          "allow": "1024",
+          "deny": "309237647360"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "3072"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "🎟️-momo_bln36",
+      "type": 0,
+      "position": 1,
+      "category": "🤝・𝐏𝐚𝐫𝐭𝐧𝐞𝐫𝐬𝐜𝐡𝐚𝐟",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "3072"
+        },
+        {
+          "role": "╰────|Management Ebene |────╮",
+          "allow": "117824",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・⚠️・𝐖𝐚𝐫𝐧𝐮𝐧𝐠𝐞𝐧",
+      "type": 0,
+      "position": 6,
+      "category": "👑 𝐇𝐈𝐆𝐇𝐓𝐄𝐀𝐌",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🏝️・𝐄𝐧𝐭𝐞𝐬 𝐈𝐧𝐬𝐞𝐥👑🦆",
+      "type": 2,
+      "position": 1,
+      "category": "🔊 𝐋𝐎𝐔𝐍𝐆𝐄𝐒",
+      "overwrites": [
+        {
+          "role": "『🔑Johis Lounge Key』",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "╰・🔊・𝐒𝐮𝐩𝐩𝐨𝐫𝐭-𝟏𝟎",
+      "type": 2,
+      "position": 10,
+      "category": "🎫 𝐒𝐔𝐏𝐏𝐎𝐑𝐓",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "〢Erfurt City 𝐑𝐏 𝐓𝐞𝐚𝐦",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "┣・🎓・Ausbilder Office",
+      "type": 2,
+      "position": 8,
+      "category": "🔊 𝐓𝐄𝐀𝐌 𝐕𝐎𝐈𝐂𝐄",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "0"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "2098176",
+          "deny": "1048576"
+        },
+        {
+          "role": "『🔑 Ausbilder 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "『🔑General Key』",
+          "allow": "0",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "┣・🚒・𝐅𝐞𝐮𝐞𝐫𝐰𝐞𝐡𝐫",
+      "type": 0,
+      "position": 5,
+      "category": "🏢 𝐅𝐑𝐀𝐊𝐓𝐈𝐎𝐍𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1024",
+          "deny": "2048"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🔊・𝐒𝐮𝐩𝐩𝐨𝐫𝐭-𝟔",
+      "type": 2,
+      "position": 6,
+      "category": "🎫 𝐒𝐔𝐏𝐏𝐎𝐑𝐓",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "〢Erfurt City 𝐑𝐏 𝐓𝐞𝐚𝐦",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "╭・🛬・𝐄𝐢𝐧𝐫𝐞𝐢𝐬𝐞",
+      "type": 0,
+      "position": 0,
+      "category": "👋 𝐖𝐈𝐋𝐋𝐊𝐎𝐌𝐌𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "66624",
+          "deny": "8515703330502673"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "3072"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・💬・𝐂𝐡𝐚𝐭",
+      "type": 0,
+      "position": 2,
+      "category": "╭・🖥️ SERVER",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "68609",
+          "deny": "8515703330500688"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╰・💤・𝐀𝐅𝐊",
+      "type": 2,
+      "position": 3,
+      "category": "╭・📻 𝐅𝐔𝐍𝐊",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1049601",
+          "deny": "6602166616193872"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "┣・💬・𝐃𝐢𝐬𝐜𝐨𝐫𝐝-𝐍𝐚𝐦𝐞𝐭𝐚𝐠𝐬",
+      "type": 0,
+      "position": 8,
+      "category": "👑 𝐓𝐄𝐀𝐌 𝐁𝐄𝐑𝐄𝐈𝐂𝐇",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "team-liste",
+      "type": 0,
+      "position": 2,
+      "category": "DEV",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🔊・𝐋𝐨𝐮𝐧𝐠𝐞 𝟑",
+      "type": 2,
+      "position": 2,
+      "category": "╭・📻 𝐅𝐔𝐍𝐊",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1049601",
+          "deny": "6602166616193872"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "╭・💬・𝐓𝐞𝐚𝐦-𝐂𝐡𝐚𝐭",
+      "type": 0,
+      "position": 0,
+      "category": "👑 𝐓𝐄𝐀𝐌 𝐁𝐄𝐑𝐄𝐈𝐂𝐇",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・📋・𝐁𝐞𝐰𝐞𝐫𝐛𝐞𝐫𝐚𝐧𝐟𝐨𝐫𝐝𝐞𝐫𝐮𝐧𝐠𝐞𝐧",
+      "type": 0,
+      "position": 1,
+      "category": "📝 𝐁𝐄𝐖𝐄𝐑𝐁𝐔𝐍𝐆𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🔊・𝐒𝐮𝐩𝐩𝐨𝐫𝐭 𝟑",
+      "type": 2,
+      "position": 3,
+      "category": "🎫 𝐒𝐔𝐏𝐏𝐎𝐑𝐓",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "〢Erfurt City 𝐑𝐏 𝐓𝐞𝐚𝐦",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "dev-aufgabengeben",
+      "type": 0,
+      "position": 0,
+      "category": "DEV",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・⏳・𝐁ü𝐫𝐨-𝐖𝐚𝐫𝐭𝐞𝐫𝐚𝐮𝐦",
+      "type": 2,
+      "position": 0,
+      "category": "🔊 𝐓𝐄𝐀𝐌 𝐕𝐎𝐈𝐂𝐄",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "1049600",
+          "deny": "2097152"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1049600",
+          "deny": "39583259558417"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "┣・🔊・𝐒𝐮𝐩𝐩𝐨𝐫𝐭-𝟒",
+      "type": 2,
+      "position": 4,
+      "category": "🎫 𝐒𝐔𝐏𝐏𝐎𝐑𝐓",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "〢Erfurt City 𝐑𝐏 𝐓𝐞𝐚𝐦",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "🤝-partnerschaft-–-anfrage",
+      "type": 15,
+      "position": 6,
+      "category": "📑 𝐕𝐎𝐑𝐋𝐀𝐆𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "3072"
+        },
+        {
+          "role": "〢Erfurt City 𝐑𝐏 𝐓𝐞𝐚𝐦",
+          "allow": "1024",
+          "deny": "309237647360"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "0",
+          "deny": "3072"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🎉・𝐄𝐯𝐞𝐧𝐭𝐬",
+      "type": 0,
+      "position": 6,
+      "category": "╭・📢 INFORMATIONEN",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "66624",
+          "deny": "8515703330502673"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🪑・𝐒𝐮𝐩𝐩𝐨𝐫𝐭-𝐖𝐚𝐫𝐭𝐞𝐫𝐚𝐮𝐦",
+      "type": 2,
+      "position": 0,
+      "category": "🎫 𝐒𝐔𝐏𝐏𝐎𝐑𝐓",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "3146752"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1049600",
+          "deny": "5475716953537361"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "┣・📜・𝐄𝐧𝐭𝐬𝐜𝐡𝐞𝐢𝐝𝐮𝐧𝐠𝐞𝐧",
+      "type": 0,
+      "position": 8,
+      "category": "👑 𝐇𝐈𝐆𝐇𝐓𝐄𝐀𝐌",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╭・📢・𝐇𝐢𝐠𝐡𝐭𝐞𝐚𝐦-𝐀𝐧𝐤ü𝐧𝐝𝐢𝐠𝐮𝐧𝐠𝐞𝐧",
+      "type": 0,
+      "position": 0,
+      "category": "👑 𝐇𝐈𝐆𝐇𝐓𝐄𝐀𝐌",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "3072"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🛡️・𝐒𝐚𝐟𝐞-𝐙𝐨𝐧𝐞𝐧",
+      "type": 0,
+      "position": 5,
+      "category": "👋 𝐖𝐈𝐋𝐋𝐊𝐎𝐌𝐌𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "66624",
+          "deny": "8515703330502673"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🔨・𝐌𝐨𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧",
+      "type": 0,
+      "position": 7,
+      "category": "👑 𝐇𝐈𝐆𝐇𝐓𝐄𝐀𝐌",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╭・🔊・𝐋𝐞𝐧𝐧𝐨𝐱 𝐋𝐨𝐮𝐧𝐠𝐞👑",
+      "type": 2,
+      "position": 0,
+      "category": "🔊 𝐋𝐎𝐔𝐍𝐆𝐄𝐒",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "『🔑 Lennox Lounge Key』",
+          "allow": "39582455303680",
+          "deny": "281475538780432"
+        },
+        {
+          "role": "『🔑General Key』",
+          "allow": "1049600",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "┣・📊・𝐇𝐢𝐠𝐡𝐭𝐞𝐚𝐦-𝐒𝐭𝐚𝐭𝐢𝐬𝐭𝐢𝐤",
+      "type": 0,
+      "position": 5,
+      "category": "👑 𝐇𝐈𝐆𝐇𝐓𝐄𝐀𝐌",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╭・🏠・𝐈𝐦𝐦𝐨𝐛𝐢𝐥𝐢𝐞𝐧-𝐀𝐤𝐭𝐢𝐯𝐢𝐭ä𝐭",
+      "type": 0,
+      "position": 0,
+      "category": "╭・🏠 𝐈𝐌𝐌𝐎𝐁𝐈𝐋𝐈𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "66624",
+          "deny": "8515703330502673"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🏆・𝐖𝐚𝐥𝐥-𝐨𝐟-𝐅𝐚𝐦𝐞",
+      "type": 0,
+      "position": 5,
+      "category": "╭・📢 INFORMATIONEN",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "66624",
+          "deny": "8515703330502673"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🤖 ・𝐁𝐎𝐓𝐒",
+      "type": 2,
+      "position": 2,
+      "category": "📈 𝐒𝐓𝐀𝐓𝐒",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1024",
+          "deny": "3146240"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "┣・🖼️・𝐏𝐫𝐨𝐟𝐢𝐥𝐛𝐢𝐥𝐝𝐞𝐫",
+      "type": 0,
+      "position": 9,
+      "category": "👑 𝐓𝐄𝐀𝐌 𝐁𝐄𝐑𝐄𝐈𝐂𝐇",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🤝・𝐓𝐞𝐚𝐦-𝐁𝐞𝐢𝐭𝐫𝐢𝐭𝐭",
+      "type": 0,
+      "position": 3,
+      "category": "👑 𝐓𝐄𝐀𝐌",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・📜・𝐓𝐞𝐚𝐦-𝐑𝐞𝐠𝐞𝐥𝐧",
+      "type": 0,
+      "position": 5,
+      "category": "👑 𝐓𝐄𝐀𝐌 𝐁𝐄𝐑𝐄𝐈𝐂𝐇",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🏢・Direktor Office",
+      "type": 2,
+      "position": 4,
+      "category": "🔊 𝐓𝐄𝐀𝐌 𝐕𝐎𝐈𝐂𝐄",
+      "overwrites": [
+        {
+          "role": "『🔑 Direktor 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "1048576"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "2098176",
+          "deny": "1048576"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "📩-bewerbung",
+      "type": 15,
+      "position": 0,
+      "category": "📑 𝐕𝐎𝐑𝐋𝐀𝐆𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "0",
+          "deny": "3072"
+        },
+        {
+          "role": "〢Erfurt City 𝐑𝐏 𝐓𝐞𝐚𝐦",
+          "allow": "1024",
+          "deny": "309237647360"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "3072"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🔊・𝐒𝐮𝐩𝐩𝐨𝐫𝐭-𝟖",
+      "type": 2,
+      "position": 8,
+      "category": "🎫 𝐒𝐔𝐏𝐏𝐎𝐑𝐓",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "〢Erfurt City 𝐑𝐏 𝐓𝐞𝐚𝐦",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "╭・📢・𝐀𝐧𝐤ü𝐧𝐝𝐢𝐠𝐮𝐧𝐠𝐞𝐧",
+      "type": 0,
+      "position": 0,
+      "category": "╭・📢 INFORMATIONEN",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "66624",
+          "deny": "8515703330502673"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├・🔊・𝐕𝐨𝐢𝐜𝐞-𝐋𝐨𝐠𝐬",
+      "type": 0,
+      "position": 8,
+      "category": "Logs",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🎫・𝐌𝐨𝐛𝐢𝐥𝐞𝐫-𝐖𝐚𝐟𝐟𝐞𝐧𝐬𝐜𝐡𝐞𝐢𝐧",
+      "type": 0,
+      "position": 3,
+      "category": "╭・🏠 𝐈𝐌𝐌𝐎𝐁𝐈𝐋𝐈𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🎫・𝐓𝐢𝐜𝐤𝐞𝐭-𝐒𝐮𝐩𝐩𝐨𝐫𝐭",
+      "type": 0,
+      "position": 2,
+      "category": "🎫 𝐒𝐔𝐏𝐏𝐎𝐑𝐓",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1024",
+          "deny": "2048"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "🎟️-ramiyzdd",
+      "type": 0,
+      "position": 0,
+      "category": "👑・𝐎𝐰𝐧𝐞𝐫 𝐊𝐨𝐧𝐭𝐚𝐤𝐭𝐢𝐞𝐫𝐞𝐧",
+      "overwrites": [
+        {
+          "role": "╰────| 𝐈𝐧𝐡𝐚𝐛𝐞𝐫 |────╮",
+          "allow": "117824",
+          "deny": "0"
+        },
+        {
+          "role": "╰┈➤ 《Inhaber》",
+          "allow": "117824",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "3072"
+        },
+        {
+          "role": "╰┈➤ 《Stv.Inhaber》",
+          "allow": "117824",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "⚠️-warnung",
+      "type": 15,
+      "position": 2,
+      "category": "📑 𝐕𝐎𝐑𝐋𝐀𝐆𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "3072"
+        },
+        {
+          "role": "〢Erfurt City 𝐑𝐏 𝐓𝐞𝐚𝐦",
+          "allow": "1024",
+          "deny": "309237647360"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "0",
+          "deny": "3072"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├・✏️・𝐍𝐚𝐦𝐞𝐧-𝐋𝐨𝐠𝐬",
+      "type": 0,
+      "position": 5,
+      "category": "Logs",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "gang-panel",
+      "type": 0,
+      "position": 4,
+      "category": "DEV",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "honeypot",
+      "type": 0,
+      "position": 1,
+      "category": null,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "3072",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╭・📊・𝐁𝐞𝐰𝐞𝐫𝐛𝐮𝐧𝐠𝐬𝐬𝐭𝐚𝐭𝐮𝐬",
+      "type": 0,
+      "position": 0,
+      "category": "📝 𝐁𝐄𝐖𝐄𝐑𝐁𝐔𝐍𝐆𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・⚠️・𝐓𝐞𝐚𝐦-𝐖𝐚𝐫𝐧𝐬",
+      "type": 0,
+      "position": 1,
+      "category": "👑 𝐓𝐄𝐀𝐌",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・👑・Founder Office",
+      "type": 2,
+      "position": 1,
+      "category": "🔊 𝐓𝐄𝐀𝐌 𝐕𝐎𝐈𝐂𝐄",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "1048576"
+        },
+        {
+          "role": "『🔑 𝐅𝐨𝐮𝐧𝐝𝐞𝐫𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+          "allow": "3146752",
+          "deny": "321058263534353"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "╰・©・𝐂𝐨𝐩𝐲𝐫𝐢𝐠𝐡𝐭-𝐇𝐢𝐧𝐰𝐞𝐢𝐬",
+      "type": 0,
+      "position": 6,
+      "category": "👋 𝐖𝐈𝐋𝐋𝐊𝐎𝐌𝐌𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "66624",
+          "deny": "8515703330502673"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🔊・Jannis-𝐋𝐨𝐮𝐧𝐠𝐞",
+      "type": 2,
+      "position": 2,
+      "category": "🔊 𝐋𝐎𝐔𝐍𝐆𝐄𝐒",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "┣・🔐・𝐈𝐧𝐭𝐞𝐫𝐧",
+      "type": 0,
+      "position": 9,
+      "category": "👑 𝐇𝐈𝐆𝐇𝐓𝐄𝐀𝐌",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🖥️・𝐒𝐞𝐭𝐮𝐩𝐬",
+      "type": 0,
+      "position": 6,
+      "category": "╭・🖥️ SERVER",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "66624",
+          "deny": "8515703330502673"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╰・🟣・Booster Lounge",
+      "type": 2,
+      "position": 9,
+      "category": "🔊 𝐋𝐎𝐔𝐍𝐆𝐄𝐒",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "『🔑 Booster Lounge Key』",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "『🔑General Key』",
+          "allow": "1049600",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "┣・🔊・𝐒𝐮𝐩𝐩𝐨𝐫𝐭 𝟏",
+      "type": 2,
+      "position": 1,
+      "category": "🎫 𝐒𝐔𝐏𝐏𝐎𝐑𝐓",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "〢Erfurt City 𝐑𝐏 𝐓𝐞𝐚𝐦",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "┣・🔊・𝐋𝐨𝐮𝐧𝐠𝐞-𝟐",
+      "type": 2,
+      "position": 1,
+      "category": "╭・📻 𝐅𝐔𝐍𝐊",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1049601",
+          "deny": "6602166616193872"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "┣・👮・𝐏𝐨𝐥𝐢𝐳𝐞𝐢",
+      "type": 0,
+      "position": 4,
+      "category": "🏢 𝐅𝐑𝐀𝐊𝐓𝐈𝐎𝐍𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├・🎫・𝐓𝐢𝐜𝐤𝐞𝐭-𝐋𝐨𝐠𝐬",
+      "type": 0,
+      "position": 7,
+      "category": "Logs",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╰・🎁・𝐆𝐢𝐯𝐞𝐚𝐰𝐚𝐲",
+      "type": 0,
+      "position": 7,
+      "category": "╭・📢 INFORMATIONEN",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "66624",
+          "deny": "8515703330502673"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "👢-kick",
+      "type": 15,
+      "position": 3,
+      "category": "📑 𝐕𝐎𝐑𝐋𝐀𝐆𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "0",
+          "deny": "3072"
+        },
+        {
+          "role": "〢Erfurt City 𝐑𝐏 𝐓𝐞𝐚𝐦",
+          "allow": "1024",
+          "deny": "309237647360"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "3072"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "dev-test",
+      "type": 0,
+      "position": 1,
+      "category": "DEV",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "🔫-waffenschein",
+      "type": 15,
+      "position": 4,
+      "category": "📑 𝐕𝐎𝐑𝐋𝐀𝐆𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "0",
+          "deny": "3072"
+        },
+        {
+          "role": "〢Erfurt City 𝐑𝐏 𝐓𝐞𝐚𝐦",
+          "allow": "1024",
+          "deny": "309237647360"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "3072"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・📊・𝐔𝐦𝐟𝐫𝐚𝐠𝐞𝐧",
+      "type": 0,
+      "position": 4,
+      "category": "╭・📢 INFORMATIONEN",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1088",
+          "deny": "8515703330568209"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "test",
+      "type": 0,
+      "position": 7,
+      "category": "DEV",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🤝・𝐔𝐍𝐒𝐄𝐑𝐄-𝐏𝐀𝐑𝐓𝐍𝐄𝐑",
+      "type": 15,
+      "position": 2,
+      "category": "🤝 𝐏𝐀𝐑𝐓𝐍𝐄𝐑𝐒𝐂𝐇𝐀𝐅𝐓𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "274878957568"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1024",
+          "deny": "2048"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・⭐・VIP Lounge",
+      "type": 2,
+      "position": 8,
+      "category": "🔊 𝐋𝐎𝐔𝐍𝐆𝐄𝐒",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "『🔑 VIP Lounge Key』",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "『🔑General Key』",
+          "allow": "1049600",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "╰・💬・𝐓𝐞𝐚𝐦-𝐅𝐞𝐞𝐝𝐛𝐚𝐜𝐤",
+      "type": 0,
+      "position": 5,
+      "category": "👑 𝐓𝐄𝐀𝐌",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🔫・𝐖𝐚𝐟𝐟𝐞𝐧𝐬𝐜𝐡𝐞𝐢𝐧",
+      "type": 0,
+      "position": 2,
+      "category": "╭・🏠 𝐈𝐌𝐌𝐎𝐁𝐈𝐋𝐈𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1024",
+          "deny": "2048"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🎓・𝐓𝐞𝐚𝐦-𝐀𝐮𝐬𝐛𝐢𝐥𝐝𝐮𝐧𝐠",
+      "type": 0,
+      "position": 4,
+      "category": "👑 𝐓𝐄𝐀𝐌 𝐁𝐄𝐑𝐄𝐈𝐂𝐇",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "gang-panel-liste",
+      "type": 0,
+      "position": 5,
+      "category": "DEV",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "befehle",
+      "type": 0,
+      "position": 3,
+      "category": "DEV",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・📋・𝐇𝐢𝐠𝐡𝐭𝐞𝐚𝐦-𝐀𝐮𝐟𝐠𝐚𝐛𝐞𝐧",
+      "type": 0,
+      "position": 2,
+      "category": "👑 𝐇𝐈𝐆𝐇𝐓𝐄𝐀𝐌",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "🏠-immobilie",
+      "type": 15,
+      "position": 5,
+      "category": "📑 𝐕𝐎𝐑𝐋𝐀𝐆𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "3072"
+        },
+        {
+          "role": "〢Erfurt City 𝐑𝐏 𝐓𝐞𝐚𝐦",
+          "allow": "1024",
+          "deny": "309237647360"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "0",
+          "deny": "3072"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "moderator-only",
+      "type": 0,
+      "position": 0,
+      "category": null,
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "3072"
+        },
+        {
+          "role": "Quarantined",
+          "allow": "0",
+          "deny": "3148865"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・💬・𝐇𝐢𝐠𝐡𝐭𝐞𝐚𝐦-𝐂𝐡𝐚𝐭",
+      "type": 0,
+      "position": 1,
+      "category": "👑 𝐇𝐈𝐆𝐇𝐓𝐄𝐀𝐌",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "╰────|Hight Team|────╮",
+          "allow": "137439317056",
+          "deny": "8515565891252241"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "├・🔨・𝐁𝐚𝐧-𝐋𝐨𝐠𝐬",
+      "type": 0,
+      "position": 2,
+      "category": "Logs",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╰・🚀 ・𝐁𝐎𝐎𝐒𝐓𝐒",
+      "type": 2,
+      "position": 3,
+      "category": "📈 𝐒𝐓𝐀𝐓𝐒",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1024",
+          "deny": "3146240"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "┣・🚫・𝐓𝐞𝐚𝐦-𝐊𝐢𝐜𝐤𝐬",
+      "type": 0,
+      "position": 2,
+      "category": "👑 𝐓𝐄𝐀𝐌",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・📰・𝐍𝐞𝐰𝐬",
+      "type": 0,
+      "position": 2,
+      "category": "╭・📢 INFORMATIONEN",
+      "overwrites": [
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "66624",
+          "deny": "8515703330502673"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🔊・𝐒𝐮𝐩𝐩𝐨𝐫𝐭-𝟓",
+      "type": 2,
+      "position": 5,
+      "category": "🎫 𝐒𝐔𝐏𝐏𝐎𝐑𝐓",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "〢Erfurt City 𝐑𝐏 𝐓𝐞𝐚𝐦",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "┣・📋・𝐏𝐚𝐫𝐭𝐧𝐞𝐫𝐚𝐧𝐟𝐨𝐫𝐝𝐞𝐫𝐮𝐧𝐠𝐞𝐧",
+      "type": 0,
+      "position": 1,
+      "category": "🤝 𝐏𝐀𝐑𝐓𝐍𝐄𝐑𝐒𝐂𝐇𝐀𝐅𝐓𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1024",
+          "deny": "2048"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╭・📋・𝐅𝐫𝐚𝐤𝐭𝐢𝐨𝐧𝐬𝐚𝐧𝐟𝐨𝐫𝐝𝐞𝐫𝐮𝐧𝐠",
+      "type": 0,
+      "position": 0,
+      "category": "🏢 𝐅𝐑𝐀𝐊𝐓𝐈𝐎𝐍𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "1024",
+          "deny": "2048"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・🛡️・𝐃𝐢𝐬𝐜𝐨𝐫𝐝-𝐊𝐨𝐧𝐭𝐫𝐨𝐥𝐥𝐞",
+      "type": 0,
+      "position": 7,
+      "category": "╭・🖥️ SERVER",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "68672",
+          "deny": "8515703330500625"
+        },
+        {
+          "role": "Unverified",
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╭・📥・𝐉𝐨𝐢𝐧-𝐋𝐨𝐠𝐬",
+      "type": 0,
+      "position": 0,
+      "category": "Logs",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╰・🎉・Eventleitungs Office",
+      "type": 2,
+      "position": 9,
+      "category": "🔊 𝐓𝐄𝐀𝐌 𝐕𝐎𝐈𝐂𝐄",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "1048576"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "2098176",
+          "deny": "1048576"
+        },
+        {
+          "role": "『🔑 Eventleitung𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "『🔑General Key』",
+          "allow": "3146752",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "├・📤・𝐋𝐞𝐚𝐯𝐞-𝐋𝐨𝐠𝐬",
+      "type": 0,
+      "position": 1,
+      "category": "Logs",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "╰・👥・𝐓𝐞𝐚𝐦𝐛𝐞𝐰𝐞𝐫𝐛𝐮𝐧𝐠",
+      "type": 0,
+      "position": 2,
+      "category": "📝 𝐁𝐄𝐖𝐄𝐑𝐁𝐔𝐍𝐆𝐄𝐍",
+      "overwrites": [
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "66560",
+          "deny": "8515703330502737"
+        },
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1024"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0
+    },
+    {
+      "name": "┣・💼・Manager Office",
+      "type": 2,
+      "position": 5,
+      "category": "🔊 𝐓𝐄𝐀𝐌 𝐕𝐎𝐈𝐂𝐄",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "1048576"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "2098176",
+          "deny": "1048576"
+        },
+        {
+          "role": "『🔑 Manager 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+          "allow": "1049600",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "┣・📋・Projektleitungs Office",
+      "type": 2,
+      "position": 3,
+      "category": "🔊 𝐓𝐄𝐀𝐌 𝐕𝐎𝐈𝐂𝐄",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "1024",
+          "deny": "1048576"
+        },
+        {
+          "role": "『🔑 Projektleitung 𝐁ü𝐫𝐨𝐬𝐜𝐡𝐥ü𝐬𝐬𝐞𝐥』",
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "role": "〢ECRP ✘ Bürger",
+          "allow": "2098176",
+          "deny": "1048576"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    },
+    {
+      "name": "┣・🔊・𝐇𝐚𝐧𝐬𝐚 𝐋𝐨𝐮𝐧𝐠𝐞🍔",
+      "type": 2,
+      "position": 6,
+      "category": "🔊 𝐋𝐎𝐔𝐍𝐆𝐄𝐒",
+      "overwrites": [
+        {
+          "role": "@everyone",
+          "allow": "0",
+          "deny": "1049600"
+        },
+        {
+          "role": "『🔑 Hansas Lounge Key』",
+          "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "role": "『🔑General Key』",
+          "allow": "1049600",
+          "deny": "0"
+        }
+      ],
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "bitrate": 64000
+    }
+  ]
+}

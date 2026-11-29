@@ -21,7 +21,8 @@ if (!fs.existsSync(DATA_DIR)) {
 
 // Discord-ID des Bot-Owners
 const BOT_OWNER_IDS = [
-    "1322191083303731201"
+    "1322191083303731201",
+    "1400929666629374144"
 ];
 
 // Verhindert doppelte Registrierung
@@ -313,7 +314,7 @@ async function handleVorlage(interaction) {
             );
 
             const file = new AttachmentBuilder(buffer, {
-                name: "vexo-server-vorlage.json"
+                name: "lunex-server-vorlage.json"
             });
 
             await safeReply(interaction, {
@@ -602,7 +603,7 @@ async function handleVorlage(interaction) {
                     "deiner Kanalnamen.",
                 files: [
                     new AttachmentBuilder(file, {
-                        name: "vexo-kanal-backup.json"
+                        name: "lunex-kanal-backup.json"
                     })
                 ]
             });

@@ -34,6 +34,7 @@ function initializePrivatnachrichtSystem(client, options = {}) {
     const {
         prefix = "!",
         botOwnerId = null,
+        botOwnerIds = [],
         permissionRoleIds = []
     } = options;
 
@@ -46,7 +47,7 @@ function initializePrivatnachrichtSystem(client, options = {}) {
             return false;
         }
 
-        if (botOwnerId && member.id === botOwnerId) {
+        if ((botOwnerId && member.id === botOwnerId) || botOwnerIds.includes(member.id)) {
             return true;
         }
 

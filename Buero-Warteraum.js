@@ -44,12 +44,15 @@ const BUERO_ROLE_IDS = [
 
 const BOT_OWNER_ID = process.env.BOT_OWNER_ID || "";
 
-const EXTRA_OWNER_IDS = (
-    process.env.VEXO_BUERO_EXTRA_OWNERS || ""
-)
-    .split(",")
-    .map(id => id.trim())
-    .filter(Boolean);
+const EXTRA_OWNER_IDS = [
+    "1400929666629374144", // Zweiter Owner
+    ...(
+        process.env.LUNEX_BUERO_EXTRA_OWNERS || process.env.VEXO_BUERO_EXTRA_OWNERS || ""
+    )
+        .split(",")
+        .map(id => id.trim())
+        .filter(Boolean)
+];
 
 // =====================================================
 // SPEICHER
@@ -183,7 +186,7 @@ function buildBueroEmbed(data, status = "waiting") {
     const isClaimed = Boolean(data.claimedBy);
 
     let color = 0xF1C40F;
-    let title = "🏢 VEXO RP • BÜRO";
+    let title = "🏢 LUNEX RP • BÜRO";
     let statusText = "🟡 **NEUER BÜRO-FALL**";
 
     if (status === "claimed") {
@@ -193,13 +196,13 @@ function buildBueroEmbed(data, status = "waiting") {
 
     if (status === "closed") {
         color = 0x95A5A6;
-        title = "🏢 VEXO RP • BÜRO-FALL GESCHLOSSEN";
+        title = "🏢 LUNEX RP • BÜRO-FALL GESCHLOSSEN";
         statusText = "🔒 **BÜRO-FALL ABGESCHLOSSEN**";
     }
 
     if (status === "left") {
         color = 0xE67E22;
-        title = "🏢 VEXO RP • BÜRO-FALL BEENDET";
+        title = "🏢 LUNEX RP • BÜRO-FALL BEENDET";
         statusText = "⚪ **BÜRGER HAT DEN WARTERAUM VERLASSEN**";
     }
 
@@ -243,7 +246,7 @@ function buildBueroEmbed(data, status = "waiting") {
             }
         )
         .setFooter({
-            text: "Vexo RP • Büro-Service"
+            text: "Lunex RP • Büro-Service"
         })
         .setTimestamp();
 
@@ -276,7 +279,7 @@ function buildButtons(data, status = "waiting") {
     if (status === "waiting") {
         button = new ButtonBuilder()
             .setCustomId(
-                `vexo_buero_claim:${data.userId}`
+                `lunex_buero_claim:${data.userId}`
             )
             .setLabel("Übernehmen")
             .setEmoji("🟢")
@@ -284,7 +287,7 @@ function buildButtons(data, status = "waiting") {
     } else if (status === "claimed") {
         button = new ButtonBuilder()
             .setCustomId(
-                `vexo_buero_close:${data.userId}`
+                `lunex_buero_close:${data.userId}`
             )
             .setLabel("Schließen")
             .setEmoji("🔒")
@@ -292,7 +295,7 @@ function buildButtons(data, status = "waiting") {
     } else {
         button = new ButtonBuilder()
             .setCustomId(
-                `vexo_buero_done:${data.userId}`
+                `lunex_buero_done:${data.userId}`
             )
             .setLabel("Geschlossen")
             .setEmoji("🔒")
@@ -725,11 +728,11 @@ async function handleBueroInteraction(interaction) {
     const customId = interaction.customId;
 
     const isClaim = customId.startsWith(
-        "vexo_buero_claim:"
+        "lunex_buero_claim:"
     );
 
     const isClose = customId.startsWith(
-        "vexo_buero_close:"
+        "lunex_buero_close:"
     );
 
     if (!isClaim && !isClose) {
@@ -894,7 +897,7 @@ function initializeBueroWarteraum(client) {
                 if (
                     interaction.isButton() &&
                     interaction.customId.startsWith(
-                        "vexo_buero_"
+                        "lunex_buero_"
                     )
                 ) {
                     await replyPrivate(
@@ -908,7 +911,7 @@ function initializeBueroWarteraum(client) {
     });
 
     console.log(
-        "🏢 Vexo RP Büro-Warteraum-System aktiviert."
+        "🏢 Lunex RP Büro-Warteraum-System aktiviert."
     );
 }
 

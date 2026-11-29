@@ -31,6 +31,7 @@ let SETTINGS = {
     prefix: "!",
     serverName: "Notruf Hamburg",
     botOwnerId: null,
+    botOwnerIds: [],
     permissionRoleIds: []
 };
 
@@ -47,7 +48,7 @@ const RP_EVENT_CATEGORIES = [
 
 function hasSettingsPermission(member) {
     if (!member) return false;
-    if (SETTINGS.botOwnerId && member.id === SETTINGS.botOwnerId) return true;
+    if ((SETTINGS.botOwnerId && member.id === SETTINGS.botOwnerId) || (SETTINGS.botOwnerIds || []).includes(member.id)) return true;
     if (member.permissions?.has(PermissionsBitField.Flags.Administrator)) return true;
     if (!SETTINGS.permissionRoleIds || SETTINGS.permissionRoleIds.length === 0) return false;
     return member.roles.cache.some(role => SETTINGS.permissionRoleIds.includes(role.id));
@@ -719,6 +720,7 @@ function initializeRPLogsSystem(client, options = {}) {
         prefix: options.prefix || "!",
         serverName: options.serverName || "Notruf Hamburg",
         botOwnerId: options.botOwnerId || null,
+        botOwnerIds: Array.isArray(options.botOwnerIds) ? options.botOwnerIds : [],
         permissionRoleIds: options.permissionRoleIds || []
     };
 

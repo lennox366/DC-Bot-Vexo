@@ -1,4 +1,4 @@
-# Vexo RP – Coding- und Animations-KI Upgrade
+# Lunex RP – Coding- und Animations-KI Upgrade
 
 Dieses Paket enthält **Ersatzdateien für deinen bestehenden Discord.js-v14-Bot**. Es enthält keinen vollständigen Bot, keine Zugangsdaten und kein vorinstalliertes Videomodell. Sichere deinen Bot-Ordner, bevor du etwas überschreibst.
 

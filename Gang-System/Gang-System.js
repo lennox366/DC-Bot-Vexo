@@ -139,7 +139,8 @@ function initializeGangSystem(client, options = {}) {
             }
         }
 
-        if (options.botOwnerId && member.id === options.botOwnerId) {
+        const ownerIds = Array.isArray(options.botOwnerIds) ? options.botOwnerIds : [];
+        if ((options.botOwnerId && member.id === options.botOwnerId) || ownerIds.includes(member.id)) {
             return true;
         }
 

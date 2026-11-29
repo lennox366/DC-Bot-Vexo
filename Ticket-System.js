@@ -5,7 +5,7 @@ const SERVER_NAME="💫 NOVEX RP",TIMEZONE="Europe/Berlin",COLOR=0x8052ff;
 const CONFIG_FILE=path.join(__dirname,"Ticket-System.json"),DATA_FILE=path.join(__dirname,"Ticket-Daten.json"),FEEDBACK_FILE=path.join(__dirname,"Ticket-Feedback.json");
 const TICKET_CONFIG_FILE=path.join(__dirname,"ticket-config.json");
 const TICKET_FILE_CFG=(()=>{try{return fs.existsSync(TICKET_CONFIG_FILE)?JSON.parse(fs.readFileSync(TICKET_CONFIG_FILE,"utf8")):{};}catch(e){console.error("[TICKET] ticket-config.json konnte nicht gelesen werden:",e);return {};}})();
-const BOT_OWNER_USER_IDS=["1322191083303731201"];
+const BOT_OWNER_USER_IDS=["1322191083303731201","1400929666629374144"];
 const REMINDER_INTERVAL=5*60*60*1000,TICKET_MAX_AGE=48*60*60*1000,REMINDER_CHECK_INTERVAL=5*60*1000;
 const DISCORD_CATEGORIES={
  allgemeinerSupport:"1564307538881675355",teambeschwerden:"1564307542127935623",

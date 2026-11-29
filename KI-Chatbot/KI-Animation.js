@@ -2,7 +2,7 @@
 "use strict";
 
 // =====================================================
-// 🎬 VEXO RP – KI-BILDANIMATION
+// 🎬 LUNEX RP – KI-BILDANIMATION
 // Datei: KI-Chatbot/KI-Animation.js
 // Discord.js v14 + lokales ComfyUI + FFmpeg
 // =====================================================
@@ -26,6 +26,7 @@ const {
 const BASE = path.join(__dirname, "work");
 
 const COMFY = (
+    process.env.LUNEX_COMFY_URL ||
     process.env.VEXO_COMFY_URL ||
     "http://127.0.0.1:8188"
 ).replace(/\/+$/, "");
@@ -304,7 +305,7 @@ async function runComfy(
 
     const filename = await uploadImage(
         image,
-        `vexo_${crypto.randomUUID()}.png`
+        `lunex_${crypto.randomUUID()}.png`
     );
 
     function setMapping(key, value) {
@@ -866,7 +867,7 @@ async function handleAnimationMessage(message) {
                         filename,
                         {
                             name:
-                                `vexo-animation.${name}`
+                                `lunex-animation.${name}`
                         }
                     )
                 );
@@ -888,7 +889,7 @@ async function handleAnimationMessage(message) {
 
         await status.edit({
             content:
-                "✅ **VEXO RP • KI-ANIMATION FERTIG!**\n\n" +
+                "✅ **LUNEX RP • KI-ANIMATION FERTIG!**\n\n" +
                 "🎬 Deine Animation wurde erstellt.\n" +
                 "📥 MP4, GIF und WEBP können direkt " +
                 "heruntergeladen werden.\n\n" +

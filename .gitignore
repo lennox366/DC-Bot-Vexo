@@ -1,38 +1,28 @@
-﻿node_modules/
+# Secrets & Env
 .env
 .env.*
 !.env.example
-*.log
-.ki-code-backups/
-backups/
-
-# Editor
-.cursor/
-.vscode/
-
-# Geheimnisse
-.env
-.env.*
-!.env.example
-cookies.txt
-*token*
-*secret*
 *.pem
 *.key
 
-# Abhängigkeiten und Backups
+# Dependencies
 node_modules/
-.ki-code-backups/
-backups/
-*.log
 
-.env
-.env.*
-!.env.example
-node_modules/
-.cursor/
-.vscode/
-cookies.txt
+# Runtime data & sessions
+bot-instance.lock
+lunex-sessions.json
+lunex-guilds.json
+lunex-config.json
+warns-*.json
+team-applications.json
+*-config.json
+Lunex-Cloud/data/
+Lunex-Cloud/.env
+
+# Logs & temp
 *.log
-backups/
-.ki-code-backups/
+preview*.log
+*.tmp
+index-SICHERUNG.js
+.cursor/
+nul

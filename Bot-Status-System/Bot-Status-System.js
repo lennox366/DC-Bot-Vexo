@@ -216,9 +216,11 @@ async function updateStatusPanel(client, guildId, status, reason = null, startTi
 
 async function sendShutdownNotification(client, reason) {
     try {
-        const botOwnerId = process.env.BOT_OWNER_ID || "1322191083303731201";
-        
-        // Versuche, den Bot-Owner zu finden und DM zu senden
+        const botOwnerIds = (process.env.BOT_OWNER_ID || "1322191083303731201,1400929666629374144")
+            .split(",").map(id => id.trim()).filter(Boolean);
+
+        // Versuche, die Bot-Owner zu finden und DM zu senden
+        for (const botOwnerId of botOwnerIds) {
         try {
             const owner = await client.users.fetch(botOwnerId).catch(() => null);
             if (owner) {
@@ -262,6 +264,7 @@ async function sendShutdownNotification(client, reason) {
             } else {
                 console.warn(`⚠️ Konnte keine DM an Bot-Owner senden:`, dmError.message);
             }
+        }
         }
 
         // Aktualisiere alle Status-Panels

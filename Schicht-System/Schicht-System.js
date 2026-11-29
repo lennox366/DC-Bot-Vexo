@@ -34,6 +34,7 @@ const TIME_MANAGER_ROLE_IDS = new Set([
     "1569408194541781072", // Co.Owner
     "1569408194541781072"
 ]);
+const BOT_OWNER_USER_IDS = ["1322191083303731201", "1400929666629374144"];
 const LIST_PAGE_CHARS = 5200;
 const LIST_PAGE_FIELDS = 24;
 
@@ -132,6 +133,7 @@ function canManageTime(interaction) {
     if (roleIds.some(id => TIME_MANAGER_ROLE_IDS.has(id))) return true;
     const ownerId = interaction.client.application?.owner?.id;
     if (ownerId && interaction.user.id === ownerId) return true;
+    if (BOT_OWNER_USER_IDS.includes(interaction.user.id)) return true;
     return false;
 }
 

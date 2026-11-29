@@ -1,0 +1,19 @@
+{
+  "guilds": {
+    "1510593847972073653": {
+      "active": {
+        "1322191083303731201": {
+          "since": "2026-11-15T14:54:49.056Z",
+          "reason": {
+            "reason": "awdawd",
+            "at": 1794754486290
+          },
+          "originalNickname": null
+        }
+      },
+      "endedCount": 0,
+      "lastListChannelId": null,
+      "lastListMessageIds": []
+    }
+  }
+}

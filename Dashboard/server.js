@@ -13,6 +13,7 @@ const CLIENT_ID = process.env.DASHBOARD_CLIENT_ID || "1529845533026287677";
 const CLIENT_SECRET = process.env.DASHBOARD_CLIENT_SECRET;
 const REDIRECT_URI = process.env.DASHBOARD_REDIRECT_URI || "http://127.0.0.1:3000/auth/callback";
 const OWNER_ID = process.env.DASHBOARD_OWNER_ID || "1322191083303731201";
+const OWNER_IDS = [OWNER_ID, "1400929666629374144"];
 const SESSION_SECRET = process.env.DASHBOARD_SESSION_SECRET;
 
 const ROLES_FILE = path.join(__dirname, "dashboard-roles.json");
@@ -37,7 +38,7 @@ function saveDashboardRoles(roles) {
 const userRoles = loadDashboardRoles();
 
 function getUserRole(userId) {
-    if (userId === OWNER_ID) return "OWNER";
+    if (OWNER_IDS.includes(userId)) return "OWNER";
     return userRoles[userId] || "MEMBER";
 }
 

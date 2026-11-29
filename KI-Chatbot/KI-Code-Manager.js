@@ -62,7 +62,7 @@ function check(file, code) {
     try { JSON.parse(code); } catch (e) { throw Error('JSON-Prüfung: ' + e.message); }
     return;
   }
-  const temp = path.join(os.tmpdir(), 'vexo-check-' + crypto.randomUUID() + '.js');
+  const temp = path.join(os.tmpdir(), 'lunex-check-' + crypto.randomUUID() + '.js');
   try {
     fs.writeFileSync(temp, code, { flag: 'wx' });
     const result = spawnSync(process.execPath, ['--check', temp], {
@@ -223,7 +223,7 @@ async function planWithRetries(request, attached, files, contextFiles, message) 
   let hint = '';
   for (let attempt = 0; attempt < MAX_RETRIES; attempt++) {
     const snippets = contextFor(contextFiles, request, hint);
-    const prompt = `Du bist ein vorsichtiger JavaScript-Entwickler für Vexo RP (Discord.js v14).
+    const prompt = `Du bist ein vorsichtiger JavaScript-Entwickler für Lunex RP (Discord.js v14).
 Gib NUR gültiges JSON aus, ohne Markdown. Schema:
 {"summary":"Beschreibung","changes":[{"file":"relativer/pfad.js","action":"create","new":"vollständiger Inhalt"},{"file":"index.js","action":"replace","old":"EXAKTER ORIGINALCODE","new":"Ersatzcode"}]}
 Regeln: Maximal 4 Änderungen. create nur wenn Datei fehlt; replace nur wenn Datei existiert. old muss EXAKT EINMAL vorkommen. Keine Zeilennummern in old. Wenn Ausschnitte Zeilennummern haben, diese nicht in old kopieren. Erfinde keine bestehenden Funktionen oder Imports. Verwende Discord.js v14, keinen zweiten Client, korrekte Events, await bei asynchronen Aufrufen. Verändere nur notwendige Stellen. Falls Kontext fehlt, changes: []. Keine Speicherung durch KI.
@@ -332,8 +332,8 @@ async function handleCodeMessage(message) {
 }
 
 function registerCodeInteractions(client) {
-  if (client.__vexoCodeInteractionsRegistered) return;
-  client.__vexoCodeInteractionsRegistered = true;
+  if (client.__lunexCodeInteractionsRegistered) return;
+  client.__lunexCodeInteractionsRegistered = true;
   client.on('interactionCreate', async interaction => {
     try {
       if (interaction.isButton() && interaction.customId.startsWith('ki_code_confirm:')) {
@@ -342,7 +342,7 @@ function registerCodeInteractions(client) {
           return interaction.reply({ content: '⛔ Keine gültige Freigabe.', flags: MessageFlags.Ephemeral });
         }
         return interaction.showModal(new ModalBuilder()
-          .setCustomId('ki_code_password:' + pending.id).setTitle('Vexo Code-Freigabe')
+          .setCustomId('ki_code_password:' + pending.id).setTitle('Lunex Code-Freigabe')
           .addComponents(new ActionRowBuilder().addComponents(new TextInputBuilder()
             .setCustomId('pw').setLabel('Dein geheimes Passwort')
             .setStyle(TextInputStyle.Short).setRequired(true).setMaxLength(4000))));
@@ -408,7 +408,7 @@ function registerCodeInteractions(client) {
         if (rollbackErrors.length) throw Error(error.message + ' | Rollback fehlgeschlagen: ' + rollbackErrors.join('; '));
         throw error;
       }
-      const restart = process.env.KI_CODE_RESTART === 'supervisor' && process.env.VEXO_SUPERVISOR === '1';
+      const restart = process.env.KI_CODE_RESTART === 'supervisor' && (process.env.LUNEX_SUPERVISOR === '1' || process.env.VEXO_SUPERVISOR === '1');
       await interaction.editReply(`✅ Passwort bestätigt. ${written.length} Datei(en) eingebaut. Backup unter .ki-code-backups gespeichert.${restart ? ' Bot startet jetzt neu.' : ' Bitte Bot manuell neu starten.'}`);
       console.log('[KI-CODE] Änderungen:', written.map(([file]) => path.relative(ROOT, file)));
       if (restart) setTimeout(() => process.exit(75), 2500).unref();

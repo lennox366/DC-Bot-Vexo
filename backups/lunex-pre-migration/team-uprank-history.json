@@ -1,0 +1,38 @@
+{
+  "1559659266737176699": {
+    "1557873260157210666": {
+      "roleId": "1561119043983773696",
+      "roleName": "[STV.Dev] ✗ STV.Developer",
+      "reason": "Rangänderung über Team-Panel durch qouisbaba",
+      "moderatorId": "867724933392236576",
+      "moderatorTag": "qouisbaba",
+      "timestamp": "2026-10-21T17:32:31.205Z"
+    },
+    "867724933392236576": {
+      "roleId": "1559659267441819689",
+      "roleName": "《 Server Founder",
+      "reason": "Rangänderung über Team-Panel durch lennox.dev",
+      "moderatorId": "1322191083303731201",
+      "moderatorTag": "lennox.dev",
+      "timestamp": "2026-10-22T17:39:11.439Z"
+    },
+    "1317161567967641623": {
+      "roleId": "1563966249690730586",
+      "roleName": "» | Server Founder I Novex-RP",
+      "reason": "Rangänderung über Team-Panel durch king.erdem",
+      "moderatorId": "1415714394024706048",
+      "moderatorTag": "king.erdem",
+      "timestamp": "2026-10-26T07:17:52.301Z"
+    }
+  },
+  "1510593847972073653": {
+    "1507727142467796992": {
+      "roleId": "1569408201399472128",
+      "roleName": "↪ ✗ Server Leitung",
+      "reason": "kk",
+      "moderatorId": "1322191083303731201",
+      "moderatorTag": ".seelenvernichter",
+      "timestamp": "2026-11-14T13:23:35.205Z"
+    }
+  }
+}

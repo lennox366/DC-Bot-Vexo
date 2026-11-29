@@ -71,7 +71,7 @@ async function startCheck(guild, test = false) {
   const embed = new EmbedBuilder().setColor(0x2787ff)
     .setTitle(test ? '🧪 Novex RP | AKTIV-CHECK TEST' : '💙 Novex RP | WÖCHENTLICHER AKTIV-CHECK')
     .setDescription('**Team, zeigt eure Aktivität!**\n\nReagiere innerhalb von **2 Stunden** auf diese Nachricht mit **✅**.\n\nWer bis zum Ablauf nicht reagiert, erhält **Team One für 14 Tage**.\n\n⏳ **Ende:** <t:' + Math.floor((now+DURATION)/1000) + ':R>\n👥 **Teilnahmeberechtigte Teammitglieder:** ' + eligible.length + '\n\n*Nur die Reaktion direkt unter dieser Nachricht zählt.*')
-    .setFooter({text:'Vexo RP • Automatischer Team-Aktivitätscheck'}).setTimestamp();
+    .setFooter({text:'Lunex RP • Automatischer Team-Aktivitätscheck'}).setTimestamp();
   const message = await channel.send({content:`<@&${cfg.staffRoleId}>`, allowedMentions:{roles:[cfg.staffRoleId]}, embeds:[embed]});
   state.active[guild.id] = { channelId:channel.id, messageId:message.id, endsAt:now+DURATION, eligible, test };
   save();

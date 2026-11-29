@@ -9,13 +9,13 @@ const {
 } = require("discord.js");
 
 // =====================================================
-// VEXO RP - DISCORD LOGGER
+// LUNEX RP - DISCORD LOGGER
 // Discord.js v14
 // =====================================================
 
 const CONFIG = {
     logChannelId: "1569408993133338745",
-    footer: "Vexo RP • Discord Logging",
+    footer: "Lunex RP • Discord Logging",
     queueDelay: 600,
     maxQueue: 500,
     auditMaxAge: 10000,
@@ -36,7 +36,7 @@ const registeredClients = new WeakSet();
 function registerDiscordLogger(client) {
     if (!client || typeof client.on !== "function") {
         throw new Error(
-            "[VEXO LOGGER] Ungültiger Discord-Client."
+            "[LUNEXCLOUD LOGGER] Ungültiger Discord-Client."
         );
     }
 
@@ -164,7 +164,7 @@ function registerDiscordLogger(client) {
             queue.shift();
 
             console.warn(
-                "[VEXO LOGGER] Log-Warteschlange voll."
+                "[LUNEXCLOUD LOGGER] Log-Warteschlange voll."
             );
         }
 
@@ -211,7 +211,7 @@ function registerDiscordLogger(client) {
                     });
                 } catch (error) {
                     console.error(
-                        "[VEXO LOGGER] Log konnte nicht gesendet werden:",
+                        "[LUNEXCLOUD LOGGER] Log konnte nicht gesendet werden:",
                         error.message
                     );
                 }
@@ -230,7 +230,7 @@ function registerDiscordLogger(client) {
             enqueue(guild, makeEmbed(options));
         } catch (error) {
             console.error(
-                "[VEXO LOGGER] Embed-Fehler:",
+                "[LUNEXCLOUD LOGGER] Embed-Fehler:",
                 error.message
             );
         }
@@ -325,7 +325,7 @@ function registerDiscordLogger(client) {
                 .then(() => callback(...args))
                 .catch(error => {
                     console.error(
-                        `[VEXO LOGGER] Event-Fehler (${event}):`,
+                        `[LUNEXCLOUD LOGGER] Event-Fehler (${event}):`,
                         error
                     );
                 });
@@ -1439,7 +1439,7 @@ function registerDiscordLogger(client) {
     );
 
     console.log(
-        "[VEXO LOGGER] Discord-Logging erfolgreich registriert."
+        "[LUNEXCLOUD LOGGER] Discord-Logging erfolgreich registriert."
     );
 }
 

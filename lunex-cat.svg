@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a0f2e"/><stop offset="1" stop-color="#0e0c12"/>
+    </linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a1545"/><stop offset="1" stop-color="#160a28"/>
+    </linearGradient>
+    <linearGradient id="eye" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff7ae0"/><stop offset=".5" stop-color="#ff00d4"/><stop offset="1" stop-color="#7900ff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ff00d4" stop-opacity=".55"/><stop offset="1" stop-color="#ff00d4" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="b" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="2.2"/></filter>
+  </defs>
+  <rect width="128" height="128" rx="26" fill="url(#bg)"/>
+  <circle cx="64" cy="66" r="52" fill="url(#glow)"/>
+  <!-- ears -->
+  <path d="M30 46 L38 18 L56 34 Z" fill="url(#fur)" stroke="#ff00d4" stroke-opacity=".55" stroke-width="1.6"/>
+  <path d="M98 46 L90 18 L72 34 Z" fill="url(#fur)" stroke="#ff00d4" stroke-opacity=".55" stroke-width="1.6"/>
+  <path d="M36 40 L40 27 L50 36 Z" fill="#ff00d4" fill-opacity=".35"/>
+  <path d="M92 40 L88 27 L78 36 Z" fill="#ff00d4" fill-opacity=".35"/>
+  <!-- head -->
+  <path d="M64 30 C42 30 30 46 30 66 C30 88 45 100 64 100 C83 100 98 88 98 66 C98 46 86 30 64 30 Z" fill="url(#fur)" stroke="url(#eye)" stroke-opacity=".8" stroke-width="2"/>
+  <!-- forehead mark -->
+  <path d="M64 36 L60 46 L64 52 L68 46 Z" fill="#ff00d4" fill-opacity=".8"/>
+  <!-- eyes -->
+  <ellipse cx="50" cy="62" rx="7.5" ry="8.5" fill="url(#eye)" filter="url(#b)"/>
+  <ellipse cx="78" cy="62" rx="7.5" ry="8.5" fill="url(#eye)" filter="url(#b)"/>
+  <ellipse cx="50" cy="62" rx="3" ry="4" fill="#0e0c12"/>
+  <ellipse cx="78" cy="62" rx="3" ry="4" fill="#0e0c12"/>
+  <circle cx="51.5" cy="60" r="1.4" fill="#fff"/>
+  <circle cx="79.5" cy="60" r="1.4" fill="#fff"/>
+  <!-- nose + mouth -->
+  <path d="M61 76 L67 76 L64 80 Z" fill="#ff5ec4"/>
+  <path d="M64 80 Q64 84 59 85 M64 80 Q64 84 69 85" stroke="#c9a0ff" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+  <!-- whiskers -->
+  <g stroke="#b36bff" stroke-width="1.4" stroke-linecap="round" opacity=".7">
+    <path d="M34 72 L18 69 M34 78 L17 80 M94 72 L110 69 M94 78 L111 80"/>
+  </g>
+  <!-- cheek glow -->
+  <circle cx="38" cy="82" r="6" fill="#ff00d4" opacity=".18"/>
+  <circle cx="90" cy="82" r="6" fill="#7900ff" opacity=".18"/>
+</svg>
