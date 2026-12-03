@@ -8,7 +8,13 @@ const { EmbedBuilder, ActionRowBuilder, ButtonBuilder, ButtonStyle, ChannelType,
 const DATA_DIR = path.join(__dirname, "Lunex-Cloud", "data");
 const cfgFile = id => path.join(DATA_DIR, `${id}.json`);
 function loadCfg(gid) { try { return JSON.parse(fs.readFileSync(cfgFile(gid), "utf8")) || {}; } catch { return {}; } }
-const tcfg = gid => (loadCfg(gid).tickets) || {};
+const tcfg = gid => {
+  const c = loadCfg(gid);
+  const t = c.tickets || {};
+  // Dashboard-Felder (ticket-log, ticket-color, ...) liegen in config.fields
+  t.fields = { ...(c.fields || {}), ...(t.fields || {}) };
+  return t;
+};
 const field = (t, k, d = "") => { const v = t?.fields?.[k]; return (v === undefined || v === null || v === "") ? d : String(v); };
 const colorOf = t => { const m = /^#?([0-9a-f]{6})$/i.exec(field(t, "ticket-color")); return m ? parseInt(m[1], 16) : 0x5865f2; };
 

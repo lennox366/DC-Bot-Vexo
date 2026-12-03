@@ -115,6 +115,19 @@ function saveConfig(config) {
 // SERVER-KONFIGURATION HOLEN
 // =====================================================
 
+// Dashboard-Config (Lunex-Cloud/data/<guildId>.json) hat Vorrang, wenn gesetzt
+function dashboardGuildConfig(guildId) {
+    try {
+        const file = path.join(__dirname, "..", "Lunex-Cloud", "data", `${guildId}.json`);
+        if (!fs.existsSync(file)) return null;
+        const cfg = JSON.parse(fs.readFileSync(file, "utf8"));
+        const channelId = /^\d{17,20}$/.test(String(cfg?.fields?.channel || "")) ? String(cfg.fields.channel) : null;
+        const enabled = cfg?.enabled?.["ai-chat"] === true && Boolean(channelId);
+        if (!channelId && !enabled) return null;
+        return { enabled, channelId };
+    } catch { return null; }
+}
+
 function getGuildConfig(guildId) {
 
     const config =
@@ -130,6 +143,10 @@ function getGuildConfig(guildId) {
         saveConfig(config);
     }
 
+    const dash = dashboardGuildConfig(guildId);
+    if (dash && dash.channelId) {
+        return { ...config.guilds[guildId], enabled: dash.enabled, channelId: dash.channelId };
+    }
     return config.guilds[guildId];
 }
 
