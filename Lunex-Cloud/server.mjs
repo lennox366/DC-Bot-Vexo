@@ -324,7 +324,7 @@ async function guildsFor(session) {
     owner: Boolean(guild.owner),
     canManage: Boolean(guild.owner) || (BigInt(guild.permissions || '0') & (8n | 32n)) !== 0n,
     botInstalled: botIds.has(String(guild.id)),
-    inviteUrl: `https://discord.com/oauth2/authorize?client_id=${inviteClientId}&permissions=8&scope=bot`
+    inviteUrl: `https://discord.com/oauth2/authorize?client_id=${inviteClientId}&permissions=8&scope=bot&guild_id=${guild.id}&disable_guild_select=false`
   }));
 }
 
