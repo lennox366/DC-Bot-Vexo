@@ -635,7 +635,7 @@ async function handle(req, res) {
     if (!allowRate(req, res, 'bot-bridge', 60, 60_000)) return;
     const { error, status } = await requireGuild(req, botMatch[1]);
     if (error) return sendError(res, status, error);
-    const allowed = new Set(['detail', 'channels', 'config', 'members', 'modcases']);
+    const allowed = new Set(['detail', 'channels', 'roles', 'config', 'members', 'modcases']);
     if (!allowed.has(botMatch[2])) return sendError(res, 404, 'Unbekannte Ressource.');
     try {
       const api = String(process.env.LUNEX_BOT_API || 'http://127.0.0.1:3100').replace(/\/+$/, '');
