@@ -4,7 +4,8 @@
   "description": "Discord RP Bot",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "start1": "node start-all.js"
   },
   "dependencies": {
     "@discordjs/voice": "^0.19.2",
