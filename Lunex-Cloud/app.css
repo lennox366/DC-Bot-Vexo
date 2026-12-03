@@ -1650,3 +1650,20 @@ body.light .admin-screen{background:#f6f4fb}
 .sidebar-bottom.collapsed .sidebar-collapse-toggle{transform:rotate(180deg)}
 .sidebar-bottom.collapsed{padding-bottom:8px}
 @media (max-width:640px){.admin-grid{grid-template-columns:1fr}.admin-main{padding:20px 14px 60px}}
+
+/* ===== Nametag-Modul ===== */
+.nametag-role-list{display:flex;flex-direction:column;gap:4px;max-height:520px;overflow-y:auto;padding-right:4px}
+.nametag-role-row{display:flex;align-items:center;gap:10px;padding:7px 10px;border-radius:10px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.06)}
+.nametag-dot{width:10px;height:10px;border-radius:50%;flex:none;box-shadow:0 0 6px rgba(0,0,0,.3)}
+.nametag-role-name{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px;font-weight:600}
+.nametag-tag-input{width:130px;padding:6px 10px;border-radius:8px;border:1px solid rgba(255,255,255,.12);background:rgba(0,0,0,.25);color:inherit;font-size:13px;text-align:center}
+.nametag-tag-input:focus{outline:none;border-color:rgba(208,0,255,.5)}
+.nametag-role-pos{font-size:11px;color:#8b8793;min-width:34px;text-align:right;font-family:monospace}
+.nametag-preview{margin-top:14px;padding:14px;border-radius:12px;background:linear-gradient(135deg,rgba(208,0,255,.12),rgba(88,101,242,.08));border:1px solid rgba(208,0,255,.2);text-align:center}
+.nametag-preview-name{font-size:17px;font-weight:700;margin-top:6px;letter-spacing:.3px}
+#nt-format{width:100%;padding:10px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.12);background:rgba(0,0,0,.25);color:inherit;font-family:monospace;font-size:14px}
+#nt-format:focus{outline:none;border-color:rgba(208,0,255,.5)}
+.toggle-row{display:flex;align-items:flex-start;gap:10px;cursor:pointer}
+.toggle-row input{margin-top:3px;accent-color:#d000ff;width:16px;height:16px}
+.toggle-row b{display:block;font-size:14px}
+.toggle-row small{color:#a7a0b2;font-size:12px}

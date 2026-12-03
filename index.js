@@ -658,6 +658,21 @@ if (!process.env.DASHBOARD_PASSWORD) {
                         return sendJson(res, 200, { ok: true, cases: g.settings?.modCases || [] });
                     }
 
+                    // POST /api/lunex/guilds/:id/tickets/panel – Ticket-Panels aus Dashboard-Config posten
+                    const tPanelMatch = url.pathname.match(/^\/api\/lunex\/guilds\/([0-9]+)\/tickets\/panel$/);
+                    if (req.method === "POST" && tPanelMatch) {
+                        if (!guildAllowedFor(auth, tPanelMatch[1])) return sendJson(res, 403, { ok: false, error: "Keine Berechtigung für diesen Server" });
+                        const guild = client.guilds.cache.get(tPanelMatch[1]);
+                        if (!guild) return sendJson(res, 404, { ok: false, error: "Guild not found" });
+                        try {
+                            const { postTicketPanels } = require("./Lunex-Tickets");
+                            const result = await postTicketPanels(client, guild);
+                            return sendJson(res, 200, result);
+                        } catch (e) {
+                            return sendJson(res, 500, { ok: false, error: e.message });
+                        }
+                    }
+
                     // ---- 🤖 POST /api/lunex/ai/chat – Lunex-Assistent ----
                     if (req.method === "POST" && url.pathname === "/api/lunex/ai/chat") {
                         let body = "";
@@ -3194,6 +3209,26 @@ const {
 initializeTicketSystem(client);
 
 console.log("🎫 Lunex RP Ticketsystem wurde gestartet.");
+
+// =====================================================
+// 🎫 LUNEX TICKETS (Dashboard-gesteuert, alle Server)
+// =====================================================
+
+const {
+    initializeLunexTickets
+} = require("./Lunex-Tickets.js");
+
+initializeLunexTickets(client);
+
+// =====================================================
+// 🏷️ LUNEX NAMETAGS (Dashboard-gesteuert, alle Server)
+// =====================================================
+
+const {
+    initializeLunexNametags
+} = require("./Lunex-Nametags.js");
+
+initializeLunexNametags(client);
 
 // =====================================================
 // 🏛️ FRAKTIONS-SYSTEM

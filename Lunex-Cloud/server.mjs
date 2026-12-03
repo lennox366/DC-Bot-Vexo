@@ -626,6 +626,28 @@ async function handle(req, res) {
     }
   }
 
+  // POST /api/guilds/:id/bot/tickets-panel – Ticket-Panels im Discord-Kanal posten
+  const tPanelMatch = url.pathname.match(/^\/api\/guilds\/(\d{17,20})\/bot\/tickets-panel$/);
+  if (tPanelMatch && req.method === 'POST') {
+    if (!allowRate(req, res, 'bot-bridge', 60, 60_000)) return;
+    const { error, status } = await requireGuild(req, tPanelMatch[1]);
+    if (error) return sendError(res, status, error);
+    try {
+      const api = String(process.env.LUNEX_BOT_API || 'http://127.0.0.1:3100').replace(/\/+$/, '');
+      const key = process.env.LUNEX_API_KEY || '';
+      const upstream = await fetch(`${api}/api/lunex/guilds/${tPanelMatch[1]}/tickets/panel`, {
+        method: 'POST',
+        headers: { 'x-lunex-api-key': key, 'content-type': 'application/json' },
+        body: '{}'
+      });
+      const text = await upstream.text();
+      res.writeHead(upstream.status, { 'content-type': 'application/json; charset=utf-8' });
+      return res.end(text);
+    } catch {
+      return sendError(res, 502, 'Bot-API nicht erreichbar.');
+    }
+  }
+
   // ---------------------------------------------------------------
   // BOT-BRIDGE: echte Discord-Daten des Servers (channels, detail,
   // members, modcases, config) – nur für Server mit Verwaltungsrecht.
