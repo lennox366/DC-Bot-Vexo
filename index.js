@@ -774,6 +774,39 @@ if (!process.env.DASHBOARD_PASSWORD) {
                         }
                     }
 
+                    // GET /api/lunex/guilds/:id/form-panel?form=N – Status des Formular-Panels
+                    const fpGetMatch = url.pathname.match(/^\/api\/lunex\/guilds\/([0-9]+)\/form-panel$/);
+                    if (req.method === "GET" && fpGetMatch) {
+                        if (!guildAllowedFor(auth, fpGetMatch[1])) return sendJson(res, 403, { ok: false, error: "Keine Berechtigung für diesen Server" });
+                        const guild = client.guilds.cache.get(fpGetMatch[1]);
+                        if (!guild) return sendJson(res, 404, { ok: false, error: "Guild not found" });
+                        try {
+                            const { formCfg, formStatus } = require("./Lunex-Panels");
+                            const idx = url.searchParams.get("form") || "0";
+                            return sendJson(res, 200, { ok: true, config: formCfg(guild.id, idx), published: formStatus(guild, idx) });
+                        } catch (e) {
+                            return sendJson(res, 500, { ok: false, error: e.message });
+                        }
+                    }
+
+                    // POST /api/lunex/guilds/:id/form-panel/(publish|delete)  {form:N}
+                    const fpActMatch = url.pathname.match(/^\/api\/lunex\/guilds\/([0-9]+)\/form-panel\/(publish|delete)$/);
+                    if (req.method === "POST" && fpActMatch) {
+                        if (!guildAllowedFor(auth, fpActMatch[1])) return sendJson(res, 403, { ok: false, error: "Keine Berechtigung für diesen Server" });
+                        const guild = client.guilds.cache.get(fpActMatch[1]);
+                        if (!guild) return sendJson(res, 404, { ok: false, error: "Guild not found" });
+                        let fbody = "";
+                        for await (const chunk of req) fbody += chunk;
+                        const { form: fIdx = 0 } = JSON.parse(fbody || "{}");
+                        try {
+                            const P = require("./Lunex-Panels");
+                            const result = fpActMatch[2] === "publish" ? await P.publishForm(client, guild, fIdx) : await P.removeForm(client, guild, fIdx);
+                            return sendJson(res, result.ok ? 200 : 400, result);
+                        } catch (e) {
+                            return sendJson(res, 500, { ok: false, error: e.message });
+                        }
+                    }
+
                     // ---- 🤖 POST /api/lunex/ai/chat – Lunex-Assistent ----
                     if (req.method === "POST" && url.pathname === "/api/lunex/ai/chat") {
                         let body = "";

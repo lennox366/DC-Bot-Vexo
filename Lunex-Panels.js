@@ -3,7 +3,7 @@
 // Liest Lunex-Cloud/data/<guildId>.json -> config.fields['mod-<module>-*'],
 // config.enabled, config.toggles. Publish-Status in data/<guildId>-<module>-runtime.json.
 const fs = require("fs"), path = require("path");
-const { EmbedBuilder, ActionRowBuilder, ButtonBuilder, ButtonStyle } = require("discord.js");
+const { EmbedBuilder, ActionRowBuilder, ButtonBuilder, ButtonStyle, ModalBuilder, TextInputBuilder, TextInputStyle } = require("discord.js");
 
 const DATA_DIR = path.join(__dirname, "Lunex-Cloud", "data");
 const cfgFile = id => path.join(DATA_DIR, `${id}.json`);
@@ -103,9 +103,174 @@ function verifyStatus(guild) {
   };
 }
 
+// ---- Formular-Panel ----
+function formsRuntimeFile(gid) { return path.join(DATA_DIR, `${gid}-forms-runtime.json`); }
+function loadFormsRt(gid) { try { return JSON.parse(fs.readFileSync(formsRuntimeFile(gid), "utf8")) || { panels: {} }; } catch { return { panels: {} }; } }
+function saveFormsRt(gid, rt) { try { fs.writeFileSync(formsRuntimeFile(gid), JSON.stringify(rt, null, 2)); } catch {} }
+
+function formCfg(gid, idx) {
+  const c = loadCfg(gid);
+  const forms = Array.isArray(c.forms) ? c.forms : [];
+  const form = forms[Number(idx)] || null;
+  return {
+    enabled: !!c.enabled?.forms,
+    index: Number(idx) || 0,
+    form,
+    panelChannelId: f(c, "form-panel-channel"),
+    teamChannelId: f(c, "form-team-channel"),
+    name: form?.name || "Formular",
+    buttonLabel: (form?.button || "Absenden").slice(0, 80),
+    title: form?.title || form?.name || "Formular",
+    color: /^#?([0-9a-f]{6})$/i.test(String(form?.color || "")) ? parseInt(String(form.color).replace("#", ""), 16) : 0xa838ff,
+    description: form?.description || "",
+    questions: (form?.questions || []).slice(0, 5).map(q => ({
+      label: String(q.label || "Frage").slice(0, 45),
+      placeholder: String(q.placeholder || "").slice(0, 100),
+      type: q.type === "long" ? "paragraph" : "short",
+      required: q.required !== false
+    }))
+  };
+}
+
+function formPayload(cfg) {
+  const embed = new EmbedBuilder()
+    .setColor(cfg.color)
+    .setTitle(`▤ ${cfg.title}`)
+    .setDescription(cfg.description || "Fülle das Formular über den Button aus.")
+    .setFooter({ text: `Lunex Cloud · ${cfg.name}` })
+    .setTimestamp();
+  const row = new ActionRowBuilder().addComponents(
+    new ButtonBuilder().setCustomId(`lvp_form_${cfg.index}`).setLabel(cfg.buttonLabel).setStyle(ButtonStyle.Primary).setEmoji("📝")
+  );
+  return { embeds: [embed], components: [row] };
+}
+
+async function publishForm(client, guild, idx) {
+  const cfg = formCfg(guild.id, idx);
+  if (!cfg.enabled) return { ok: false, error: "Formular-Modul ist deaktiviert." };
+  if (!cfg.form) return { ok: false, error: "Formular nicht gefunden." };
+  if (!/^\d{17,20}$/.test(cfg.panelChannelId)) return { ok: false, error: "Kein gültiger Panel-Kanal konfiguriert." };
+  const channel = guild.channels.cache.get(cfg.panelChannelId);
+  if (!channel || (channel.type !== 0 && channel.type !== 5)) return { ok: false, error: "Panel-Kanal nicht gefunden." };
+  const me = guild.members.me;
+  if (!me?.permissionsIn(channel).has("SendMessages")) return { ok: false, error: "Bot darf in diesem Kanal nicht schreiben." };
+  const payload = formPayload(cfg);
+  const rt = loadFormsRt(guild.id);
+  rt.panels = rt.panels || {};
+  const prev = rt.panels[cfg.index];
+  let edited = false;
+  if (prev?.messageId && prev.channelId === cfg.panelChannelId) {
+    try {
+      const msg = await channel.messages.fetch(prev.messageId);
+      await msg.edit(payload);
+      edited = true;
+    } catch { /* neu posten */ }
+  }
+  let messageId = prev?.messageId;
+  if (!edited) {
+    const msg = await channel.send(payload);
+    messageId = msg.id;
+  }
+  rt.panels[cfg.index] = { messageId, channelId: cfg.panelChannelId, publishedAt: new Date().toISOString(), name: cfg.name };
+  saveFormsRt(guild.id, rt);
+  return { ok: true, edited, messageId, jumpUrl: `https://discord.com/channels/${guild.id}/${cfg.panelChannelId}/${messageId}` };
+}
+
+async function removeForm(client, guild, idx) {
+  const rt = loadFormsRt(guild.id);
+  const prev = rt.panels?.[Number(idx) || 0];
+  if (!prev?.messageId) return { ok: true, removed: false };
+  const channel = guild.channels.cache.get(String(prev.channelId || ""));
+  if (channel) {
+    try { await (await channel.messages.fetch(prev.messageId)).delete(); } catch {}
+  }
+  delete rt.panels[Number(idx) || 0];
+  saveFormsRt(guild.id, rt);
+  return { ok: true, removed: true };
+}
+
+function formStatus(guild, idx) {
+  const rt = loadFormsRt(guild.id);
+  const prev = rt.panels?.[Number(idx) || 0];
+  if (!prev?.messageId) return null;
+  const ch = guild.channels.cache.get(String(prev.channelId || ""));
+  return {
+    messageId: prev.messageId, channelId: prev.channelId,
+    channelName: ch?.name || null, publishedAt: prev.publishedAt || null,
+    jumpUrl: `https://discord.com/channels/${guild.id}/${prev.channelId}/${prev.messageId}`
+  };
+}
+
 // ---- Interaktionen ----
 function registerLunexPanels(client) {
   client.on("interactionCreate", async interaction => {
+    if (interaction.isButton() && String(interaction.customId).startsWith("lvp_form_")) {
+      const idx = Number(String(interaction.customId).slice(9)) || 0;
+      const cfg = formCfg(interaction.guild?.id, idx);
+      if (!cfg.enabled || !cfg.form) {
+        return interaction.reply({ content: "❌ Dieses Formular ist nicht eingerichtet.", flags: 64 }).catch(() => {});
+      }
+      if (!cfg.questions.length) {
+        return interaction.reply({ content: "❌ Das Formular hat keine Fragen.", flags: 64 }).catch(() => {});
+      }
+      try {
+        const modal = new ModalBuilder()
+          .setCustomId(`lvp_formsubmit_${idx}`)
+          .setTitle((cfg.title || "Formular").slice(0, 45));
+        const actionRow = new ActionRowBuilder();
+        cfg.questions.forEach((q, i) => {
+          actionRow.addComponents(
+            new TextInputBuilder()
+              .setCustomId(`q${i}`)
+              .setLabel(q.label || `Frage ${i + 1}`)
+              .setStyle(q.type === "paragraph" ? TextInputStyle.Paragraph : TextInputStyle.Short)
+              .setRequired(q.required)
+              .setPlaceholder(q.placeholder || "Deine Antwort")
+          );
+        });
+        modal.addComponents(actionRow);
+        await interaction.showModal(modal);
+      } catch (e) {
+        console.error("❌ Formular-Modal Fehler:", e.message);
+        await interaction.reply({ content: "❌ Formular konnte nicht geöffnet werden.", flags: 64 }).catch(() => {});
+      }
+      return;
+    }
+    if (interaction.isModalSubmit() && String(interaction.customId).startsWith("lvp_formsubmit_")) {
+      const idx = Number(String(interaction.customId).slice(15)) || 0;
+      const guild = interaction.guild;
+      if (!guild) return;
+      const cfg = formCfg(guild.id, idx);
+      try {
+        await interaction.deferReply({ flags: 64 });
+        const answers = cfg.questions.map((q, i) => `**${q.label}**\n${interaction.fields.getTextInputValue(`q${i}`) || "—"}`);
+        const embed = new EmbedBuilder()
+          .setColor(cfg.color)
+          .setTitle(`📋 ${cfg.title} — ${interaction.user.tag}`)
+          .setDescription(answers.join("\n\n"))
+          .setFooter({ text: `Einsendung von ${interaction.user.id}` })
+          .setTimestamp();
+        let delivered = false;
+        const teamCh = /^\d{17,20}$/.test(cfg.teamChannelId) ? guild.channels.cache.get(cfg.teamChannelId) : null;
+        const target = teamCh || (/^\d{17,20}$/.test(cfg.panelChannelId) ? guild.channels.cache.get(cfg.panelChannelId) : null);
+        if (target) {
+          await target.send({ embeds: [embed] });
+          delivered = true;
+        }
+        // Optional: Bestätigungs-DM an den Bewerber
+        const rawForm = cfg.form || {};
+        if (rawForm.dm !== false) {
+          try {
+            await interaction.user.send({ embeds: [new EmbedBuilder().setColor(cfg.color).setTitle(`✅ ${cfg.title}`).setDescription("Deine Einsendung wurde erfolgreich übermittelt. Das Team meldet sich bei dir.").setTimestamp()] });
+          } catch { /* DMs geschlossen */ }
+        }
+        await interaction.editReply({ content: delivered ? "✅ Deine Einsendung wurde übermittelt. Das Team meldet sich bei dir." : "✅ Deine Einsendung wurde gespeichert, aber kein Team-Kanal ist konfiguriert." });
+      } catch (e) {
+        console.error("❌ Formular-Einsendung Fehler:", e.message);
+        await interaction.editReply({ content: "❌ Einsendung fehlgeschlagen. Bitte erneut versuchen." }).catch(() => {});
+      }
+      return;
+    }
     if (!interaction.isButton() || interaction.customId !== VERIFY_CID) return;
     const guild = interaction.guild;
     if (!guild) return;
@@ -130,4 +295,4 @@ function registerLunexPanels(client) {
   });
 }
 
-module.exports = { verifyCfg, publishVerify, removeVerify, verifyStatus, registerLunexPanels };
+module.exports = { verifyCfg, publishVerify, removeVerify, verifyStatus, formCfg, publishForm, removeForm, formStatus, registerLunexPanels };

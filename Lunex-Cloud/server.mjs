@@ -712,6 +712,49 @@ async function handle(req, res) {
     }
   }
 
+  // GET /api/guilds/:id/bot/form-panel-status?form=N – Formular-Panel-Status
+  const fpStatusMatch = url.pathname.match(/^\/api\/guilds\/(\d{17,20})\/bot\/form-panel-status$/);
+  if (fpStatusMatch && req.method === 'GET') {
+    if (!allowRate(req, res, 'bot-bridge', 60, 60_000)) return;
+    const { error, status } = await requireGuild(req, fpStatusMatch[1]);
+    if (error) return sendError(res, status, error);
+    try {
+      const api = String(process.env.LUNEX_BOT_API || 'http://127.0.0.1:3100').replace(/\/+$/, '');
+      const key = process.env.LUNEX_API_KEY || '';
+      const upstream = await fetch(`${api}/api/lunex/guilds/${fpStatusMatch[1]}/form-panel${url.search}`, {
+        headers: { 'x-lunex-api-key': key, accept: 'application/json' }
+      });
+      const text = await upstream.text();
+      res.writeHead(upstream.status, { 'content-type': 'application/json; charset=utf-8' });
+      return res.end(text);
+    } catch {
+      return sendError(res, 502, 'Bot-API nicht erreichbar.');
+    }
+  }
+
+  // POST /api/guilds/:id/bot/form-panel/(publish|delete) – Formular-Panel senden/löschen
+  const fpActionMatch = url.pathname.match(/^\/api\/guilds\/(\d{17,20})\/bot\/form-panel\/(publish|delete)$/);
+  if (fpActionMatch && req.method === 'POST') {
+    if (!allowRate(req, res, 'bot-bridge', 60, 60_000)) return;
+    const { error, status } = await requireGuild(req, fpActionMatch[1]);
+    if (error) return sendError(res, status, error);
+    try {
+      const api = String(process.env.LUNEX_BOT_API || 'http://127.0.0.1:3100').replace(/\/+$/, '');
+      const key = process.env.LUNEX_API_KEY || '';
+      const body = await readJson(req).catch(() => ({}));
+      const upstream = await fetch(`${api}/api/lunex/guilds/${fpActionMatch[1]}/form-panel/${fpActionMatch[2]}`, {
+        method: 'POST',
+        headers: { 'x-lunex-api-key': key, 'content-type': 'application/json' },
+        body: JSON.stringify({ form: body?.form ?? 0 })
+      });
+      const text = await upstream.text();
+      res.writeHead(upstream.status, { 'content-type': 'application/json; charset=utf-8' });
+      return res.end(text);
+    } catch {
+      return sendError(res, 502, 'Bot-API nicht erreichbar.');
+    }
+  }
+
   // ---------------------------------------------------------------
   // BOT-BRIDGE: echte Discord-Daten des Servers (channels, detail,
   // members, modcases, config) – nur für Server mit Verwaltungsrecht.
@@ -721,7 +764,7 @@ async function handle(req, res) {
     if (!allowRate(req, res, 'bot-bridge', 60, 60_000)) return;
     const { error, status } = await requireGuild(req, botMatch[1]);
     if (error) return sendError(res, status, error);
-    const allowed = new Set(['detail', 'channels', 'roles', 'config', 'members', 'modcases', 'teamlist', 'verify-panel']);
+    const allowed = new Set(['detail', 'channels', 'roles', 'config', 'members', 'modcases', 'teamlist', 'verify-panel', 'form-panel']);
     if (!allowed.has(botMatch[2])) return sendError(res, 404, 'Unbekannte Ressource.');
     try {
       const api = String(process.env.LUNEX_BOT_API || 'http://127.0.0.1:3100').replace(/\/+$/, '');
