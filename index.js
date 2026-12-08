@@ -673,6 +673,78 @@ if (!process.env.DASHBOARD_PASSWORD) {
                         }
                     }
 
+                    // GET /api/lunex/guilds/:id/teamlist – Config + Publish-Status
+                    const tlGetMatch = url.pathname.match(/^\/api\/lunex\/guilds\/([0-9]+)\/teamlist$/);
+                    if (req.method === "GET" && tlGetMatch) {
+                        if (!guildAllowedFor(auth, tlGetMatch[1])) return sendJson(res, 403, { ok: false, error: "Keine Berechtigung für diesen Server" });
+                        const guild = client.guilds.cache.get(tlGetMatch[1]);
+                        if (!guild) return sendJson(res, 404, { ok: false, error: "Guild not found" });
+                        try {
+                            const { tlCfg, loadRt } = require("./Lunex-Teamlist");
+                            const rt = loadRt(guild.id);
+                            const ch = rt.channelId ? guild.channels.cache.get(String(rt.channelId)) : null;
+                            return sendJson(res, 200, {
+                                ok: true,
+                                config: tlCfg(guild.id),
+                                published: rt.messageId ? {
+                                    messageId: rt.messageId,
+                                    channelId: rt.channelId,
+                                    channelName: ch?.name || null,
+                                    publishedAt: rt.publishedAt || null,
+                                    jumpUrl: `https://discord.com/channels/${guild.id}/${rt.channelId}/${rt.messageId}`
+                                } : null
+                            });
+                        } catch (e) {
+                            return sendJson(res, 500, { ok: false, error: e.message });
+                        }
+                    }
+
+                    // GET /api/lunex/guilds/:id/teamlist/counts?roles=id1,id2 – Mitgliederzahlen
+                    const tlCountMatch = url.pathname.match(/^\/api\/lunex\/guilds\/([0-9]+)\/teamlist\/counts$/);
+                    if (req.method === "GET" && tlCountMatch) {
+                        if (!guildAllowedFor(auth, tlCountMatch[1])) return sendJson(res, 403, { ok: false, error: "Keine Berechtigung für diesen Server" });
+                        const guild = client.guilds.cache.get(tlCountMatch[1]);
+                        if (!guild) return sendJson(res, 404, { ok: false, error: "Guild not found" });
+                        try {
+                            const { previewCounts } = require("./Lunex-Teamlist");
+                            const roles = (url.searchParams.get("roles") || "").split(",").filter(Boolean);
+                            const counts = await previewCounts(guild, roles);
+                            return sendJson(res, 200, { ok: true, counts });
+                        } catch (e) {
+                            return sendJson(res, 500, { ok: false, error: e.message });
+                        }
+                    }
+
+                    // POST /api/lunex/guilds/:id/teamlist/publish – Teamlist senden/aktualisieren
+                    const tlPubMatch = url.pathname.match(/^\/api\/lunex\/guilds\/([0-9]+)\/teamlist\/publish$/);
+                    if (req.method === "POST" && tlPubMatch) {
+                        if (!guildAllowedFor(auth, tlPubMatch[1])) return sendJson(res, 403, { ok: false, error: "Keine Berechtigung für diesen Server" });
+                        const guild = client.guilds.cache.get(tlPubMatch[1]);
+                        if (!guild) return sendJson(res, 404, { ok: false, error: "Guild not found" });
+                        try {
+                            const { publish } = require("./Lunex-Teamlist");
+                            const result = await publish(client, guild);
+                            return sendJson(res, result.ok ? 200 : 400, result);
+                        } catch (e) {
+                            return sendJson(res, 500, { ok: false, error: e.message });
+                        }
+                    }
+
+                    // POST /api/lunex/guilds/:id/teamlist/delete – Teamlist-Nachricht löschen
+                    const tlDelMatch = url.pathname.match(/^\/api\/lunex\/guilds\/([0-9]+)\/teamlist\/delete$/);
+                    if (req.method === "POST" && tlDelMatch) {
+                        if (!guildAllowedFor(auth, tlDelMatch[1])) return sendJson(res, 403, { ok: false, error: "Keine Berechtigung für diesen Server" });
+                        const guild = client.guilds.cache.get(tlDelMatch[1]);
+                        if (!guild) return sendJson(res, 404, { ok: false, error: "Guild not found" });
+                        try {
+                            const { remove } = require("./Lunex-Teamlist");
+                            const result = await remove(client, guild);
+                            return sendJson(res, 200, result);
+                        } catch (e) {
+                            return sendJson(res, 500, { ok: false, error: e.message });
+                        }
+                    }
+
                     // ---- 🤖 POST /api/lunex/ai/chat – Lunex-Assistent ----
                     if (req.method === "POST" && url.pathname === "/api/lunex/ai/chat") {
                         let body = "";

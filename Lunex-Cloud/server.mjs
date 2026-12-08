@@ -648,6 +648,48 @@ async function handle(req, res) {
     }
   }
 
+  // GET /api/guilds/:id/bot/teamlist-counts?roles=… – Mitgliederzahlen für Vorschau
+  const tlCountMatch = url.pathname.match(/^\/api\/guilds\/(\d{17,20})\/bot\/teamlist-counts$/);
+  if (tlCountMatch && req.method === 'GET') {
+    if (!allowRate(req, res, 'bot-bridge', 60, 60_000)) return;
+    const { error, status } = await requireGuild(req, tlCountMatch[1]);
+    if (error) return sendError(res, status, error);
+    try {
+      const api = String(process.env.LUNEX_BOT_API || 'http://127.0.0.1:3100').replace(/\/+$/, '');
+      const key = process.env.LUNEX_API_KEY || '';
+      const upstream = await fetch(`${api}/api/lunex/guilds/${tlCountMatch[1]}/teamlist/counts${url.search}`, {
+        headers: { 'x-lunex-api-key': key, accept: 'application/json' }
+      });
+      const text = await upstream.text();
+      res.writeHead(upstream.status, { 'content-type': 'application/json; charset=utf-8' });
+      return res.end(text);
+    } catch {
+      return sendError(res, 502, 'Bot-API nicht erreichbar.');
+    }
+  }
+
+  // POST /api/guilds/:id/bot/teamlist/(publish|delete) – Teamlist senden/löschen
+  const tlActionMatch = url.pathname.match(/^\/api\/guilds\/(\d{17,20})\/bot\/teamlist\/(publish|delete)$/);
+  if (tlActionMatch && req.method === 'POST') {
+    if (!allowRate(req, res, 'bot-bridge', 60, 60_000)) return;
+    const { error, status } = await requireGuild(req, tlActionMatch[1]);
+    if (error) return sendError(res, status, error);
+    try {
+      const api = String(process.env.LUNEX_BOT_API || 'http://127.0.0.1:3100').replace(/\/+$/, '');
+      const key = process.env.LUNEX_API_KEY || '';
+      const upstream = await fetch(`${api}/api/lunex/guilds/${tlActionMatch[1]}/teamlist/${tlActionMatch[2]}`, {
+        method: 'POST',
+        headers: { 'x-lunex-api-key': key, 'content-type': 'application/json' },
+        body: '{}'
+      });
+      const text = await upstream.text();
+      res.writeHead(upstream.status, { 'content-type': 'application/json; charset=utf-8' });
+      return res.end(text);
+    } catch {
+      return sendError(res, 502, 'Bot-API nicht erreichbar.');
+    }
+  }
+
   // ---------------------------------------------------------------
   // BOT-BRIDGE: echte Discord-Daten des Servers (channels, detail,
   // members, modcases, config) – nur für Server mit Verwaltungsrecht.
@@ -657,7 +699,7 @@ async function handle(req, res) {
     if (!allowRate(req, res, 'bot-bridge', 60, 60_000)) return;
     const { error, status } = await requireGuild(req, botMatch[1]);
     if (error) return sendError(res, status, error);
-    const allowed = new Set(['detail', 'channels', 'roles', 'config', 'members', 'modcases']);
+    const allowed = new Set(['detail', 'channels', 'roles', 'config', 'members', 'modcases', 'teamlist']);
     if (!allowed.has(botMatch[2])) return sendError(res, 404, 'Unbekannte Ressource.');
     try {
       const api = String(process.env.LUNEX_BOT_API || 'http://127.0.0.1:3100').replace(/\/+$/, '');
