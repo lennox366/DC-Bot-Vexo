@@ -217,9 +217,10 @@ function registerLunexPanels(client) {
         const modal = new ModalBuilder()
           .setCustomId(`lvp_formsubmit_${idx}`)
           .setTitle((cfg.title || "Formular").slice(0, 45));
-        const actionRow = new ActionRowBuilder();
+        // Discord-Modals: jede Frage braucht eine eigene ActionRow
+        // (max. 1 TextInput pro Row, max. 5 Rows)
         cfg.questions.forEach((q, i) => {
-          actionRow.addComponents(
+          const actionRow = new ActionRowBuilder().addComponents(
             new TextInputBuilder()
               .setCustomId(`q${i}`)
               .setLabel(q.label || `Frage ${i + 1}`)
@@ -227,8 +228,8 @@ function registerLunexPanels(client) {
               .setRequired(q.required)
               .setPlaceholder(q.placeholder || "Deine Antwort")
           );
+          modal.addComponents(actionRow);
         });
-        modal.addComponents(actionRow);
         await interaction.showModal(modal);
       } catch (e) {
         console.error("❌ Formular-Modal Fehler:", e.message);

@@ -359,6 +359,18 @@ async function handleEntertainmentSlashCommand(interaction, commandName, dataDir
 // INITIALIZE FUNCTION
 // =====================================================
 
+// Prefixe aller customIds, die dieses System selbst erzeugt.
+// Der interactionCreate-Listener ignoriert alles andere, damit Buttons
+// fremder Module (Tickets, Formulare, Verify, Team-System, ...) nicht
+// fälschlich mit „Unbekannte Aktion" beantwortet werden.
+const ENT_INTERACTION_PREFIXES = [
+    "setups_", "welcome_", "film_", "filmabend_", "umfrage_",
+    "spielkalender_", "highscore_", "spiele_", "spiel_",
+    "ankuendigung_", "event_", "auto_", "bewertung_",
+    "admin_", "poll_vote_", "panel_post_",
+    "chsel::", "chpg::"
+];
+
 function initializeEntertainmentSystem(client, options = {}) {
     const dataDir = resolveDataDir(options);
     const imagesDir = resolveImagesDir(options, dataDir);
@@ -479,6 +491,12 @@ function initializeEntertainmentSystem(client, options = {}) {
             !interaction.isStringSelectMenu() &&
             !interaction.isRoleSelectMenu()
         ) return;
+
+        // Nur eigene customIds verarbeiten – alle anderen Buttons/Modals/Selects
+        // gehören zu anderen Modulen (Tickets, Formulare, Verify, Team-System, ...)
+        // und dürfen nicht mit „Unbekannte Aktion" beantwortet werden.
+        const customId = String(interaction.customId || "");
+        if (!ENT_INTERACTION_PREFIXES.some(p => customId.startsWith(p))) return;
 
         // Nuke-Buttons vom Haupt-Bot-Handler ignorieren
         if (interaction.isButton() &&
