@@ -807,6 +807,73 @@ if (!process.env.DASHBOARD_PASSWORD) {
                         }
                     }
 
+                    // ---- 📣 Nachrichten-System ----
+                    // GET /api/lunex/guilds/:id/messages – Config + Publish-Status aller Nachrichten
+                    const msgGetMatch = url.pathname.match(/^\/api\/lunex\/guilds\/(\d+)\/messages$/);
+                    if (req.method === "GET" && msgGetMatch) {
+                        if (!guildAllowedFor(auth, msgGetMatch[1])) return sendJson(res, 403, { ok: false, error: "Keine Berechtigung für diesen Server" });
+                        const guild = client.guilds.cache.get(msgGetMatch[1]);
+                        if (!guild) return sendJson(res, 404, { ok: false, error: "Guild not found" });
+                        try {
+                            const M = require("./Lunex-Messenger");
+                            const cfg = M.messagesCfg(guild.id);
+                            const statuses = {};
+                            cfg.messages.forEach(m => { const s = M.messageStatus(guild, m.index); if (s) statuses[m.id] = s; });
+                            return sendJson(res, 200, { ok: true, config: cfg, statuses });
+                        } catch (e) {
+                            return sendJson(res, 500, { ok: false, error: e.message });
+                        }
+                    }
+
+                    // POST /api/lunex/guilds/:id/messages/(publish|delete)  {index|id}
+                    const msgActMatch = url.pathname.match(/^\/api\/lunex\/guilds\/(\d+)\/messages\/(publish|delete)$/);
+                    if (req.method === "POST" && msgActMatch) {
+                        if (!guildAllowedFor(auth, msgActMatch[1])) return sendJson(res, 403, { ok: false, error: "Keine Berechtigung für diesen Server" });
+                        const guild = client.guilds.cache.get(msgActMatch[1]);
+                        if (!guild) return sendJson(res, 404, { ok: false, error: "Guild not found" });
+                        let mbody = "";
+                        for await (const chunk of req) mbody += chunk;
+                        const { index, id } = JSON.parse(mbody || "{}");
+                        try {
+                            const M = require("./Lunex-Messenger");
+                            const ref = id !== undefined ? id : index;
+                            const result = msgActMatch[2] === "publish" ? await M.publishMessage(client, guild, ref) : await M.removeMessage(client, guild, ref);
+                            return sendJson(res, result.ok ? 200 : 400, result);
+                        } catch (e) {
+                            return sendJson(res, 500, { ok: false, error: e.message });
+                        }
+                    }
+
+                    // ---- 🎭 RP Start/Stop ----
+                    // GET /api/lunex/guilds/:id/rp-panel – Config + Status
+                    const rpGetMatch = url.pathname.match(/^\/api\/lunex\/guilds\/(\d+)\/rp-panel$/);
+                    if (req.method === "GET" && rpGetMatch) {
+                        if (!guildAllowedFor(auth, rpGetMatch[1])) return sendJson(res, 403, { ok: false, error: "Keine Berechtigung für diesen Server" });
+                        const guild = client.guilds.cache.get(rpGetMatch[1]);
+                        if (!guild) return sendJson(res, 404, { ok: false, error: "Guild not found" });
+                        try {
+                            const RP = require("./Lunex-RP");
+                            return sendJson(res, 200, { ok: true, config: RP.rpCfg(guild.id), status: RP.rpStatus(guild) });
+                        } catch (e) {
+                            return sendJson(res, 500, { ok: false, error: e.message });
+                        }
+                    }
+
+                    // POST /api/lunex/guilds/:id/rp-panel/(publish|delete)
+                    const rpActMatch = url.pathname.match(/^\/api\/lunex\/guilds\/(\d+)\/rp-panel\/(publish|delete)$/);
+                    if (req.method === "POST" && rpActMatch) {
+                        if (!guildAllowedFor(auth, rpActMatch[1])) return sendJson(res, 403, { ok: false, error: "Keine Berechtigung für diesen Server" });
+                        const guild = client.guilds.cache.get(rpActMatch[1]);
+                        if (!guild) return sendJson(res, 404, { ok: false, error: "Guild not found" });
+                        try {
+                            const RP = require("./Lunex-RP");
+                            const result = rpActMatch[2] === "publish" ? await RP.publishPanel(client, guild) : await RP.removePanel(client, guild);
+                            return sendJson(res, result.ok ? 200 : 400, result);
+                        } catch (e) {
+                            return sendJson(res, 500, { ok: false, error: e.message });
+                        }
+                    }
+
                     // ---- 🤖 POST /api/lunex/ai/chat – Lunex-Assistent ----
                     if (req.method === "POST" && url.pathname === "/api/lunex/ai/chat") {
                         let body = "";
@@ -3373,6 +3440,26 @@ const {
 } = require("./Lunex-Panels.js");
 
 registerLunexPanels(client);
+
+// =====================================================
+// 📣 LUNEX MESSENGER (Bot-Nachrichten, Dashboard-gesteuert)
+// =====================================================
+
+const {
+    registerLunexMessenger
+} = require("./Lunex-Messenger.js");
+
+registerLunexMessenger(client);
+
+// =====================================================
+// 🎭 LUNEX RP START/STOP (Dashboard-gesteuert)
+// =====================================================
+
+const {
+    registerLunexRP
+} = require("./Lunex-RP.js");
+
+registerLunexRP(client);
 
 // =====================================================
 // 🏛️ FRAKTIONS-SYSTEM
