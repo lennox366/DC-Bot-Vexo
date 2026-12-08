@@ -337,7 +337,7 @@ async function guildsFor(session) {
     session.refreshToken = token.refresh_token || session.refreshToken;
     session.expiresAt = Date.now() + token.expires_in * 1000;
   }
-  if (!session.guilds || session.guildsFetchedAt < Date.now() - 60_000) {
+  if (!Array.isArray(session.guilds) || !session.guildsFetchedAt || session.guildsFetchedAt < Date.now() - 60_000) {
     try {
       session.guilds = await discordFetch('https://discord.com/api/v10/users/@me/guilds', session.accessToken);
     } catch (e) {
