@@ -128,7 +128,14 @@ function formCfg(gid, idx) {
       placeholder: String(q.placeholder || "").slice(0, 100),
       type: q.type === "long" ? "paragraph" : "short",
       required: q.required !== false
-    }))
+    })),
+    // Entscheidung (Annehmen/Ablehnen)
+    acceptRoleId: /^\d{17,20}$/.test(String(form?.acceptRoleId || "")) ? String(form.acceptRoleId) : "",
+    acceptMessage: String(form?.acceptMessage || "").slice(0, 1900),
+    declineRoleId: /^\d{17,20}$/.test(String(form?.declineRoleId || "")) ? String(form.declineRoleId) : "",
+    declineMessage: String(form?.declineMessage || "").slice(0, 1900),
+    reviewRoleId: /^\d{17,20}$/.test(f(c, "form-review-role")) ? f(c, "form-review-role") : "",
+    dm: form?.dm !== false
   };
 }
 
@@ -255,7 +262,20 @@ function registerLunexPanels(client) {
         const teamCh = /^\d{17,20}$/.test(cfg.teamChannelId) ? guild.channels.cache.get(cfg.teamChannelId) : null;
         const target = teamCh || (/^\d{17,20}$/.test(cfg.panelChannelId) ? guild.channels.cache.get(cfg.panelChannelId) : null);
         if (target) {
-          await target.send({ embeds: [embed] });
+          // Entscheidungs-Buttons (Annehmen/Ablehnen) + Submission merken
+          const subId = `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 8)}`;
+          const decideRow = new ActionRowBuilder().addComponents(
+            new ButtonBuilder().setCustomId(`lvp_dec_${subId}_a`).setLabel("Annehmen").setStyle(ButtonStyle.Success).setEmoji("✅"),
+            new ButtonBuilder().setCustomId(`lvp_dec_${subId}_d`).setLabel("Ablehnen").setStyle(ButtonStyle.Danger).setEmoji("❌")
+          );
+          const sent = await target.send({ embeds: [embed], components: [decideRow] });
+          const rt = loadFormsRt(guild.id);
+          rt.submissions = rt.submissions || {};
+          rt.submissions[subId] = {
+            form: cfg.index, userId: interaction.user.id,
+            channelId: target.id, messageId: sent.id, decided: null
+          };
+          saveFormsRt(guild.id, rt);
           delivered = true;
         }
         // Optional: Bestätigungs-DM an den Bewerber
@@ -272,6 +292,84 @@ function registerLunexPanels(client) {
       }
       return;
     }
+    // ---- Annehmen/Ablehnen unter Formular-Einsendungen ----
+    if (interaction.isButton() && String(interaction.customId).startsWith("lvp_dec_")) {
+      const parts = String(interaction.customId).slice(8).split("_"); // <subId>_<a|d>
+      const action = parts.pop();
+      const subId = parts.join("_");
+      const guild = interaction.guild;
+      if (!guild) return;
+      const rt = loadFormsRt(guild.id);
+      const sub = rt.submissions?.[subId];
+      if (!sub) {
+        return interaction.reply({ content: "❌ Diese Einsendung wurde nicht gefunden.", flags: 64 }).catch(() => {});
+      }
+      if (sub.decided) {
+        return interaction.reply({ content: `ℹ️ Diese Einsendung wurde bereits ${sub.decided.action === "a" ? "angenommen" : "abgelehnt"} von ${sub.decided.by || "jemandem"}.`, flags: 64 }).catch(() => {});
+      }
+      const cfg = formCfg(guild.id, sub.form);
+      // Wer darf entscheiden: Owner/Admin/ManageGuild oder konfigurierte Reviewer-Rolle
+      const member = interaction.member;
+      const perms = member?.permissions;
+      const isStaff = interaction.user.id === guild.ownerId ||
+        !!(perms && (perms.has("Administrator") || perms.has("ManageGuild")));
+      const hasReviewRole = cfg.reviewRoleId && member?.roles?.cache?.has(cfg.reviewRoleId);
+      if (!isStaff && !hasReviewRole) {
+        return interaction.reply({ content: "🔒 Du hast keine Berechtigung, diese Einsendung zu entscheiden.", flags: 64 }).catch(() => {});
+      }
+      try {
+        await interaction.deferReply({ flags: 64 });
+        const accept = action === "a";
+        const roleId = accept ? cfg.acceptRoleId : cfg.declineRoleId;
+        const customMsg = accept ? cfg.acceptMessage : cfg.declineMessage;
+        const applicant = await guild.members.fetch(sub.userId).catch(() => null);
+        let roleNote = "";
+        if (roleId && /^\d{17,20}$/.test(roleId)) {
+          const role = guild.roles.cache.get(roleId);
+          if (role && applicant) {
+            try {
+              await applicant.roles.add(role, `Formular-Entscheidung (${cfg.name})`);
+              roleNote = ` und die Rolle **${role.name}**`;
+            } catch (e) {
+              roleNote = " (Rolle konnte nicht vergeben werden — Rollen-Hierarchie prüfen)";
+            }
+          } else if (!role) {
+            roleNote = " (konfigurierte Rolle nicht gefunden)";
+          }
+        }
+        // DM an den Bewerber
+        const dmText = customMsg || (accept
+          ? `✅ Deine Einsendung **${cfg.name}** auf **${guild.name}** wurde angenommen${roleNote.replace(/\*\*/g, "")}.`
+          : `❌ Deine Einsendung **${cfg.name}** auf **${guild.name}** wurde abgelehnt.`);
+        if (cfg.dm !== false && applicant) {
+          try {
+            await applicant.send({ content: dmText });
+          } catch { /* DMs geschlossen */ }
+        }
+        // Entscheidungs-Buttons entfernen + Status ins Embed
+        const channel = guild.channels.cache.get(String(sub.channelId));
+        if (channel) {
+          try {
+            const msg = await channel.messages.fetch(sub.messageId);
+            let embed = null;
+            if (msg.embeds?.length) {
+              embed = EmbedBuilder.from(msg.embeds[0]);
+              embed.setColor(accept ? 0x2ecc71 : 0xe74c3c)
+                .addFields({ name: "Entscheidung", value: `${accept ? "✅ Angenommen" : "❌ Abgelehnt"} von **${interaction.user.tag}**`, inline: false });
+            }
+            await msg.edit({ embeds: embed ? [embed] : msg.embeds, components: [] });
+          } catch { /* Nachricht weg */ }
+        }
+        sub.decided = { action, by: interaction.user.tag, at: new Date().toISOString() };
+        saveFormsRt(guild.id, rt);
+        await interaction.editReply({ content: accept ? `✅ Einsendung angenommen${roleNote}. DM wurde ${applicant ? "versucht" : "nicht möglich (Mitglied nicht gefunden)"}.` : `❌ Einsendung abgelehnt${roleNote}.` });
+      } catch (e) {
+        console.error("❌ Formular-Entscheidung Fehler:", e.message);
+        await interaction.editReply({ content: "❌ Entscheidung fehlgeschlagen. Bitte erneut versuchen." }).catch(() => {});
+      }
+      return;
+    }
+
     if (!interaction.isButton() || interaction.customId !== VERIFY_CID) return;
     const guild = interaction.guild;
     if (!guild) return;
