@@ -745,6 +745,35 @@ if (!process.env.DASHBOARD_PASSWORD) {
                         }
                     }
 
+                    // GET /api/lunex/guilds/:id/verify-panel – Config + Publish-Status
+                    const vpGetMatch = url.pathname.match(/^\/api\/lunex\/guilds\/([0-9]+)\/verify-panel$/);
+                    if (req.method === "GET" && vpGetMatch) {
+                        if (!guildAllowedFor(auth, vpGetMatch[1])) return sendJson(res, 403, { ok: false, error: "Keine Berechtigung für diesen Server" });
+                        const guild = client.guilds.cache.get(vpGetMatch[1]);
+                        if (!guild) return sendJson(res, 404, { ok: false, error: "Guild not found" });
+                        try {
+                            const { verifyCfg, verifyStatus } = require("./Lunex-Panels");
+                            return sendJson(res, 200, { ok: true, config: verifyCfg(guild.id), published: verifyStatus(guild) });
+                        } catch (e) {
+                            return sendJson(res, 500, { ok: false, error: e.message });
+                        }
+                    }
+
+                    // POST /api/lunex/guilds/:id/verify-panel/(publish|delete)
+                    const vpActMatch = url.pathname.match(/^\/api\/lunex\/guilds\/([0-9]+)\/verify-panel\/(publish|delete)$/);
+                    if (req.method === "POST" && vpActMatch) {
+                        if (!guildAllowedFor(auth, vpActMatch[1])) return sendJson(res, 403, { ok: false, error: "Keine Berechtigung für diesen Server" });
+                        const guild = client.guilds.cache.get(vpActMatch[1]);
+                        if (!guild) return sendJson(res, 404, { ok: false, error: "Guild not found" });
+                        try {
+                            const P = require("./Lunex-Panels");
+                            const result = vpActMatch[2] === "publish" ? await P.publishVerify(client, guild) : await P.removeVerify(client, guild);
+                            return sendJson(res, result.ok ? 200 : 400, result);
+                        } catch (e) {
+                            return sendJson(res, 500, { ok: false, error: e.message });
+                        }
+                    }
+
                     // ---- 🤖 POST /api/lunex/ai/chat – Lunex-Assistent ----
                     if (req.method === "POST" && url.pathname === "/api/lunex/ai/chat") {
                         let body = "";
@@ -3301,6 +3330,16 @@ const {
 } = require("./Lunex-Nametags.js");
 
 initializeLunexNametags(client);
+
+// =====================================================
+// 🔘 LUNEX PANELS (Verify u. a., Dashboard-gesteuert)
+// =====================================================
+
+const {
+    registerLunexPanels
+} = require("./Lunex-Panels.js");
+
+registerLunexPanels(client);
 
 // =====================================================
 // 🏛️ FRAKTIONS-SYSTEM

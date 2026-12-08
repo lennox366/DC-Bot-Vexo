@@ -690,6 +690,28 @@ async function handle(req, res) {
     }
   }
 
+  // POST /api/guilds/:id/bot/verify-panel/(publish|delete) – Verify-Panel senden/löschen
+  const vpActionMatch = url.pathname.match(/^\/api\/guilds\/(\d{17,20})\/bot\/verify-panel\/(publish|delete)$/);
+  if (vpActionMatch && req.method === 'POST') {
+    if (!allowRate(req, res, 'bot-bridge', 60, 60_000)) return;
+    const { error, status } = await requireGuild(req, vpActionMatch[1]);
+    if (error) return sendError(res, status, error);
+    try {
+      const api = String(process.env.LUNEX_BOT_API || 'http://127.0.0.1:3100').replace(/\/+$/, '');
+      const key = process.env.LUNEX_API_KEY || '';
+      const upstream = await fetch(`${api}/api/lunex/guilds/${vpActionMatch[1]}/verify-panel/${vpActionMatch[2]}`, {
+        method: 'POST',
+        headers: { 'x-lunex-api-key': key, 'content-type': 'application/json' },
+        body: '{}'
+      });
+      const text = await upstream.text();
+      res.writeHead(upstream.status, { 'content-type': 'application/json; charset=utf-8' });
+      return res.end(text);
+    } catch {
+      return sendError(res, 502, 'Bot-API nicht erreichbar.');
+    }
+  }
+
   // ---------------------------------------------------------------
   // BOT-BRIDGE: echte Discord-Daten des Servers (channels, detail,
   // members, modcases, config) – nur für Server mit Verwaltungsrecht.
@@ -699,7 +721,7 @@ async function handle(req, res) {
     if (!allowRate(req, res, 'bot-bridge', 60, 60_000)) return;
     const { error, status } = await requireGuild(req, botMatch[1]);
     if (error) return sendError(res, status, error);
-    const allowed = new Set(['detail', 'channels', 'roles', 'config', 'members', 'modcases', 'teamlist']);
+    const allowed = new Set(['detail', 'channels', 'roles', 'config', 'members', 'modcases', 'teamlist', 'verify-panel']);
     if (!allowed.has(botMatch[2])) return sendError(res, 404, 'Unbekannte Ressource.');
     try {
       const api = String(process.env.LUNEX_BOT_API || 'http://127.0.0.1:3100').replace(/\/+$/, '');
