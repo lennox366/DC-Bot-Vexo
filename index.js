@@ -451,7 +451,7 @@ if (!process.env.DASHBOARD_PASSWORD) {
                             ok: true,
                             clientId: appId,
                             inviteUrl: appId
-                                ? `https://discord.com/oauth2/authorize?client_id=${appId}&scope=bot&permissions=8`
+                                ? `https://discord.com/oauth2/authorize?client_id=${appId}&scope=bot%20applications.commands&permissions=8&integration_type=0`
                                 : null
                         });
                     }
@@ -13182,7 +13182,7 @@ client.on(
                     return interaction.reply({ embeds: [embed] });
                 }
                 // /invite
-                const inviteUrl = `https://discord.com/oauth2/authorize?client_id=${client.user.id}&permissions=8&scope=bot`;
+                const inviteUrl = `https://discord.com/oauth2/authorize?client_id=${client.application?.id || client.user.id}&permissions=8&scope=bot%20applications.commands&integration_type=0`;
                 const row = new ActionRowBuilder().addComponents(
                     new ButtonBuilder().setStyle(ButtonStyle.Link).setLabel("Lunex einladen").setURL(inviteUrl).setEmoji("🤖")
                 );
