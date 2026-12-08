@@ -15,6 +15,26 @@ try {
 } catch {}
 
 const sessions = new Map();
+// Sitzungen dauerhaft speichern (Login bleibt nach Neustart/Sitzungsablauf bestehen,
+// bis Discord die Verbindung kappt oder der Nutzer sich ausloggt).
+const sessionsFile = path.join(dataDir, 'sessions.json');
+async function persistSessions() {
+  const obj = {};
+  for (const [id, s] of sessions) obj[id] = s;
+  try { await fs.writeFile(sessionsFile, JSON.stringify(obj), { encoding: 'utf8', mode: 0o600 }); } catch {}
+}
+try {
+  const raw = JSON.parse(await fs.readFile(sessionsFile, 'utf8'));
+  const now = Date.now();
+  for (const [id, s] of Object.entries(raw || {})) {
+    if (s && s.sessionExpiresAt > now) sessions.set(id, s);
+  }
+} catch {}
+function destroySession(session) {
+  for (const [id, s] of sessions) {
+    if (s === session) { sessions.delete(id); persistSessions(); return; }
+  }
+}
 const pendingStates = new Map();
 const rateWindows = new Map();
 const ADMIN_IDS = new Set(String(process.env.ADMIN_DISCORD_IDS || '1322191083303731201').split(',').map(s => s.trim()).filter(Boolean));
@@ -34,7 +54,7 @@ function isAdmin(session) {
 const port = Number(process.env.PORT || 3210);
 const production = process.env.NODE_ENV === 'production';
 const cookieSecure = production ? '; Secure' : '';
-const sessionMaxAge = 24 * 60 * 60;
+const sessionMaxAge = 30 * 24 * 60 * 60; // 30 Tage – Login bleibt bestehen
 const maxSessions = 10_000;
 const sessionCookieName = production ? '__Host-lunex_session' : 'lunex_session';
 const stateCookieName = production ? '__Host-lunex_oauth_state' : 'lunex_oauth_state';
@@ -116,9 +136,11 @@ function sendError(res, status, message, extraHeaders = {}) {
 
 function pruneState() {
   const now = Date.now();
+  let sessionRemoved = false;
   for (const [id, session] of sessions) {
-    if (session.sessionExpiresAt <= now) sessions.delete(id);
+    if (session.sessionExpiresAt <= now) { sessions.delete(id); sessionRemoved = true; }
   }
+  if (sessionRemoved) persistSessions();
   for (const [state, createdAt] of pendingStates) {
     if (now - createdAt > 5 * 60_000) pendingStates.delete(state);
   }
@@ -262,7 +284,7 @@ async function discordRequest(url, options = {}) {
 
 async function discordFetch(url, token) {
   const response = await discordRequest(url, { headers: { authorization: `Bearer ${token}`, accept: 'application/json' } });
-  if (!response.ok) throw new Error(`Discord API antwortete mit ${response.status}`);
+  if (!response.ok) { const err = new Error(`Discord API antwortete mit ${response.status}`); err.status = response.status; throw err; }
   return response.json();
 }
 
@@ -305,14 +327,24 @@ async function guildsFor(session) {
       headers: { 'content-type': 'application/x-www-form-urlencoded' },
       body: form
     });
-    if (!refreshed.ok) throw new Error('Discord-Anmeldung abgelaufen. Bitte erneut anmelden.');
+    if (!refreshed.ok) {
+      // Discord hat die App-Verbindung widerrufen (z. B. unter „Verbundene Geräte“ entfernt)
+      destroySession(session);
+      throw new Error('Discord-Verbindung wurde getrennt. Bitte erneut anmelden.');
+    }
     const token = await refreshed.json();
     session.accessToken = token.access_token;
     session.refreshToken = token.refresh_token || session.refreshToken;
     session.expiresAt = Date.now() + token.expires_in * 1000;
   }
   if (!session.guilds || session.guildsFetchedAt < Date.now() - 60_000) {
-    session.guilds = await discordFetch('https://discord.com/api/v10/users/@me/guilds', session.accessToken);
+    try {
+      session.guilds = await discordFetch('https://discord.com/api/v10/users/@me/guilds', session.accessToken);
+    } catch (e) {
+      // 401 = Token ungültig (Verbindung zu Discord gekappt) -> Session vernichten
+      if (e.status === 401 || e.status === 403) destroySession(session);
+      throw e;
+    }
     session.guildsFetchedAt = Date.now();
   }
   const botIds = await botGuildIds();
@@ -422,6 +454,7 @@ async function handle(req, res) {
         expiresAt: Date.now() + token.expires_in * 1000,
         sessionExpiresAt: Date.now() + sessionMaxAge * 1000
       });
+      persistSessions();
       res.writeHead(302, {
         location: '/',
         'set-cookie': [
@@ -438,7 +471,7 @@ async function handle(req, res) {
   if (req.method === 'POST' && url.pathname === '/auth/logout') {
     if (!allowedOrigin(req)) return sendError(res, 403, 'Ungültiger Origin.');
     const cookies = readCookies(req);
-    if (cookies[sessionCookieName]) sessions.delete(cookies[sessionCookieName]);
+    if (cookies[sessionCookieName]) { sessions.delete(cookies[sessionCookieName]); persistSessions(); }
     res.writeHead(204, {
       'set-cookie': `${sessionCookieName}=; HttpOnly; SameSite=Lax; Path=/; Max-Age=0${cookieSecure}`
     });
